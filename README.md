@@ -136,6 +136,7 @@ HearDecode-AI/
 ├── models/
 ├── evaluation/
 ├── demo/
+├── screenshots/
 ├── api.py
 ├── app.py
 ├── inference.py
@@ -186,6 +187,48 @@ Open a second terminal, activate the virtual environment, and launch the Streaml
 source .venv/bin/activate
 streamlit run app.py
 ```
+
+---
+
+## Application Screenshots
+
+HearDecode AI provides an interactive Streamlit interface that transforms unstructured Turkish auditory complaints into structured audiological information.
+
+### 1. Interactive Application Interface
+
+Users can enter free-text auditory complaints or select predefined synthetic examples for analysis.
+
+![Application Interface](screenshots/01_application_interface.png)
+
+### 2. NLP Category Classification
+
+The classification module identifies relevant auditory complaint categories and provides model prediction scores.
+
+![Category Classification](screenshots/02_category_classification.png)
+
+### 3. Semantic Concept Mapping
+
+The system maps everyday auditory expressions to domain-specific audiological concepts using semantic similarity.
+
+![Semantic Concept Mapping](screenshots/03_semantic_concept_mapping.png)
+
+### 4. Evidence Extraction
+
+The evidence extraction module identifies relevant text spans and their corresponding character positions, supporting interpretable NLP predictions.
+
+![Evidence Extraction](screenshots/04_evidence_extraction.png)
+
+### 5. Structured JSON Output
+
+Analysis results are represented in a machine-readable JSON format, supporting potential API integration and downstream data processing.
+
+![Structured JSON Output](screenshots/05_structured_json_output.png)
+
+![JSON Evidence Details](screenshots/06_json_evidence_details.png)
+
+> HearDecode AI is an academic research prototype developed using synthetic data. Model scores do not represent clinical certainty, and the system is not intended for clinical diagnosis or treatment.
+
+---
 
 ## Limitations & Future Work
 
