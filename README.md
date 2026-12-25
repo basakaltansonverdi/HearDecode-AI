@@ -252,3 +252,8 @@ Department of Computer Engineering
 MSc in Information Technology
 
 Introduction to Natural Language Processing — 2026
+## Model Availability
+
+Trained model weights (1.81 GB) are not included in this repository due to file size limitations.
+
+The source code, training notebook, synthetic dataset, evaluation results, and application demo are provided for review. Running the full application requires the trained model files.
