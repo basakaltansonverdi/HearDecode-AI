@@ -1,0 +1,95 @@
+{
+    "text": "Kendi sesim boş bir varilin içinden geliyor gibi. Önceden kafede konuşmaları anlamıyordum, ama artık zorlanmıyorum.",
+    "record_status": "past_only",
+    "active_labels": [
+        "C03"
+    ],
+    "evidence_active_labels": [
+        "C03"
+    ],
+    "category_predictions": [
+        {
+            "category": "C03",
+            "category_name": "Kendi sesinin algılanması",
+            "score": 0.9969
+        }
+    ],
+    "annotations": [
+        {
+            "category": "C03",
+            "category_name": "Kendi sesinin algılanması",
+            "concept_code": "own_voice_hollow",
+            "concept": "Kendi sesini içi boş algılama",
+            "concept_similarity": 0.9498000144958496,
+            "assertion": "present",
+            "evidence_span": {
+                "start": 0,
+                "end": 49,
+                "text": "Kendi sesim boş bir varilin içinden geliyor gibi."
+            },
+            "expression_type": "simile",
+            "metaphor_span": {
+                "start": 12,
+                "end": 48,
+                "text": "boş bir varilin içinden geliyor gibi",
+                "expression_type": "simile"
+            },
+            "metaphor_spans": [
+                {
+                    "start": 12,
+                    "end": 48,
+                    "text": "boş bir varilin içinden geliyor gibi",
+                    "expression_type": "simile"
+                }
+            ],
+            "environment": null,
+            "environment_evidence": null,
+            "contexts": [],
+            "category_supported_by_classifier": true
+        },
+        {
+            "category": "C02",
+            "category_name": "Konuşmayı anlama",
+            "concept_code": "speech_in_noise",
+            "concept": "Gürültüde konuşmayı anlama güçlüğü",
+            "concept_similarity": 0.7398999929428101,
+            "assertion": "past",
+            "evidence_span": {
+                "start": 50,
+                "end": 115,
+                "text": "Önceden kafede konuşmaları anlamıyordum, ama artık zorlanmıyorum."
+            },
+            "expression_type": "direct",
+            "metaphor_span": null,
+            "metaphor_spans": [],
+            "environment": "cafe",
+            "environment_evidence": {
+                "start": 58,
+                "end": 64,
+                "text": "kafede"
+            },
+            "contexts": [
+                {
+                    "environment": "cafe",
+                    "environment_evidence": {
+                        "start": 58,
+                        "end": 64,
+                        "text": "kafede"
+                    }
+                },
+                {
+                    "environment": "conversation",
+                    "environment_evidence": {
+                        "start": 65,
+                        "end": 76,
+                        "text": "konuşmaları"
+                    }
+                }
+            ],
+            "category_supported_by_classifier": null
+        }
+    ],
+    "unmatched_metaphors": [],
+    "modules_agree": true,
+    "disclaimer": "Bu çıktı dilsel analizdir; klinik tanı değildir."
+}

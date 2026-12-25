@@ -1,0 +1,384 @@
+﻿record_id,category,concept_code,concept,evidence_text,expression_type,assertion,normalized_evidence
+HDM00001,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,Kendi sesim uzun çalan bir gong gibi sonrasında da tınlıyor.,simile,present,kendi sesim uzun çalan bir gong gibi sonrasında da tınlıyor.
+HDM00002,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Ortam sessiz olsa da kelimeler parçaları eksik bir bulmaca gibi geliyor.,simile,present,ortam sessiz olsa da kelimeler parçaları eksik bir bulmaca gibi geliyor.
+HDM00003,C05,physical_pressure,Fiziksel baskı,Kalıp kulağımda hiç baskı yapmıyor.,direct,negated,kalıp kulağımda hiç baskı yapmıyor.
+HDM00005,C01,echoing_sound,Yankılı ses algısı,Sesler boş bir spor salonunda dolaşır gibi yankılanıyor.,simile,present,sesler boş bir spor salonunda dolaşır gibi yankılanıyor.
+HDM00006,C01,unclear_sound,Bulanık/net olmayan ses,Melodinin üstünde bir sis tabakası var.,metaphorical,present,melodinin üstünde bir sis tabakası var.
+HDM00007,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,kendi sesimin kuyrugu uzuyor.,metaphorical,present,kendi sesimin kuyrugu uzuyor.
+HDM00008,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,Kendi sesimin kuyruğu uzuyor.,metaphorical,present,kendi sesimin kuyruğu uzuyor.
+HDM00008,C08,pairing_failure,Eşleştirme sorunu,Telefonla cihaz bir türlü el sıkışamıyor.,metaphorical,present,telefonla cihaz bir türlü el sıkışamıyor.
+HDM00011,C05,physical_rubbing,Sürtünme,Cihazın kenarı sert bir dikiş gibi kulağıma sürtüyor.,simile,present,cihazın kenarı sert bir dikiş gibi kulağıma sürtüyor.
+HDM00013,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,"Duyduğum sesler önü arkaya, arkayı öne taşıyor.",metaphorical,present,"duyduğum sesler önü arkaya, arkayı öne taşıyor."
+HDM00014,C06,listening_effort,Artmış dinleme çabası,Bir sohbeti takip etmek benim için zahmetli oluyor.,direct,present,bir sohbeti takip etmek benim için zahmetli oluyor.
+HDM00016,C08,battery_life,Kısa pil/şarj ömrü,Cihaz şarjı bir çırpıda yutuyor.,metaphorical,present,cihaz şarjı bir çırpıda yutuyor.
+HDM00018,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Biri çağırınca sesin sağdan mı soldan mı geldiğini karıştırıyorum.,direct,present,biri çağırınca sesin sağdan mı soldan mı geldiğini karıştırıyorum.
+HDM00019,C03,own_voice_hollow,Kendi sesini içi boş algılama,Kendi sesim boş bir varilin içinden gelir gibi tınlıyor.,simile,present,kendi sesim boş bir varilin içinden gelir gibi tınlıyor.
+HDM00019,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Kalabalıkta sözler uğultunun altında kalan bir yazı gibi seçilmiyor.,simile,present,kalabalıkta sözler uğultunun altında kalan bir yazı gibi seçilmiyor.
+HDM00020,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Oda sessizken bile konusanin butun sozcuklerini anlayamiyorum.,direct,present,oda sessizken bile konusanin butun sozcuklerini anlayamiyorum.
+HDM00023,C01,metallic_sound,Metalik ses algısı,Seslerde metalik bir ton duymuyorum.,direct,negated,seslerde metalik bir ton duymuyorum.
+HDM00023,C08,charging_failure,Şarj olmama,Cihazı şarj kutusuna koyuyorum fakat dolmuyor.,direct,present,cihazı şarj kutusuna koyuyorum fakat dolmuyor.
+HDM00023,C05,physical_rubbing,Sürtünme,Kalıp kulağımın kenarına sürekli sürtünüyor.,direct,present,kalıp kulağımın kenarına sürekli sürtünüyor.
+HDM00025,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Günün sonunda sürekli konuşma dinlediğim için zihnim tükeniyor.,direct,present,günün sonunda sürekli konuşma dinlediğim için zihnim tükeniyor.
+HDM00026,C05,skin_discomfort,Ciltte rahatsızlık,Cihazın temas ettiği deri isyan ediyor.,metaphorical,present,cihazın temas ettiği deri isyan ediyor.
+HDM00028,C04,loud_environment,Ortam sesini fazla yüksek algılama,Ortam sesleri sesi sonuna kadar açılmış hoparlör gibi yüksek.,simile,present,ortam sesleri sesi sonuna kadar açılmış hoparlör gibi yüksek.
+HDM00030,C04,low_loudness,Yetersiz ses yüksekliği algısı,Cihaz açıkken çevre sesleri bana çok düşük geliyor.,direct,present,cihaz açıkken çevre sesleri bana çok düşük geliyor.
+HDM00030,C08,feedback_whistle,Cihazdan ötme sesi,Cihaz kulağımdayken tiz bir ötme sesi çıkarıyor.,direct,present,cihaz kulağımdayken tiz bir ötme sesi çıkarıyor.
+HDM00032,C05,physical_pressure,Fiziksel baskı,Kulağımda dar bir yüzük takmışım gibi baskı var.,simile,present,kulağımda dar bir yüzük takmışım gibi baskı var.
+HDM00032,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,Ses seviyesi inişli çıkışlı bir merdiven gibi değişiyor.,simile,present,ses seviyesi inişli çıkışlı bir merdiven gibi değişiyor.
+HDM00033,C03,own_voice_vibration,Kendi sesinde titreşim hissi,konuşunca kendi sesim titreşen bir telefon gibi hissediliyor.,simile,present,konuşunca kendi sesim titreşen bir telefon gibi hissediliyor.
+HDM00036,C01,muffled_sound,Boğuk ses algısı,Seslerin üzerine bir battaniye örtülmüş.,metaphorical,present,seslerin üzerine bir battaniye örtülmüş.
+HDM00038,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Sağ tarafımdaki sesleri bazen solumda duyuyorum.,direct,present,sağ tarafımdaki sesleri bazen solumda duyuyorum.
+HDM00039,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,mesafe arttıkça kelimeler eriyor.,metaphorical,present,mesafe arttıkça kelimeler eriyor.
+HDM00040,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Konuşurken kendi sesim megafonla konuşuyormuşum gibi güçlü.,simile,present,konuşurken kendi sesim megafonla konuşuyormuşum gibi güçlü.
+HDM00043,C08,control_failure,Kontrol düğmesi sorunu,Kontrol düğmesi bana cevap vermiyor.,metaphorical,present,kontrol düğmesi bana cevap vermiyor.
+HDM00044,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Sesin yonu pusulasi bozuk bir ibre gibi belirsiz.,simile,present,sesin yonu pusulasi bozuk bir ibre gibi belirsiz.
+HDM00045,C06,listening_effort,Artmış dinleme çabası,Her cümleyi zorla çekip çıkarıyorum.,metaphorical,present,her cümleyi zorla çekip çıkarıyorum.
+HDM00048,C02,speech_understanding_group,Birden fazla konuşmacıyı takip etme güçlüğü,Grup sohbeti kelime yumağına dönüşüyor.,metaphorical,present,grup sohbeti kelime yumağına dönüşüyor.
+HDM00049,C08,device_start_failure,Cihazı açma sorunu,Cihazı açmaya çalışıyorum ama çalışmaya başlamıyor.,direct,present,cihazı açmaya çalışıyorum ama çalışmaya başlamıyor.
+HDM00050,C04,low_loudness,Yetersiz ses yüksekliği algısı,Genel ses seviyesi neredeyse kısılmış bir radyo gibi düşük.,simile,present,genel ses seviyesi neredeyse kısılmış bir radyo gibi düşük.
+HDM00053,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,telefon gorusmesinde bazi heceleri surekli kaciriyorum.,direct,present,telefon gorusmesinde bazi heceleri surekli kaciriyorum.
+HDM00054,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,"Daha önce sesin uzaklığını ayırt edemiyordum, artık ayırt edebiliyorum.",direct,past,"daha önce sesin uzaklığını ayırt edemiyordum, artık ayırt edebiliyorum."
+HDM00058,C01,metallic_sound,Metalik ses algısı,İnce seslerin üstünde bir demir kabuk var.,metaphorical,present,ince seslerin üstünde bir demir kabuk var.
+HDM00060,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Mutfakta kaşıkların birbirine çarpması beni çok rahatsız ediyor.,direct,present,mutfakta kaşıkların birbirine çarpması beni çok rahatsız ediyor.
+HDM00063,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Uzun konuşmalar enerjimi emiyor.,metaphorical,present,uzun konuşmalar enerjimi emiyor.
+HDM00066,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,Ses yönü ters çevrilmiş bir sahne gibi önü arkayı karıştırıyor.,simile,present,ses yönü ters çevrilmiş bir sahne gibi önü arkayı karıştırıyor.
+HDM00067,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Kendi sesim diğer seslere göre aşırı yüksek geliyor.,direct,present,kendi sesim diğer seslere göre aşırı yüksek geliyor.
+HDM00068,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,Bir sesin yakından mı uzaktan mı geldiğini ayırt edemiyorum.,direct,present,bir sesin yakından mı uzaktan mı geldiğini ayırt edemiyorum.
+HDM00069,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,Seslerin uzaklığı ölçeği bozulmuş bir harita gibi geliyor.,simile,present,seslerin uzaklığı ölçeği bozulmuş bir harita gibi geliyor.
+HDM00071,C04,loud_environment,Ortam sesini fazla yüksek algılama,Çevrenin sesi üzerime yığılıyor.,metaphorical,present,çevrenin sesi üzerime yığılıyor.
+HDM00072,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Konuşmayı kaçırmamak için tüm dikkatimi dinlemeye vermeliyim.,direct,present,konuşmayı kaçırmamak için tüm dikkatimi dinlemeye vermeliyim.
+HDM00077,C05,loose_fit,Gevşeme veya düşme,Cihaz yürürken kulağımdan gevşeyip çıkıyor.,direct,present,cihaz yürürken kulağımdan gevşeyip çıkıyor.
+HDM00079,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Bana seslenildiğinde sesin hangi yönden geldiğini anlayamıyorum.,direct,present,bana seslenildiğinde sesin hangi yönden geldiğini anlayamıyorum.
+HDM00080,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,"Geçen ay ses yüksekliği sürekli değişiyordu, şimdi sabit.",direct,past,"geçen ay ses yüksekliği sürekli değişiyordu, şimdi sabit."
+HDM00080,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Kafede müzik varken konuşanın kelimelerini seçemiyorum.,direct,present,kafede müzik varken konuşanın kelimelerini seçemiyorum.
+HDM00081,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Normal sesle konuştuğum hâlde kendi sesimi çok yüksek duyuyorum.,direct,present,normal sesle konuştuğum hâlde kendi sesimi çok yüksek duyuyorum.
+HDM00085,C05,physical_fit,Fiziksel uyum sorunu,Cihaz yanlış ölçüde bir kapak gibi kulağıma uymuyor.,simile,present,cihaz yanlış ölçüde bir kapak gibi kulağıma uymuyor.
+HDM00087,C01,fluctuating_quality,Değişken ses kalitesi,Konuşmanın tınısı renkten renge giriyor.,metaphorical,present,konuşmanın tınısı renkten renge giriyor.
+HDM00090,C03,own_voice_muffled,Kendi sesinde boğukluk,Konusunca kendi sesimin uzerine bir ortu iniyor.,metaphorical,present,konusunca kendi sesimin uzerine bir ortu iniyor.
+HDM00091,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,Uzaktaki kişinin sesini hemen yanımdaymış gibi duyuyorum.,direct,present,uzaktaki kişinin sesini hemen yanımdaymış gibi duyuyorum.
+HDM00092,C01,distorted_sound,Bozulmuş ses algısı,Konuşanın tınısı çatallanıyor ve ses şekli değişiyor.,direct,present,konuşanın tınısı çatallanıyor ve ses şekli değişiyor.
+HDM00094,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,Kendi sesimin kalın tonları aşırı belirgin.,direct,present,kendi sesimin kalın tonları aşırı belirgin.
+HDM00098,C01,artificial_sound,Yapay ses algısı,Müzikte enstrüman sesi elektronik ve yapay geliyor.,direct,present,müzikte enstrüman sesi elektronik ve yapay geliyor.
+HDM00099,C03,own_voice_echo,Kendi sesinde yankı,Konuşurken söylediklerimin yankısını da duyuyorum.,direct,present,konuşurken söylediklerimin yankısını da duyuyorum.
+HDM00101,C08,intermittent_output,Cihaz sesinin kesilmesi,"Bir süre ses geliyor sonra cihaz sessizleşiyor, ardından geri geliyor.",direct,present,"bir süre ses geliyor sonra cihaz sessizleşiyor, ardından geri geliyor."
+HDM00101,C05,loose_fit,Gevşeme veya düşme,"Kulaktaki parça yerinde durmuyor, düşecek gibi oluyor.",direct,present,"kulaktaki parça yerinde durmuyor, düşecek gibi oluyor."
+HDM00103,C08,charging_failure,Şarj olmama,Şarj ünitesindeyken pil seviyesi hiç yükselmiyor.,direct,present,şarj ünitesindeyken pil seviyesi hiç yükselmiyor.
+HDM00110,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,Konuşurken kendi sesim gereğinden kalınlaşıyor.,direct,present,konuşurken kendi sesim gereğinden kalınlaşıyor.
+HDM00111,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Dinledikten sonra saatlerce agir is yapmis gibi yoruluyorum.,simile,present,dinledikten sonra saatlerce agir is yapmis gibi yoruluyorum.
+HDM00113,C05,itching,Kaşıntı,Kulak parçasının temas ettiği bölgede kaşıntı oluyor.,direct,present,kulak parçasının temas ettiği bölgede kaşıntı oluyor.
+HDM00115,C03,own_voice_hollow,Kendi sesini içi boş algılama,Kendi sesimin ici oyulmus.,metaphorical,present,kendi sesimin ici oyulmus.
+HDM00118,C06,listening_effort,Artmış dinleme çabası,Her cumleyi zorla cekip cikariyorum.,metaphorical,present,her cumleyi zorla cekip cikariyorum.
+HDM00119,C01,artificial_sound,Yapay ses algısı,Sohbette insan sesleri birer robot sesi olmuş.,metaphorical,present,sohbette insan sesleri birer robot sesi olmuş.
+HDM00120,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Başta televizyondaki diyalogları anlayamıyordum ama artık takip ediyorum.,direct,past,başta televizyondaki diyalogları anlayamıyordum ama artık takip ediyorum.
+HDM00121,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,Ses yüksekliği dalga dalga yükselip iniyor.,metaphorical,present,ses yüksekliği dalga dalga yükselip iniyor.
+HDM00126,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Restoranda arka plan sesi kelimeleri yutuyor.,metaphorical,present,restoranda arka plan sesi kelimeleri yutuyor.
+HDM00131,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Sesin yönü pusulası bozuk bir ibre gibi belirsiz.,simile,present,sesin yönü pusulası bozuk bir ibre gibi belirsiz.
+HDM00132,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Sağdan ve soldan gelen sesleri karıştırmıyorum.,direct,negated,sağdan ve soldan gelen sesleri karıştırmıyorum.
+HDM00134,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Birini dinlerken başka bir işe dikkatimi veremiyorum.,direct,present,birini dinlerken başka bir işe dikkatimi veremiyorum.
+HDM00138,C01,metallic_sound,Metalik ses algısı,Cihazla dinleyince seslerde demir tınısı duyuyorum.,direct,present,cihazla dinleyince seslerde demir tınısı duyuyorum.
+HDM00139,C08,battery_life,Kısa pil/şarj ömrü,Cihazın şarjı delik bir kovadaki su gibi hızla azalıyor.,simile,present,cihazın şarjı delik bir kovadaki su gibi hızla azalıyor.
+HDM00141,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Dinledikten sonra saatlerce ağır iş yapmış gibi yoruluyorum.,simile,present,dinledikten sonra saatlerce ağır iş yapmış gibi yoruluyorum.
+HDM00146,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,Kendi sesimin tınısı bana doğal gelmiyor.,direct,present,kendi sesimin tınısı bana doğal gelmiyor.
+HDM00147,C04,low_loudness,Yetersiz ses yüksekliği algısı,Konuşma sesi duyuluyor ama ses şiddeti yetersiz.,direct,present,konuşma sesi duyuluyor ama ses şiddeti yetersiz.
+HDM00148,C08,streaming_issue,Ses aktarımı sorunu,Telefon sesi kapalı bir kanalın içinde kalmış gibi aktarılmıyor.,simile,present,telefon sesi kapalı bir kanalın içinde kalmış gibi aktarılmıyor.
+HDM00150,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,Arkamdan çağırana dönmek yerine önüme bakıyorum.,direct,present,arkamdan çağırana dönmek yerine önüme bakıyorum.
+HDM00152,C01,unclear_sound,Bulanık/net olmayan ses,"Seslerin ayrıntıları net değil, tını bulanık.",direct,present,"seslerin ayrıntıları net değil, tını bulanık."
+HDM00154,C03,own_voice_vibration,Kendi sesinde titreşim hissi,Kendi sesim kafamı titretiyor.,metaphorical,present,kendi sesim kafamı titretiyor.
+HDM00155,C03,own_voice_muffled,Kendi sesinde boğukluk,Konuşunca kendi sesimin üzerine bir örtü iniyor.,metaphorical,present,konuşunca kendi sesimin üzerine bir örtü iniyor.
+HDM00157,C01,dull_sound,Donuk ses algısı,seslerin ışıltısı sönmüş.,metaphorical,present,seslerin ışıltısı sönmüş.
+HDM00160,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,Kendi sesim yapay bir ses kaydindan geliyor gibi duyuluyor.,simile,present,kendi sesim yapay bir ses kaydindan geliyor gibi duyuluyor.
+HDM00161,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Konuşmayı dinlemek çok küçük yazıyı okumak gibi yoğun odak istiyor.,simile,present,konuşmayı dinlemek çok küçük yazıyı okumak gibi yoğun odak istiyor.
+HDM00164,C08,bluetooth_disconnect,Bluetooth bağlantısının kesilmesi,Bluetooth bağlantısı gevşek bir kablo gibi kopup geliyor.,simile,present,bluetooth bağlantısı gevşek bir kablo gibi kopup geliyor.
+HDM00173,C04,loud_environment,Ortam sesini fazla yüksek algılama,sokaktaki genel ses seviyesi bana fazla yüksek geliyor.,direct,present,sokaktaki genel ses seviyesi bana fazla yüksek geliyor.
+HDM00175,C03,own_voice_echo,Kendi sesinde yankı,Kendi sesimde yankı olmuyor.,direct,negated,kendi sesimde yankı olmuyor.
+HDM00176,C06,listening_effort,Artmış dinleme çabası,Dinlerken ağır bir kapıyı itiyormuş gibi uğraşıyorum.,simile,present,dinlerken ağır bir kapıyı itiyormuş gibi uğraşıyorum.
+HDM00182,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Kendi sesim başımın içinde bağırıyor.,metaphorical,present,kendi sesim başımın içinde bağırıyor.
+HDM00184,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,birini dinlerken baska bir ise dikkatimi veremiyorum.,direct,present,birini dinlerken baska bir ise dikkatimi veremiyorum.
+HDM00185,C05,physical_pain,Fiziksel ağrı,kalıbın temas ettiği yerde sızı dolaşıyor.,metaphorical,present,kalıbın temas ettiği yerde sızı dolaşıyor.
+HDM00188,C05,heavy_feeling,Ağırlık hissi,Bir süre takınca kulak arkamda yük hissediyorum.,direct,present,bir süre takınca kulak arkamda yük hissediyorum.
+HDM00191,C04,sudden_loud_sound,Ani seslerden rahatsızlık,Kapı aniden kapanınca sesi beni çok rahatsız ediyor.,direct,present,kapı aniden kapanınca sesi beni çok rahatsız ediyor.
+HDM00192,C08,bluetooth_disconnect,Bluetooth bağlantısının kesilmesi,Telefonla cihazın bağı sürekli kopuyor.,metaphorical,present,telefonla cihazın bağı sürekli kopuyor.
+HDM00194,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,Kendi sesim pes tonlara gömülüyor.,metaphorical,present,kendi sesim pes tonlara gömülüyor.
+HDM00196,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Televizyondaki haberlerde spikerin söylediklerini kaçırıyorum.,direct,present,televizyondaki haberlerde spikerin söylediklerini kaçırıyorum.
+HDM00197,C05,heavy_feeling,Ağırlık hissi,Kulak arkamda bir yük taşıyorum.,metaphorical,present,kulak arkamda bir yük taşıyorum.
+HDM00203,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,kendi sesim yapay bir ses kaydından geliyor gibi duyuluyor.,simile,present,kendi sesim yapay bir ses kaydından geliyor gibi duyuluyor.
+HDM00204,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,sesler mesafelerini kaybediyor.,metaphorical,present,sesler mesafelerini kaybediyor.
+HDM00207,C05,skin_discomfort,Ciltte rahatsızlık,Cihaz çıkarınca kulağımın dış kısmı tahriş olmuş hissediliyor.,direct,present,cihaz çıkarınca kulağımın dış kısmı tahriş olmuş hissediliyor.
+HDM00208,C01,fluctuating_quality,Değişken ses kalitesi,Bir cümle berrakken bir sonraki cümlenin sesi boğuklaşıyor.,direct,present,bir cümle berrakken bir sonraki cümlenin sesi boğuklaşıyor.
+HDM00215,C08,device_start_failure,Cihazı açma sorunu,Cihaz kontak almayan bir araba gibi açılmıyor.,simile,present,cihaz kontak almayan bir araba gibi açılmıyor.
+HDM00216,C04,loud_environment,Ortam sesini fazla yüksek algılama,Çevremdeki seslerin çoğu gereğinden güçlü ve rahatsız edici.,direct,present,çevremdeki seslerin çoğu gereğinden güçlü ve rahatsız edici.
+HDM00218,C01,fluctuating_quality,Değişken ses kalitesi,Ses kalitesi değişen fotoğraf filtreleri gibi bir türlü sabit kalmıyor.,simile,present,ses kalitesi değişen fotoğraf filtreleri gibi bir türlü sabit kalmıyor.
+HDM00220,C02,speech_understanding_group,Birden fazla konuşmacıyı takip etme güçlüğü,Toplantıda araya giren kişilerin söylediklerini kaçırıyorum.,direct,present,toplantıda araya giren kişilerin söylediklerini kaçırıyorum.
+HDM00222,C03,own_voice_echo,Kendi sesinde yankı,Bir şey söylediğimde kendi sesim yankı yapıyor.,direct,present,bir şey söylediğimde kendi sesim yankı yapıyor.
+HDM00223,C01,unclear_sound,Bulanık/net olmayan ses,Müzikte her enstrümanın sesi birbirine bulanıyor.,direct,present,müzikte her enstrümanın sesi birbirine bulanıyor.
+HDM00224,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,Telefondaki konuşma arasına boşluklar bırakılmış bir metin gibi geliyor.,simile,present,telefondaki konuşma arasına boşluklar bırakılmış bir metin gibi geliyor.
+HDM00229,C01,dull_sound,Donuk ses algısı,Müzik rengi solmuş bir resim gibi donuk duyuluyor.,simile,present,müzik rengi solmuş bir resim gibi donuk duyuluyor.
+HDM00230,C05,loose_fit,Gevşeme veya düşme,İlk kalıbım kulağımdan kayardı; artık yerinde duruyor.,direct,past,ilk kalıbım kulağımdan kayardı; artık yerinde duruyor.
+HDM00232,C01,artificial_sound,Yapay ses algısı,Konuşmalar sentetik bir seslendirme gibi duyuluyor.,simile,present,konuşmalar sentetik bir seslendirme gibi duyuluyor.
+HDM00233,C06,listening_effort,Artmış dinleme çabası,Konuşmayı anlamak için normalden çok çaba harcıyorum.,direct,present,konuşmayı anlamak için normalden çok çaba harcıyorum.
+HDM00235,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Uzun bir sohbetin sonunda dinlemekten çok yoruluyorum.,direct,present,uzun bir sohbetin sonunda dinlemekten çok yoruluyorum.
+HDM00238,C08,control_failure,Kontrol düğmesi sorunu,Cihaz düğmesi boşta dönen bir anahtar gibi işe yaramıyor.,simile,present,cihaz düğmesi boşta dönen bir anahtar gibi işe yaramıyor.
+HDM00246,C01,distorted_sound,Bozulmuş ses algısı,Ses gerilip bükülen bir tel gibi bozuluyor.,simile,present,ses gerilip bükülen bir tel gibi bozuluyor.
+HDM00247,C05,physical_rubbing,Sürtünme,Kalip kulagimin kenarina surekli surtunuyor.,direct,present,kalip kulagimin kenarina surekli surtunuyor.
+HDM00249,C04,low_loudness,Yetersiz ses yüksekliği algısı,Konusma sesi duyuluyor ama ses siddeti yetersiz.,direct,present,konusma sesi duyuluyor ama ses siddeti yetersiz.
+HDM00249,C01,artificial_sound,Yapay ses algısı,Ilk haftalarda sesler yapay geliyordu; su anda bu sorun yok.,direct,past,ılk haftalarda sesler yapay geliyordu; su anda bu sorun yok.
+HDM00249,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Bir ses duydugumda kaynagini bulmak icin etrafa bakmam gerekiyor.,direct,present,bir ses duydugumda kaynagini bulmak icin etrafa bakmam gerekiyor.
+HDM00251,C08,streaming_issue,Ses aktarımı sorunu,Telefondan müzik aktarırken cihaz sesi iletmiyor.,direct,present,telefondan müzik aktarırken cihaz sesi iletmiyor.
+HDM00253,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Uzakta konusanin sozleri uzaktan okunmaya calisilan kucuk yazilar gibi anlasilmiyor.,simile,present,uzakta konusanin sozleri uzaktan okunmaya calisilan kucuk yazilar gibi anlasilmiyor.
+HDM00256,C08,feedback_whistle,Cihazdan ötme sesi,Cihazımdan ötme sesi gelmiyor.,direct,negated,cihazımdan ötme sesi gelmiyor.
+HDM00259,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Dizi izlerken diyalogları anlamakta zorlanıyorum.,direct,present,dizi izlerken diyalogları anlamakta zorlanıyorum.
+HDM00261,C01,thin_sound,İnce ve dolgun olmayan ses,ses iplik kadar ince geliyor.,simile,present,ses iplik kadar ince geliyor.
+HDM00274,C05,physical_pain,Fiziksel ağrı,Cihaz uzun süre takılı kalınca kulağım ağrıyor.,direct,present,cihaz uzun süre takılı kalınca kulağım ağrıyor.
+HDM00275,C01,fluctuating_quality,Değişken ses kalitesi,Sesin tınısı aynı konuşma sırasında sürekli değişiyor.,direct,present,sesin tınısı aynı konuşma sırasında sürekli değişiyor.
+HDM00276,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Televizyondaki konuşmalar harfleri düşmüş bir altyazı gibi eksik geliyor.,simile,present,televizyondaki konuşmalar harfleri düşmüş bir altyazı gibi eksik geliyor.
+HDM00278,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Uzun süre dinlesem de yorulmuyorum.,direct,negated,uzun süre dinlesem de yorulmuyorum.
+HDM00282,C05,physical_pressure,Fiziksel baskı,Kulak kalıbı takılıyken bir sıkışma hissediyorum.,direct,present,kulak kalıbı takılıyken bir sıkışma hissediyorum.
+HDM00284,C08,battery_life,Kısa pil/şarj ömrü,Tam şarjdan sonra çok kısa süre kullanabiliyorum.,direct,present,tam şarjdan sonra çok kısa süre kullanabiliyorum.
+HDM00285,C01,distorted_sound,Bozulmuş ses algısı,Melodinin bazı bölümleri kırılıp dağılıyor.,metaphorical,present,melodinin bazı bölümleri kırılıp dağılıyor.
+HDM00288,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,Aynı sesin yüksekliği bir artıyor bir azalıyor.,direct,present,aynı sesin yüksekliği bir artıyor bir azalıyor.
+HDM00294,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Sessiz bir salonda yüz yüze konuşmayı takip edemiyorum.,direct,present,sessiz bir salonda yüz yüze konuşmayı takip edemiyorum.
+HDM00296,C05,heavy_feeling,Ağırlık hissi,cihaz kucuk bir tas asilmis gibi agir geliyor.,simile,present,cihaz kucuk bir tas asilmis gibi agir geliyor.
+HDM00297,C01,artificial_sound,Yapay ses algısı,ilk haftalarda sesler yapay geliyordu; şu anda bu sorun yok.,direct,past,ilk haftalarda sesler yapay geliyordu; şu anda bu sorun yok.
+HDM00298,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Uzakta konuşanın sözleri uzaktan okunmaya çalışılan küçük yazılar gibi anlaşılmıyor.,simile,present,uzakta konuşanın sözleri uzaktan okunmaya çalışılan küçük yazılar gibi anlaşılmıyor.
+HDM00301,C05,heavy_feeling,Ağırlık hissi,Cihaz kulağımda ağırlık yapıyor.,direct,present,cihaz kulağımda ağırlık yapıyor.
+HDM00302,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Su akarken çıkan ses aşırı rahatsız edici geliyor.,direct,present,su akarken çıkan ses aşırı rahatsız edici geliyor.
+HDM00302,C05,physical_rubbing,Sürtünme,Başımı çevirince cihazın derime sürtündüğünü hissediyorum.,direct,present,başımı çevirince cihazın derime sürtündüğünü hissediyorum.
+HDM00303,C08,battery_life,Kısa pil/şarj ömrü,Cihazın pili beklediğimden hızlı bitiyor.,direct,present,cihazın pili beklediğimden hızlı bitiyor.
+HDM00307,C03,own_voice_hollow,Kendi sesini içi boş algılama,Kendi sesim içi boş bir tınıyla geliyor.,direct,present,kendi sesim içi boş bir tınıyla geliyor.
+HDM00310,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,Cihazla çevrenin ses şiddeti durduk yere değişiyor.,direct,present,cihazla çevrenin ses şiddeti durduk yere değişiyor.
+HDM00310,C01,crackling_sound,Çıtırtılı ses algısı,Müzik dinlerken arada cızırtı ve patırtı duyuyorum.,direct,present,müzik dinlerken arada cızırtı ve patırtı duyuyorum.
+HDM00316,C03,own_voice_vibration,Kendi sesinde titreşim hissi,Kendi sesimi çıkarınca başımda titreşen bir his oluyor.,direct,present,kendi sesimi çıkarınca başımda titreşen bir his oluyor.
+HDM00319,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,Konuştuğumda sesim tanıdığım kendi sesime benzemiyor.,direct,present,konuştuğumda sesim tanıdığım kendi sesime benzemiyor.
+HDM00321,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,Telefonda konuşanın söylediklerinin yarısını anlayamıyorum.,direct,present,telefonda konuşanın söylediklerinin yarısını anlayamıyorum.
+HDM00323,C01,harsh_sound,Keskin/pürüzlü ses algısı,Sesin kenarları zımpara kâğıdı gibi pürüzlü geliyor.,simile,present,sesin kenarları zımpara kâğıdı gibi pürüzlü geliyor.
+HDM00327,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Sohbet boyunca bütün dikkatim tek noktaya kilitleniyor.,metaphorical,present,sohbet boyunca bütün dikkatim tek noktaya kilitleniyor.
+HDM00329,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Ortam sessiz olsa da kelimeler parcalari eksik bir bulmaca gibi geliyor.,simile,present,ortam sessiz olsa da kelimeler parcalari eksik bir bulmaca gibi geliyor.
+HDM00340,C05,itching,Kaşıntı,Kulağım ince tüy dokunuyormuş gibi kaşınıyor.,simile,present,kulağım ince tüy dokunuyormuş gibi kaşınıyor.
+HDM00346,C01,muffled_sound,Boğuk ses algısı,Sohbet sesleri kalın bir yorganın altından gelir gibi duyuluyor.,simile,present,sohbet sesleri kalın bir yorganın altından gelir gibi duyuluyor.
+HDM00352,C03,own_voice_muffled,Kendi sesinde boğukluk,Kendi sesim ağzımı bir kumaşla örtmüşüm gibi boğuk geliyor.,simile,present,kendi sesim ağzımı bir kumaşla örtmüşüm gibi boğuk geliyor.
+HDM00363,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Sesler ters çevrilmiş bir yön levhası gibi sağla solu karıştırıyor.,simile,present,sesler ters çevrilmiş bir yön levhası gibi sağla solu karıştırıyor.
+HDM00365,C01,muffled_sound,Boğuk ses algısı,İnsan sesleri cihaz takılıyken fazla boğuk geliyor.,direct,present,insan sesleri cihaz takılıyken fazla boğuk geliyor.
+HDM00380,C08,device_start_failure,Cihazı açma sorunu,Açma işlemini tekrar etsem de cihaz tepki vermiyor.,direct,present,açma işlemini tekrar etsem de cihaz tepki vermiyor.
+HDM00381,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Birisi acele konuştuğunda söylediklerinin bir kısmını kaçırıyorum.,direct,present,birisi acele konuştuğunda söylediklerinin bir kısmını kaçırıyorum.
+HDM00384,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Tabak şakırtısı beni rahatsız etmiyor.,direct,negated,tabak şakırtısı beni rahatsız etmiyor.
+HDM00385,C05,physical_pain,Fiziksel ağrı,Cihazın değdiği yer küçük bir diken batıyormuş gibi acıyor.,simile,present,cihazın değdiği yer küçük bir diken batıyormuş gibi acıyor.
+HDM00386,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Sesler yönünü kaybediyor.,metaphorical,present,sesler yönünü kaybediyor.
+HDM00387,C04,low_loudness,Yetersiz ses yüksekliği algısı,Cihaz acikken cevre sesleri bana cok dusuk geliyor.,direct,present,cihaz acikken cevre sesleri bana cok dusuk geliyor.
+HDM00389,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Sessizlikte bile cümlenin halkaları kopuyor.,metaphorical,present,sessizlikte bile cümlenin halkaları kopuyor.
+HDM00390,C05,itching,Kaşıntı,Cihaz takılıyken bir kaşıntı dalgası geliyor.,metaphorical,present,cihaz takılıyken bir kaşıntı dalgası geliyor.
+HDM00396,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,"Önceleri kendi sesimi aşırı pes duyuyordum, artık öyle değil.",direct,past,"önceleri kendi sesimi aşırı pes duyuyordum, artık öyle değil."
+HDM00399,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,karsimdaki hizli konusunca kelimeler yarisiyor.,metaphorical,present,karsimdaki hizli konusunca kelimeler yarisiyor.
+HDM00409,C05,itching,Kaşıntı,Cihazı taktıktan sonra kulağım kaşınıyor.,direct,present,cihazı taktıktan sonra kulağım kaşınıyor.
+HDM00415,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,konusurken baskasinin sesini odunc almisim.,metaphorical,present,konusurken baskasinin sesini odunc almisim.
+HDM00421,C01,buzzy_sound,Vızıltılı ses algısı,Dinlediğim seslerde elektriksel uğultu duyuyorum.,direct,present,dinlediğim seslerde elektriksel uğultu duyuyorum.
+HDM00423,C08,pairing_failure,Eşleştirme sorunu,Telefon cihazı buluyor ancak eşleştirme tamamlanmıyor.,direct,present,telefon cihazı buluyor ancak eşleştirme tamamlanmıyor.
+HDM00426,C05,physical_pain,Fiziksel ağrı,Kulak parçası kulağımın temas noktasında acı yapıyor.,direct,present,kulak parçası kulağımın temas noktasında acı yapıyor.
+HDM00428,C08,feedback_whistle,Cihazdan ötme sesi,Cihaz kendi kendine ıslık çalıyor.,metaphorical,present,cihaz kendi kendine ıslık çalıyor.
+HDM00433,C05,physical_pressure,Fiziksel baskı,cihaz kulağımın içinde fiziksel baskı yapıyor.,direct,present,cihaz kulağımın içinde fiziksel baskı yapıyor.
+HDM00434,C05,skin_discomfort,Ciltte rahatsızlık,Cihazın değdiği yer sert kumaş değmiş gibi tahriş oluyor.,simile,present,cihazın değdiği yer sert kumaş değmiş gibi tahriş oluyor.
+HDM00435,C01,metallic_sound,Metalik ses algısı,İnsanlar konuşurken sesleri metal plakaya vurulmuş gibi çıkıyor.,simile,present,insanlar konuşurken sesleri metal plakaya vurulmuş gibi çıkıyor.
+HDM00437,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Tabak şakırtısı kulağıma iğne batırılıyormuş gibi rahatsız ediyor.,simile,present,tabak şakırtısı kulağıma iğne batırılıyormuş gibi rahatsız ediyor.
+HDM00441,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Oda sessizken bile konuşanın bütün sözcüklerini anlayamıyorum.,direct,present,oda sessizken bile konuşanın bütün sözcüklerini anlayamıyorum.
+HDM00448,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,hizli konusanlarin kelimelerine yetisemiyorum.,direct,present,hizli konusanlarin kelimelerine yetisemiyorum.
+HDM00450,C05,physical_fit,Fiziksel uyum sorunu,Cihazla kulağımın şekli bir türlü anlaşamıyor.,metaphorical,present,cihazla kulağımın şekli bir türlü anlaşamıyor.
+HDM00452,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,Kendi sesim kontrbasın derin notaları gibi kalın geliyor.,simile,present,kendi sesim kontrbasın derin notaları gibi kalın geliyor.
+HDM00454,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Televizyonda diyalogların yarısı kayboluyor.,metaphorical,present,televizyonda diyalogların yarısı kayboluyor.
+HDM00455,C01,dull_sound,Donuk ses algısı,Radyo sesinin tınısı sönük ve donuk geliyor.,direct,present,radyo sesinin tınısı sönük ve donuk geliyor.
+HDM00456,C08,pairing_failure,Eşleştirme sorunu,Cihazı telefonla ilk kez bağlarken eşleştirme başarısız oluyor.,direct,present,cihazı telefonla ilk kez bağlarken eşleştirme başarısız oluyor.
+HDM00467,C04,sudden_loud_sound,Ani seslerden rahatsızlık,Kapı çarpınca ses üstüme saldırıyor.,metaphorical,present,kapı çarpınca ses üstüme saldırıyor.
+HDM00470,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Market gürültüsünde kasiyerin ne dediğini anlayamıyorum.,direct,present,market gürültüsünde kasiyerin ne dediğini anlayamıyorum.
+HDM00472,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Poşet hışırtısı kulağımı deliyor.,metaphorical,present,poşet hışırtısı kulağımı deliyor.
+HDM00474,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Konusmayi dinlemek cok kucuk yaziyi okumak gibi yogun odak istiyor.,simile,present,konusmayi dinlemek cok kucuk yaziyi okumak gibi yogun odak istiyor.
+HDM00476,C05,loose_fit,Gevşeme veya düşme,Cihaz gevşek bir düğme gibi yerinden oynuyor.,simile,present,cihaz gevşek bir düğme gibi yerinden oynuyor.
+HDM00485,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,uzun konusmalar enerjimi emiyor.,metaphorical,present,uzun konusmalar enerjimi emiyor.
+HDM00486,C08,charging_failure,Şarj olmama,cihaz şarjda boş musluğun altında bekleyen bardak gibi dolmuyor.,simile,present,cihaz şarjda boş musluğun altında bekleyen bardak gibi dolmuyor.
+HDM00488,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Gunun sonunda surekli konusma dinledigim icin zihnim tukeniyor.,direct,present,gunun sonunda surekli konusma dinledigim icin zihnim tukeniyor.
+HDM00491,C04,sudden_loud_sound,Ani seslerden rahatsızlık,Aniden çıkan sesler patlayan bir balon gibi beni irkiltiyor.,simile,present,aniden çıkan sesler patlayan bir balon gibi beni irkiltiyor.
+HDM00501,C08,feedback_whistle,Cihazdan ötme sesi,Cihazın ötmesi bazı anlarda tekrar başlıyor.,direct,present,cihazın ötmesi bazı anlarda tekrar başlıyor.
+HDM00505,C08,feedback_whistle,Cihazdan ötme sesi,Cihazdan ince bir düdük gibi ötme sesi geliyor.,simile,present,cihazdan ince bir düdük gibi ötme sesi geliyor.
+HDM00512,C01,crackling_sound,Çıtırtılı ses algısı,Konuşma sesine ince çıtırtılar eşlik ediyor.,direct,present,konuşma sesine ince çıtırtılar eşlik ediyor.
+HDM00517,C03,own_voice_hollow,Kendi sesini içi boş algılama,Ben konuştuğumda sesimin dolgunluğu kayboluyor.,direct,present,ben konuştuğumda sesimin dolgunluğu kayboluyor.
+HDM00518,C04,sudden_loud_sound,Ani seslerden rahatsızlık,Beklenmedik bir ses çıktığında aşırı yüksek duyuyorum.,direct,present,beklenmedik bir ses çıktığında aşırı yüksek duyuyorum.
+HDM00533,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,Sözcüğüm bittiği hâlde kendi sesimin tınlaması sürüyor.,direct,present,sözcüğüm bittiği hâlde kendi sesimin tınlaması sürüyor.
+HDM00535,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,konustugumda sesim tanidigim kendi sesime benzemiyor.,direct,present,konustugumda sesim tanidigim kendi sesime benzemiyor.
+HDM00543,C08,bluetooth_disconnect,Bluetooth bağlantısının kesilmesi,Telefonla cihaz arasındaki bağlantı sık sık kesiliyor.,direct,present,telefonla cihaz arasındaki bağlantı sık sık kesiliyor.
+HDM00546,C05,physical_fit,Fiziksel uyum sorunu,kulak parcasi kulagimin sekline tam uymuyor.,direct,present,kulak parcasi kulagimin sekline tam uymuyor.
+HDM00547,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Birkaç metre öteden söylenen sözleri anlayamıyorum.,direct,present,birkaç metre öteden söylenen sözleri anlayamıyorum.
+HDM00562,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,dizi izlerken diyaloglari anlamakta zorlaniyorum.,direct,present,dizi izlerken diyaloglari anlamakta zorlaniyorum.
+HDM00574,C01,crackling_sound,Çıtırtılı ses algısı,Sesler arasında kuru dallar kırılıyormuş gibi çıtırtılar var.,simile,present,sesler arasında kuru dallar kırılıyormuş gibi çıtırtılar var.
+HDM00576,C05,skin_discomfort,Ciltte rahatsızlık,Cihazin degdigi yer sert kumas degmis gibi tahris oluyor.,simile,present,cihazin degdigi yer sert kumas degmis gibi tahris oluyor.
+HDM00577,C02,speech_understanding_group,Birden fazla konuşmacıyı takip etme güçlüğü,Birden çok kişi konuşunca sözler birbirine dolanmış kablolar gibi karışıyor.,simile,present,birden çok kişi konuşunca sözler birbirine dolanmış kablolar gibi karışıyor.
+HDM00580,C03,own_voice_artificial,Kendi sesini farklı/yapay algılama,Konuşurken başkasının sesini ödünç almışım.,metaphorical,present,konuşurken başkasının sesini ödünç almışım.
+HDM00581,C05,physical_pressure,Fiziksel baskı,Kulak kalıbı mengene gibi kulağımı sıkıyor.,simile,present,kulak kalıbı mengene gibi kulağımı sıkıyor.
+HDM00584,C01,crackling_sound,Çıtırtılı ses algısı,Sozcuklerin arasinda minik kivilcimlar patliyor.,metaphorical,present,sozcuklerin arasinda minik kivilcimlar patliyor.
+HDM00590,C04,low_loudness,Yetersiz ses yüksekliği algısı,Ortam sesinin gücü çekilmiş.,metaphorical,present,ortam sesinin gücü çekilmiş.
+HDM00593,C01,echoing_sound,Yankılı ses algısı,Duyduğum kelimeler kısa bir gecikmeyle tekrar duyuluyor.,direct,present,duyduğum kelimeler kısa bir gecikmeyle tekrar duyuluyor.
+HDM00594,C08,bluetooth_disconnect,Bluetooth bağlantısının kesilmesi,Bluetooth bağlantısı görüşme sırasında kendiliğinden kopuyor.,direct,present,bluetooth bağlantısı görüşme sırasında kendiliğinden kopuyor.
+HDM00602,C03,own_voice_echo,Kendi sesinde yankı,Kendi sesim boş bir tünelde konuşuyormuşum gibi yankılı.,simile,present,kendi sesim boş bir tünelde konuşuyormuşum gibi yankılı.
+HDM00606,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Hızlı konuşanların kelimelerine yetişemiyorum.,direct,present,hızlı konuşanların kelimelerine yetişemiyorum.
+HDM00618,C03,own_voice_hollow,Kendi sesini içi boş algılama,Kendi sesimin içi oyulmuş.,metaphorical,present,kendi sesimin içi oyulmuş.
+HDM00620,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,Sohbet boyunca butun dikkatim tek noktaya kilitleniyor.,metaphorical,present,sohbet boyunca butun dikkatim tek noktaya kilitleniyor.
+HDM00622,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Seslerin sağı solu birbirine karışmış.,metaphorical,present,seslerin sağı solu birbirine karışmış.
+HDM00624,C05,physical_rubbing,Sürtünme,Kalip kulagimi torpuluyor.,metaphorical,present,kalip kulagimi torpuluyor.
+HDM00627,C08,charging_failure,Şarj olmama,Geçmişte cihaz şarj almıyordu ama artık doluyor.,direct,past,geçmişte cihaz şarj almıyordu ama artık doluyor.
+HDM00631,C01,distorted_sound,Bozulmuş ses algısı,Melodinin bazi bolumleri kirilip dagiliyor.,metaphorical,present,melodinin bazi bolumleri kirilip dagiliyor.
+HDM00637,C01,echoing_sound,Yankılı ses algısı,sesler bos bir spor salonunda dolasir gibi yankilaniyor.,simile,present,sesler bos bir spor salonunda dolasir gibi yankilaniyor.
+HDM00646,C08,intermittent_output,Cihaz sesinin kesilmesi,Cihaz bir anlığına sesini kaybediyor.,metaphorical,present,cihaz bir anlığına sesini kaybediyor.
+HDM00649,C05,itching,Kaşıntı,Kulak parcasinin temas ettigi bolgede kasinti oluyor.,direct,present,kulak parcasinin temas ettigi bolgede kasinti oluyor.
+HDM00651,C05,physical_pressure,Fiziksel baskı,Kulagimda dar bir yuzuk takmisim gibi baski var.,simile,present,kulagimda dar bir yuzuk takmisim gibi baski var.
+HDM00657,C04,low_loudness,Yetersiz ses yüksekliği algısı,Genel ses seviyesi neredeyse kisilmis bir radyo gibi dusuk.,simile,present,genel ses seviyesi neredeyse kisilmis bir radyo gibi dusuk.
+HDM00674,C01,artificial_sound,Yapay ses algısı,Tanıdık insanların sesleri doğal tınısını kaybetti.,direct,present,tanıdık insanların sesleri doğal tınısını kaybetti.
+HDM00679,C08,control_failure,Kontrol düğmesi sorunu,Program değiştirme tuşu bastığımda yanıt vermiyor.,direct,present,program değiştirme tuşu bastığımda yanıt vermiyor.
+HDM00696,C08,streaming_issue,Ses aktarımı sorunu,Bağlantı sürse de telefondaki medya sesi cihaza ulaşmıyor.,direct,present,bağlantı sürse de telefondaki medya sesi cihaza ulaşmıyor.
+HDM00703,C05,heavy_feeling,Ağırlık hissi,Cihaz küçük bir taş asılmış gibi ağır geliyor.,simile,present,cihaz küçük bir taş asılmış gibi ağır geliyor.
+HDM00712,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,Konuşmayı kesince kendi sesim kısa süre daha uzuyor.,direct,present,konuşmayı kesince kendi sesim kısa süre daha uzuyor.
+HDM00721,C08,intermittent_output,Cihaz sesinin kesilmesi,cihazın çıkışı temassızlık yapan bir radyo gibi kesiliyor.,simile,present,cihazın çıkışı temassızlık yapan bir radyo gibi kesiliyor.
+HDM00724,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,"Önceleri dinlemek için bütün dikkatimi vermem gerekirdi, şimdi gerek kalmıyor.",direct,past,"önceleri dinlemek için bütün dikkatimi vermem gerekirdi, şimdi gerek kalmıyor."
+HDM00725,C02,speech_understanding_group,Birden fazla konuşmacıyı takip etme güçlüğü,Aile sohbetinde birkaç kişi aynı anda konuşunca hiçbirini izleyemiyorum.,direct,present,aile sohbetinde birkaç kişi aynı anda konuşunca hiçbirini izleyemiyorum.
+HDM00729,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Kafedeki gürültü konuşmayı anlamamı engellemiyor.,direct,negated,kafedeki gürültü konuşmayı anlamamı engellemiyor.
+HDM00734,C01,echoing_sound,Yankılı ses algısı,Toplantıda karşımdakinin sesi yankılanıyor.,direct,present,toplantıda karşımdakinin sesi yankılanıyor.
+HDM00750,C05,loose_fit,Gevşeme veya düşme,Cihaz kulağımdan kaçıyor.,metaphorical,present,cihaz kulağımdan kaçıyor.
+HDM00751,C01,harsh_sound,Keskin/pürüzlü ses algısı,Seslerin tınısı pürüzlü ve keskin.,direct,present,seslerin tınısı pürüzlü ve keskin.
+HDM00756,C05,physical_rubbing,Sürtünme,Kalıp kulağımı törpülüyor.,metaphorical,present,kalıp kulağımı törpülüyor.
+HDM00772,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,Seslerin uzakligi olcegi bozulmus bir harita gibi geliyor.,simile,present,seslerin uzakligi olcegi bozulmus bir harita gibi geliyor.
+HDM00774,C08,control_failure,Kontrol düğmesi sorunu,Cihazın ses kontrol düğmesine basınca değişiklik olmuyor.,direct,present,cihazın ses kontrol düğmesine basınca değişiklik olmuyor.
+HDM00775,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,Telefon görüşmesinde bazı heceleri sürekli kaçırıyorum.,direct,present,telefon görüşmesinde bazı heceleri sürekli kaçırıyorum.
+HDM00781,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Bir ses duyduğumda kaynağını bulmak için etrafa bakmam gerekiyor.,direct,present,bir ses duyduğumda kaynağını bulmak için etrafa bakmam gerekiyor.
+HDM00781,C03,own_voice_muffled,Kendi sesinde boğukluk,"Kendi sesimin berraklığı gitti, kapalı tınlıyor.",direct,present,"kendi sesimin berraklığı gitti, kapalı tınlıyor."
+HDM00782,C01,thin_sound,İnce ve dolgun olmayan ses,"İnsan seslerinde alçak tonları duyamıyorum, sesler zayıf tınlıyor.",direct,present,"insan seslerinde alçak tonları duyamıyorum, sesler zayıf tınlıyor."
+HDM00789,C01,buzzy_sound,Vızıltılı ses algısı,Seslerin üzerinde bir elektrik uğultusu perdesi var.,metaphorical,present,seslerin üzerinde bir elektrik uğultusu perdesi var.
+HDM00807,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,basta televizyondaki diyaloglari anlayamiyordum ama artik takip ediyorum.,direct,past,basta televizyondaki diyaloglari anlayamiyordum ama artik takip ediyorum.
+HDM00814,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,Telefondaki konusma arasina bosluklar birakilmis bir metin gibi geliyor.,simile,present,telefondaki konusma arasina bosluklar birakilmis bir metin gibi geliyor.
+HDM00838,C08,streaming_issue,Ses aktarımı sorunu,Medya sesi cihaza giden yolu bulamıyor.,metaphorical,present,medya sesi cihaza giden yolu bulamıyor.
+HDM00844,C08,pairing_failure,Eşleştirme sorunu,telefon cihazi buluyor ancak eslestirme tamamlanmiyor.,direct,present,telefon cihazi buluyor ancak eslestirme tamamlanmiyor.
+HDM00850,C08,intermittent_output,Cihaz sesinin kesilmesi,Cihazın sesi kullanım sırasında arada tamamen kesiliyor.,direct,present,cihazın sesi kullanım sırasında arada tamamen kesiliyor.
+HDM00888,C03,own_voice_echo,Kendi sesinde yankı,Kendi sesim bana geri donuyor.,metaphorical,present,kendi sesim bana geri donuyor.
+HDM00889,C05,skin_discomfort,Ciltte rahatsızlık,Cihazin temas ettigi deri isyan ediyor.,metaphorical,present,cihazin temas ettigi deri isyan ediyor.
+HDM00906,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Sessizlikte bile cumlenin halkalari kopuyor.,metaphorical,present,sessizlikte bile cumlenin halkalari kopuyor.
+HDM00909,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Seslerin sagi solu birbirine karismis.,metaphorical,present,seslerin sagi solu birbirine karismis.
+HDM00927,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Hızlı cümleler geçip giden trenler gibi yakalanamıyor.,simile,present,hızlı cümleler geçip giden trenler gibi yakalanamıyor.
+HDM00949,C01,thin_sound,İnce ve dolgun olmayan ses,"Müzikte seslerin dolgunluğu yok, ton çok ince.",direct,present,"müzikte seslerin dolgunluğu yok, ton çok ince."
+HDM00961,C08,pairing_failure,Eşleştirme sorunu,Eslestirme yuvasina girmeyen bir fis gibi tamamlanmiyor.,simile,present,eslestirme yuvasina girmeyen bir fis gibi tamamlanmiyor.
+HDM00961,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Sagdan ve soldan gelen sesleri karistirmiyorum.,direct,negated,sagdan ve soldan gelen sesleri karistirmiyorum.
+HDM00961,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Kalabalikta sozler ugultunun altinda kalan bir yazi gibi secilmiyor.,simile,present,kalabalikta sozler ugultunun altinda kalan bir yazi gibi secilmiyor.
+HDM00977,C01,thin_sound,İnce ve dolgun olmayan ses,Müziğin gövdesi çekilip alınmış.,metaphorical,present,müziğin gövdesi çekilip alınmış.
+HDM01015,C02,speech_understanding_phone,Telefon konuşmalarını anlama güçlüğü,Telefonda sözcükleri birer birer toplamak zorunda kalıyorum.,metaphorical,present,telefonda sözcükleri birer birer toplamak zorunda kalıyorum.
+HDM01016,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,Market gurultusunde kasiyerin ne dedigini anlayamiyorum.,direct,present,market gurultusunde kasiyerin ne dedigini anlayamiyorum.
+HDM01030,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,Önümdeki sesle arkamdaki sesi ayırt edemiyorum.,direct,present,önümdeki sesle arkamdaki sesi ayırt edemiyorum.
+HDM01033,C01,dull_sound,Donuk ses algısı,Seslerde canlılık ve parlaklık hissedemiyorum.,direct,present,seslerde canlılık ve parlaklık hissedemiyorum.
+HDM01034,C05,physical_fit,Fiziksel uyum sorunu,Kalıbı hangi konumda taksam da rahatça oturmuyor.,direct,present,kalıbı hangi konumda taksam da rahatça oturmuyor.
+HDM01039,C08,pairing_failure,Eşleştirme sorunu,Eşleştirme yuvasına girmeyen bir fiş gibi tamamlanmıyor.,simile,present,eşleştirme yuvasına girmeyen bir fiş gibi tamamlanmıyor.
+HDM01047,C03,own_voice_echo,Kendi sesinde yankı,bir sey soyledigimde kendi sesim yanki yapiyor.,direct,present,bir sey soyledigimde kendi sesim yanki yapiyor.
+HDM01058,C01,distorted_sound,Bozulmuş ses algısı,Yüksek notalarda müzik sesi bozuluyor.,direct,present,yüksek notalarda müzik sesi bozuluyor.
+HDM01081,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Diğer odadan bana seslenen kişinin kelimelerini seçemiyorum.,direct,present,diğer odadan bana seslenen kişinin kelimelerini seçemiyorum.
+HDM01094,C08,device_start_failure,Cihazı açma sorunu,Cihaz uykusundan uyanmıyor.,metaphorical,present,cihaz uykusundan uyanmıyor.
+HDM01110,C04,sudden_loud_sound,Ani seslerden rahatsızlık,kapi aniden kapaninca sesi beni cok rahatsiz ediyor.,direct,present,kapi aniden kapaninca sesi beni cok rahatsiz ediyor.
+HDM01120,C01,buzzy_sound,Vızıltılı ses algısı,Müziğe kanat çırpan bir böcek gibi vızıltı karışıyor.,simile,present,müziğe kanat çırpan bir böcek gibi vızıltı karışıyor.
+HDM01137,C06,listening_effort,Artmış dinleme çabası,Bir sohbeti takip etmek benim icin zahmetli oluyor.,direct,present,bir sohbeti takip etmek benim icin zahmetli oluyor.
+HDM01168,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Karşımdaki hızlı konuşunca kelimeler yarışıyor.,metaphorical,present,karşımdaki hızlı konuşunca kelimeler yarışıyor.
+HDM01171,C08,streaming_issue,Ses aktarımı sorunu,telefon sesi kapali bir kanalin icinde kalmis gibi aktarilmiyor.,simile,present,telefon sesi kapali bir kanalin icinde kalmis gibi aktarilmiyor.
+HDM01183,C04,loud_environment,Ortam sesini fazla yüksek algılama,Sokaktaki genel ses seviyesi bana fazla yuksek geliyor.,direct,present,sokaktaki genel ses seviyesi bana fazla yuksek geliyor.
+HDM01200,C01,buzzy_sound,Vızıltılı ses algısı,Seslerin uzerinde bir elektrik ugultusu perdesi var.,metaphorical,present,seslerin uzerinde bir elektrik ugultusu perdesi var.
+HDM01204,C01,crackling_sound,Çıtırtılı ses algısı,Sözcüklerin arasında minik kıvılcımlar patlıyor.,metaphorical,present,sözcüklerin arasında minik kıvılcımlar patlıyor.
+HDM01211,C05,physical_pain,Fiziksel ağrı,kalibin temas ettigi yerde sizi dolasiyor.,metaphorical,present,kalibin temas ettigi yerde sizi dolasiyor.
+HDM01230,C08,intermittent_output,Cihaz sesinin kesilmesi,cihazin sesi kullanim sirasinda arada tamamen kesiliyor.,direct,present,cihazin sesi kullanim sirasinda arada tamamen kesiliyor.
+HDM01243,C03,own_voice_echo,Kendi sesinde yankı,Kendi sesim bana geri dönüyor.,metaphorical,present,kendi sesim bana geri dönüyor.
+HDM01248,C04,low_loudness,Yetersiz ses yüksekliği algısı,ortam sesinin gucu cekilmis.,metaphorical,present,ortam sesinin gucu cekilmis.
+HDM01262,C03,own_voice_muffled,Kendi sesinde boğukluk,Konuştuğumda kendi sesim boğuk duyuluyor.,direct,present,konuştuğumda kendi sesim boğuk duyuluyor.
+HDM01274,C01,buzzy_sound,Vızıltılı ses algısı,Konuşmanın yanında sürekli hafif vızıltılı bir ton var.,direct,present,konuşmanın yanında sürekli hafif vızıltılı bir ton var.
+HDM01299,C02,speech_in_noise,Gürültüde konuşmayı anlama güçlüğü,kafedeki gurultu konusmayi anlamami engellemiyor.,direct,negated,kafedeki gurultu konusmayi anlamami engellemiyor.
+HDM01311,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Birisi acele konustugunda soylediklerinin bir kismini kaciriyorum.,direct,present,birisi acele konustugunda soylediklerinin bir kismini kaciriyorum.
+HDM01314,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,ses yonu ters cevrilmis bir sahne gibi onu arkayi karistiriyor.,simile,present,ses yonu ters cevrilmis bir sahne gibi onu arkayi karistiriyor.
+HDM01315,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,sesler ters cevrilmis bir yon levhasi gibi sagla solu karistiriyor.,simile,present,sesler ters cevrilmis bir yon levhasi gibi sagla solu karistiriyor.
+HDM01335,C08,charging_failure,Şarj olmama,Şarjdayken pil boş bir depo olarak kalıyor.,metaphorical,present,şarjdayken pil boş bir depo olarak kalıyor.
+HDM01342,C04,loud_environment,Ortam sesini fazla yüksek algılama,Cevremdeki seslerin cogu gereginden guclu ve rahatsiz edici.,direct,present,cevremdeki seslerin cogu gereginden guclu ve rahatsiz edici.
+HDM01351,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Televizyondaki haberlerde spikerin soylediklerini kaciriyorum.,direct,present,televizyondaki haberlerde spikerin soylediklerini kaciriyorum.
+HDM01356,C08,feedback_whistle,Cihazdan ötme sesi,Cihazdan ince bir duduk gibi otme sesi geliyor.,simile,present,cihazdan ince bir duduk gibi otme sesi geliyor.
+HDM01371,C03,own_voice_echo,Kendi sesinde yankı,Kendi sesim bos bir tunelde konusuyormusum gibi yankili.,simile,present,kendi sesim bos bir tunelde konusuyormusum gibi yankili.
+HDM01381,C08,intermittent_output,Cihaz sesinin kesilmesi,Cihazin cikisi temassizlik yapan bir radyo gibi kesiliyor.,simile,present,cihazin cikisi temassizlik yapan bir radyo gibi kesiliyor.
+HDM01383,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Diger odadan bana seslenen kisinin kelimelerini secemiyorum.,direct,present,diger odadan bana seslenen kisinin kelimelerini secemiyorum.
+HDM01383,C07,distance_perception,Ses kaynağı uzaklığını belirleme güçlüğü,Uzaktaki kisinin sesini hemen yanimdaymis gibi duyuyorum.,direct,present,uzaktaki kisinin sesini hemen yanimdaymis gibi duyuyorum.
+HDM01386,C01,echoing_sound,Yankılı ses algısı,Her ses kendi gölgesini peşine takıyor.,metaphorical,present,her ses kendi gölgesini peşine takıyor.
+HDM01393,C02,speech_understanding_fast,Hızlı konuşmayı anlama güçlüğü,Hizli cumleler gecip giden trenler gibi yakalanamiyor.,simile,present,hizli cumleler gecip giden trenler gibi yakalanamiyor.
+HDM01397,C03,own_voice_vibration,Kendi sesinde titreşim hissi,Konuşurken kendi sesim kulaklarımda titreşim yapıyor.,direct,present,konuşurken kendi sesim kulaklarımda titreşim yapıyor.
+HDM01403,C01,crackling_sound,Çıtırtılı ses algısı,sesler arasinda kuru dallar kiriliyormus gibi citirtilar var.,simile,present,sesler arasinda kuru dallar kiriliyormus gibi citirtilar var.
+HDM01407,C05,physical_fit,Fiziksel uyum sorunu,Kalibi hangi konumda taksam da rahatca oturmuyor.,direct,present,kalibi hangi konumda taksam da rahatca oturmuyor.
+HDM01506,C05,skin_discomfort,Ciltte rahatsızlık,Cihazın temas ettiği ciltte kızarıklık ve rahatsızlık oluşuyor.,direct,present,cihazın temas ettiği ciltte kızarıklık ve rahatsızlık oluşuyor.
+HDM01509,C01,echoing_sound,Yankılı ses algısı,Toplantida karsimdakinin sesi yankilaniyor.,direct,present,toplantida karsimdakinin sesi yankilaniyor.
+HDM01524,C01,unclear_sound,Bulanık/net olmayan ses,Sesler buğulu bir camın arkasından gelir gibi belirsiz.,simile,present,sesler buğulu bir camın arkasından gelir gibi belirsiz.
+HDM01546,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,Onumdeki sesle arkamdaki sesi ayirt edemiyorum.,direct,present,onumdeki sesle arkamdaki sesi ayirt edemiyorum.
+HDM01566,C05,physical_rubbing,Sürtünme,basimi cevirince cihazin derime surtundugunu hissediyorum.,direct,present,basimi cevirince cihazin derime surtundugunu hissediyorum.
+HDM01601,C08,pairing_failure,Eşleştirme sorunu,Telefonla cihaz bir turlu el sikisamiyor.,metaphorical,present,telefonla cihaz bir turlu el sikisamiyor.
+HDM01628,C01,metallic_sound,Metalik ses algısı,Insanlar konusurken sesleri metal plakaya vurulmus gibi cikiyor.,simile,present,ınsanlar konusurken sesleri metal plakaya vurulmus gibi cikiyor.
+HDM01643,C08,feedback_whistle,Cihazdan ötme sesi,Cihaz kendi kendine islik caliyor.,metaphorical,present,cihaz kendi kendine islik caliyor.
+HDM01656,C02,speech_understanding_tv,Televizyon konuşmalarını anlama güçlüğü,Televizyondaki konusmalar harfleri dusmus bir altyazi gibi eksik geliyor.,simile,present,televizyondaki konusmalar harfleri dusmus bir altyazi gibi eksik geliyor.
+HDM01681,C01,metallic_sound,Metalik ses algısı,Kapıdan gelen sesin tınısı metalik geliyor.,direct,present,kapıdan gelen sesin tınısı metalik geliyor.
+HDM01699,C06,listening_fatigue,Dinlemeye bağlı yorgunluk,Uzun bir sohbetin sonunda dinlemekten cok yoruluyorum.,direct,present,uzun bir sohbetin sonunda dinlemekten cok yoruluyorum.
+HDM01740,C05,physical_fit,Fiziksel uyum sorunu,Kulak parçası kulağımın şekline tam uymuyor.,direct,present,kulak parçası kulağımın şekline tam uymuyor.
+HDM01743,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Konusurken kendi sesim megafonla konusuyormusum gibi guclu.,simile,present,konusurken kendi sesim megafonla konusuyormusum gibi guclu.
+HDM01765,C05,physical_pressure,Fiziksel baskı,Cihaz kulagimin icinde fiziksel baski yapiyor.,direct,present,cihaz kulagimin icinde fiziksel baski yapiyor.
+HDM01772,C01,harsh_sound,Keskin/pürüzlü ses algısı,Konuşmada bazı sesler sert ve rahatsız edici tınlıyor.,direct,present,konuşmada bazı sesler sert ve rahatsız edici tınlıyor.
+HDM01777,C01,muffled_sound,Boğuk ses algısı,Evde duyduğum seslerin üzeri kapalı ve mat.,direct,present,evde duyduğum seslerin üzeri kapalı ve mat.
+HDM01785,C05,loose_fit,Gevşeme veya düşme,cihaz kulagimdan kaciyor.,metaphorical,present,cihaz kulagimdan kaciyor.
+HDM01835,C08,bluetooth_disconnect,Bluetooth bağlantısının kesilmesi,Bluetooth baglantisi gevsek bir kablo gibi kopup geliyor.,simile,present,bluetooth baglantisi gevsek bir kablo gibi kopup geliyor.
+HDM01859,C05,skin_discomfort,Ciltte rahatsızlık,Cihazin temas ettigi ciltte kizariklik ve rahatsizlik olusuyor.,direct,present,cihazin temas ettigi ciltte kizariklik ve rahatsizlik olusuyor.
+HDM01890,C01,metallic_sound,Metalik ses algısı,kapidan gelen sesin tinisi metalik geliyor.,direct,present,kapidan gelen sesin tinisi metalik geliyor.
+HDM01964,C08,charging_failure,Şarj olmama,sarjdayken pil bos bir depo olarak kaliyor.,metaphorical,present,sarjdayken pil bos bir depo olarak kaliyor.
+HDM01964,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,"onceleri kendi sesimi asiri pes duyuyordum, artik oyle degil.",direct,past,"onceleri kendi sesimi asiri pes duyuyordum, artik oyle degil."
+HDM01964,C04,sudden_loud_sound,Ani seslerden rahatsızlık,kapi carpinca ses ustume saldiriyor.,metaphorical,present,kapi carpinca ses ustume saldiriyor.
+HDM01985,C08,control_failure,Kontrol düğmesi sorunu,cihazin ses kontrol dugmesine basinca degisiklik olmuyor.,direct,present,cihazin ses kontrol dugmesine basinca degisiklik olmuyor.
+HDM02032,C03,own_voice_muffled,Kendi sesinde boğukluk,Kendi sesim agzimi bir kumasla ortmusum gibi boguk geliyor.,simile,present,kendi sesim agzimi bir kumasla ortmusum gibi boguk geliyor.
+HDM02056,C04,sudden_loud_sound,Ani seslerden rahatsızlık,beklenmedik bir ses ciktiginda asiri yuksek duyuyorum.,direct,present,beklenmedik bir ses ciktiginda asiri yuksek duyuyorum.
+HDM02120,C08,charging_failure,Şarj olmama,Cihaz sarjda bos muslugun altinda bekleyen bardak gibi dolmuyor.,simile,present,cihaz sarjda bos muslugun altinda bekleyen bardak gibi dolmuyor.
+HDM02148,C08,control_failure,Kontrol düğmesi sorunu,cihaz dugmesi bosta donen bir anahtar gibi ise yaramiyor.,simile,present,cihaz dugmesi bosta donen bir anahtar gibi ise yaramiyor.
+HDM02206,C01,harsh_sound,Keskin/pürüzlü ses algısı,Kelimelerin keskin kenarları var.,metaphorical,present,kelimelerin keskin kenarları var.
+HDM02214,C05,physical_pain,Fiziksel ağrı,Cihazin degdigi yer kucuk bir diken batiyormus gibi aciyor.,simile,present,cihazin degdigi yer kucuk bir diken batiyormus gibi aciyor.
+HDM02214,C01,dull_sound,Donuk ses algısı,Muzik rengi solmus bir resim gibi donuk duyuluyor.,simile,present,muzik rengi solmus bir resim gibi donuk duyuluyor.
+HDM02215,C03,own_voice_echo,Kendi sesinde yankı,Konusurken soylediklerimin yankisini da duyuyorum.,direct,present,konusurken soylediklerimin yankisini da duyuyorum.
+HDM02226,C07,direction_uncertain,Ses kaynağının yönünü belirleme güçlüğü,Sesler yonunu kaybediyor.,metaphorical,present,sesler yonunu kaybediyor.
+HDM02327,C01,harsh_sound,Keskin/pürüzlü ses algısı,seslerin tinisi puruzlu ve keskin.,direct,present,seslerin tinisi puruzlu ve keskin.
+HDM02337,C08,streaming_issue,Ses aktarımı sorunu,medya sesi cihaza giden yolu bulamiyor.,metaphorical,present,medya sesi cihaza giden yolu bulamiyor.
+HDM02343,C08,battery_life,Kısa pil/şarj ömrü,Cihazin pili bekledigimden hizli bitiyor.,direct,present,cihazin pili bekledigimden hizli bitiyor.
+HDM02380,C06,listening_effort,Artmış dinleme çabası,Konusmayi anlamak icin normalden cok caba harciyorum.,direct,present,konusmayi anlamak icin normalden cok caba harciyorum.
+HDM02422,C08,intermittent_output,Cihaz sesinin kesilmesi,Cihaz bir anligina sesini kaybediyor.,metaphorical,present,cihaz bir anligina sesini kaybediyor.
+HDM02424,C03,own_voice_hollow,Kendi sesini içi boş algılama,Kendi sesim bos bir varilin icinden gelir gibi tinliyor.,simile,present,kendi sesim bos bir varilin icinden gelir gibi tinliyor.
+HDM02513,C04,loud_environment,Ortam sesini fazla yüksek algılama,cevrenin sesi uzerime yigiliyor.,metaphorical,present,cevrenin sesi uzerime yigiliyor.
+HDM02685,C01,muffled_sound,Boğuk ses algısı,insan sesleri cihaz takiliyken fazla boguk geliyor.,direct,present,insan sesleri cihaz takiliyken fazla boguk geliyor.
+HDM02685,C08,charging_failure,Şarj olmama,gecmiste cihaz sarj almiyordu ama artik doluyor.,direct,past,gecmiste cihaz sarj almiyordu ama artik doluyor.
+HDM02685,C06,concentration_effort,Dinleme sırasında yoğun dikkat gereksinimi,konusmayi kacirmamak icin tum dikkatimi dinlemeye vermeliyim.,direct,present,konusmayi kacirmamak icin tum dikkatimi dinlemeye vermeliyim.
+HDM02691,C02,speech_understanding_group,Birden fazla konuşmacıyı takip etme güçlüğü,toplantida araya giren kisilerin soylediklerini kaciriyorum.,direct,present,toplantida araya giren kisilerin soylediklerini kaciriyorum.
+HDM02792,C08,battery_life,Kısa pil/şarj ömrü,Cihaz sarji bir cirpida yutuyor.,metaphorical,present,cihaz sarji bir cirpida yutuyor.
+HDM02869,C04,specific_sound_discomfort,Belirli seslerden rahatsızlık,Poset hisirtisi kulagimi deliyor.,metaphorical,present,poset hisirtisi kulagimi deliyor.
+HDM02880,C05,loose_fit,Gevşeme veya düşme,Ilk kalibim kulagimdan kayardi; artik yerinde duruyor.,direct,past,ılk kalibim kulagimdan kayardi; artik yerinde duruyor.
+HDM02899,C01,muffled_sound,Boğuk ses algısı,Insan sesleri cihaz takiliyken fazla boguk geliyor.,direct,present,ınsan sesleri cihaz takiliyken fazla boguk geliyor.
+HDM02959,C01,echoing_sound,Yankılı ses algısı,Her ses kendi golgesini pesine takiyor.,metaphorical,present,her ses kendi golgesini pesine takiyor.
+HDM02979,C05,physical_pain,Fiziksel ağrı,Cihaz uzun sure takili kalinca kulagim agriyor.,direct,present,cihaz uzun sure takili kalinca kulagim agriyor.
+HDM03018,C03,own_voice_vibration,Kendi sesinde titreşim hissi,konusunca kendi sesim titresen bir telefon gibi hissediliyor.,simile,present,konusunca kendi sesim titresen bir telefon gibi hissediliyor.
+HDM03021,C08,device_start_failure,Cihazı açma sorunu,cihaz kontak almayan bir araba gibi acilmiyor.,simile,present,cihaz kontak almayan bir araba gibi acilmiyor.
+HDM03031,C06,listening_effort,Artmış dinleme çabası,Dinlerken agir bir kapiyi itiyormus gibi ugrasiyorum.,simile,present,dinlerken agir bir kapiyi itiyormus gibi ugrasiyorum.
+HDM03058,C03,own_voice_loud,Kendi sesini fazla yüksek algılama,Normal sesle konustugum hâlde kendi sesimi cok yuksek duyuyorum.,direct,present,normal sesle konustugum hâlde kendi sesimi cok yuksek duyuyorum.
+HDM03073,C08,battery_life,Kısa pil/şarj ömrü,Cihazin sarji delik bir kovadaki su gibi hizla azaliyor.,simile,present,cihazin sarji delik bir kovadaki su gibi hizla azaliyor.
+HDM03159,C07,left_right_confusion,Sağ-sol ses yönü karışıklığı,Biri cagirinca sesin sagdan mi soldan mi geldigini karistiriyorum.,direct,present,biri cagirinca sesin sagdan mi soldan mi geldigini karistiriyorum.
+HDM03303,C02,speech_understanding_distance,Uzaktan konuşmayı anlama güçlüğü,Mesafe arttikca kelimeler eriyor.,metaphorical,present,mesafe arttikca kelimeler eriyor.
+HDM03366,C01,metallic_sound,Metalik ses algısı,Cihazla dinleyince seslerde demir tinisi duyuyorum.,direct,present,cihazla dinleyince seslerde demir tinisi duyuyorum.
+HDM03367,C02,speech_understanding_quiet,Sessiz ortamda konuşmayı anlama güçlüğü,Sessiz bir salonda yuz yuze konusmayi takip edemiyorum.,direct,present,sessiz bir salonda yuz yuze konusmayi takip edemiyorum.
+HDM03476,C05,heavy_feeling,Ağırlık hissi,Bir sure takinca kulak arkamda yuk hissediyorum.,direct,present,bir sure takinca kulak arkamda yuk hissediyorum.
+HDM03515,C05,loose_fit,Gevşeme veya düşme,"Kulaktaki parca yerinde durmuyor, dusecek gibi oluyor.",direct,present,"kulaktaki parca yerinde durmuyor, dusecek gibi oluyor."
+HDM03523,C05,physical_pain,Fiziksel ağrı,kulak parcasi kulagimin temas noktasinda aci yapiyor.,direct,present,kulak parcasi kulagimin temas noktasinda aci yapiyor.
+HDM03531,C04,loud_environment,Ortam sesini fazla yüksek algılama,ortam sesleri sesi sonuna kadar acilmis hoparlor gibi yuksek.,simile,present,ortam sesleri sesi sonuna kadar acilmis hoparlor gibi yuksek.
+HDM03535,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,kendi sesim kontrbasin derin notalari gibi kalin geliyor.,simile,present,kendi sesim kontrbasin derin notalari gibi kalin geliyor.
+HDM03614,C08,charging_failure,Şarj olmama,Sarj unitesindeyken pil seviyesi hic yukselmiyor.,direct,present,sarj unitesindeyken pil seviyesi hic yukselmiyor.
+HDM03627,C07,front_back_confusion,Ön-arka ses yönü karışıklığı,"Duydugum sesler onu arkaya, arkayi one tasiyor.",metaphorical,present,"duydugum sesler onu arkaya, arkayi one tasiyor."
+HDM03631,C05,itching,Kaşıntı,Kulagim ince tuy dokunuyormus gibi kasiniyor.,simile,present,kulagim ince tuy dokunuyormus gibi kasiniyor.
+HDM03735,C08,battery_life,Kısa pil/şarj ömrü,tam sarjdan sonra cok kisa sure kullanabiliyorum.,direct,present,tam sarjdan sonra cok kisa sure kullanabiliyorum.
+HDM03780,C04,sudden_loud_sound,Ani seslerden rahatsızlık,aniden cikan sesler patlayan bir balon gibi beni irkiltiyor.,simile,present,aniden cikan sesler patlayan bir balon gibi beni irkiltiyor.
+HDM04003,C03,own_voice_bassy,Kendi sesinde kalın tonların baskınlığı,kendi sesim pes tonlara gomuluyor.,metaphorical,present,kendi sesim pes tonlara gomuluyor.
+HDM04083,C05,itching,Kaşıntı,Cihazi taktiktan sonra kulagim kasiniyor.,direct,present,cihazi taktiktan sonra kulagim kasiniyor.
+HDM04153,C04,fluctuating_loudness,Ses yüksekliğinde dalgalanma,Ses yuksekligi dalga dalga yukselip iniyor.,metaphorical,present,ses yuksekligi dalga dalga yukselip iniyor.
+HDM04351,C01,harsh_sound,Keskin/pürüzlü ses algısı,kelimelerin keskin kenarlari var.,metaphorical,present,kelimelerin keskin kenarlari var.
+HDM04356,C03,own_voice_muffled,Kendi sesinde boğukluk,"Kendi sesimin berrakligi gitti, kapali tinliyor.",direct,present,"kendi sesimin berrakligi gitti, kapali tinliyor."
+HDM04385,C01,echoing_sound,Yankılı ses algısı,duydugum kelimeler kisa bir gecikmeyle tekrar duyuluyor.,direct,present,duydugum kelimeler kisa bir gecikmeyle tekrar duyuluyor.
+HDM04386,C08,feedback_whistle,Cihazdan ötme sesi,cihaz kulagimdayken tiz bir otme sesi cikariyor.,direct,present,cihaz kulagimdayken tiz bir otme sesi cikariyor.
+HDM04525,C01,thin_sound,İnce ve dolgun olmayan ses,muzigin govdesi cekilip alinmis.,metaphorical,present,muzigin govdesi cekilip alinmis.
+HDM04874,C03,own_voice_resonance,Kendi sesinde uzayan rezonans,konusmayi kesince kendi sesim kisa sure daha uzuyor.,direct,present,konusmayi kesince kendi sesim kisa sure daha uzuyor.
+HDM04977,C08,feedback_whistle,Cihazdan ötme sesi,Cihazin otmesi bazi anlarda tekrar basliyor.,direct,present,cihazin otmesi bazi anlarda tekrar basliyor.

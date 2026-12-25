@@ -1,0 +1,174 @@
+[
+  {
+    "input": "Sesler teneke kutudan geliyormuş gibi oluyor.",
+    "output": {
+      "text": "Sesler teneke kutudan geliyormuş gibi oluyor.",
+      "record_status": "active_complaint",
+      "active_labels": [
+        "C01"
+      ],
+      "evidence_active_labels": [
+        "C07"
+      ],
+      "category_predictions": [
+        {
+          "category": "C01",
+          "category_name": "Ses kalitesi",
+          "score": 0.9916
+        }
+      ],
+      "annotations": [
+        {
+          "category": "C07",
+          "category_name": "Ses lokalizasyonu",
+          "concept_code": "left_right_confusion",
+          "concept": "Sağ-sol ses yönü karışıklığı",
+          "concept_similarity": 0.8676999807357788,
+          "assertion": "present",
+          "evidence_span": {
+            "start": 0,
+            "end": 45,
+            "text": "Sesler teneke kutudan geliyormuş gibi oluyor."
+          },
+          "expression_type": "simile",
+          "metaphor_span": {
+            "start": 7,
+            "end": 37,
+            "text": "teneke kutudan geliyormuş gibi",
+            "expression_type": "simile"
+          },
+          "metaphor_spans": [
+            {
+              "start": 7,
+              "end": 37,
+              "text": "teneke kutudan geliyormuş gibi",
+              "expression_type": "simile"
+            }
+          ],
+          "environment": null,
+          "environment_evidence": null,
+          "contexts": [],
+          "category_supported_by_classifier": false
+        }
+      ],
+      "unmatched_metaphors": [],
+      "modules_agree": false,
+      "disclaimer": "Bu çıktı dilsel analizdir; klinik tanı değildir."
+    }
+  },
+  {
+    "input": "Kendi sesim kafamda yankılanıyor ve kalabalıkta konuşmaları anlayamıyorum.",
+    "output": {
+      "text": "Kendi sesim kafamda yankılanıyor ve kalabalıkta konuşmaları anlayamıyorum.",
+      "record_status": "active_complaint",
+      "active_labels": [
+        "C03"
+      ],
+      "evidence_active_labels": [
+        "C06"
+      ],
+      "category_predictions": [
+        {
+          "category": "C03",
+          "category_name": "Kendi sesinin algılanması",
+          "score": 0.9941
+        }
+      ],
+      "annotations": [
+        {
+          "category": "C06",
+          "category_name": "İşitsel yorgunluk",
+          "concept_code": "concentration_effort",
+          "concept": "Dinleme sırasında yoğun dikkat gereksinimi",
+          "concept_similarity": 0.7522000074386597,
+          "assertion": "present",
+          "evidence_span": {
+            "start": 0,
+            "end": 74,
+            "text": "Kendi sesim kafamda yankılanıyor ve kalabalıkta konuşmaları anlayamıyorum."
+          },
+          "expression_type": "direct",
+          "metaphor_span": null,
+          "metaphor_spans": [],
+          "environment": "crowd",
+          "environment_evidence": {
+            "start": 36,
+            "end": 47,
+            "text": "kalabalıkta"
+          },
+          "contexts": [
+            {
+              "environment": "crowd",
+              "environment_evidence": {
+                "start": 36,
+                "end": 47,
+                "text": "kalabalıkta"
+              }
+            },
+            {
+              "environment": "conversation",
+              "environment_evidence": {
+                "start": 48,
+                "end": 59,
+                "text": "konuşmaları"
+              }
+            }
+          ],
+          "category_supported_by_classifier": false
+        }
+      ],
+      "unmatched_metaphors": [],
+      "modules_agree": false,
+      "disclaimer": "Bu çıktı dilsel analizdir; klinik tanı değildir."
+    }
+  },
+  {
+    "input": "Eskiden sesler çok rahatsız ediciydi ama artık bu sorunu yaşamıyorum.",
+    "output": {
+      "text": "Eskiden sesler çok rahatsız ediciydi ama artık bu sorunu yaşamıyorum.",
+      "record_status": "past_only",
+      "active_labels": [],
+      "evidence_active_labels": [],
+      "category_predictions": [],
+      "annotations": [
+        {
+          "category": "C03",
+          "category_name": "Kendi sesinin algılanması",
+          "concept_code": "own_voice_bassy",
+          "concept": "Kendi sesinde kalın tonların baskınlığı",
+          "concept_similarity": 0.8644999861717224,
+          "assertion": "past",
+          "evidence_span": {
+            "start": 0,
+            "end": 69,
+            "text": "Eskiden sesler çok rahatsız ediciydi ama artık bu sorunu yaşamıyorum."
+          },
+          "expression_type": "direct",
+          "metaphor_span": null,
+          "metaphor_spans": [],
+          "environment": null,
+          "environment_evidence": null,
+          "contexts": [],
+          "category_supported_by_classifier": null
+        }
+      ],
+      "unmatched_metaphors": [],
+      "modules_agree": true,
+      "disclaimer": "Bu çıktı dilsel analizdir; klinik tanı değildir."
+    }
+  },
+  {
+    "input": "Cihazımı kullanırken herhangi bir şikâyetim bulunmuyor.",
+    "output": {
+      "text": "Cihazımı kullanırken herhangi bir şikâyetim bulunmuyor.",
+      "record_status": "no_complaint",
+      "active_labels": [],
+      "evidence_active_labels": [],
+      "category_predictions": [],
+      "annotations": [],
+      "unmatched_metaphors": [],
+      "modules_agree": true,
+      "disclaimer": "Bu çıktı dilsel analizdir; klinik tanı değildir."
+    }
+  }
+]

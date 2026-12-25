@@ -1,0 +1,845 @@
+﻿Model,Kayit ID,Senaryo ID,Metin,Gercek Etiket,Tahmin,Yanlis Pozitif,Yanlis Negatif,Metafor veya Benzetme
+Geleneksel Model,HDM00009,P-C06-listening_effort-5,Bunu da yazmak istedim: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM00031,P-C03-own_voice_resonance-5,Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM00034,P-C02-speech_understanding_fast-6,Cihazla ilgili şöyle yazayım: Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. İletmek istediğim konu bu.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM00035,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Şu an iletmek istediğim bu.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM00059,P-C08-battery_life-6,Aklıma geleni yazayım: Pil eriyen buz gibi hızla tükeniyor. Kısaca böyle anlatabilirim.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM00083,P-C06-concentration_effort-6,Şunu belirtmek istiyorum: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Teşekkür ederim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM00084,P-C07-front_back_confusion-5,Notum soyle: Arkamdaki konusmayi onumden geliyormus saniyorum. Kisaca boyle anlatabilirim.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM00095,P-C04-low_loudness-5,"Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık.",['C04'],"['C01', 'C04']",['C01'],[],False
+Geleneksel Model,HDM00106,P-C07-distance_perception-6,Geri bildirimim şu: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Teşekkür ederim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM00108,P-C03-own_voice_echo-5,Bunu da yazmak istedim: Kendi konuşmamın sesi tekrar tekrar duyuluyor. Şu an iletmek istediğim bu.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM00117,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Kısaca böyle anlatabilirim.,['C05'],"['C05', 'C08']",['C08'],[],True
+Geleneksel Model,HDM00137,P-C06-listening_fatigue-6,Deneyimimi paylaşayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM00151,P-C06-listening_fatigue-6,Aklıma geleni yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM00179,M-fe6e4742942fc89f,Geri bildirimim şu: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bu şekilde ifade edebilirim.,"['C01', 'C07']",['C07'],[],['C01'],True
+Geleneksel Model,HDM00244,M-ed5a045f1f5c50e4,Şöyle anlatabilirim: Cihazın kulakla temas eden biçimi bana uygun değil. Bunun yanında: Sesin şiddeti gelgit gibi sürekli değişiyor. Bunu yazılı olarak ileteyim.,"['C04', 'C05']",['C05'],[],['C04'],True
+Geleneksel Model,HDM00248,P-C02-speech_understanding_group-6,Merhaba. Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM00254,N-validation-010,Şunu da ileteyim: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+Geleneksel Model,HDM00258,P-C01-artificial_sound-5,Dinlediğim sesler işlemeden geçirilmiş kadar yapay.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM00279,P-C06-listening_fatigue-5,Merhaba. Bir süre dinleyince zihinsel yorgunluk hissediyorum. İletmek istediğim konu bu.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM00291,M-11ac52e2920ddca1,sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. cihaz hareket ettikçe kulak arkasındaki temas bölgesini sürtüyor. bunu not olarak iletmek istedim.,"['C05', 'C06']",['C05'],[],['C06'],True
+Geleneksel Model,HDM00292,P-C03-own_voice_echo-5,Şöyle anlatabilirim: Kendi konuşmamın sesi tekrar tekrar duyuluyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM00304,M-37d42787ad2531d1,Deneyimimi paylaşayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. Bir de şu var: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bu şekilde ifade edebilirim.,"['C02', 'C04']",['C04'],[],['C02'],True
+Geleneksel Model,HDM00311,P-C01-unclear_sound-6,sunu eklemek isterim: sesler odaklanmamis bir goruntu gibi bulanik.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM00328,N-validation-038,Not olarak ekliyorum: Daha once dinlemek cok caba istiyordu ama simdi zorlanmiyorum. Not dusmek istedim.,[],['C06'],['C06'],[],False
+Geleneksel Model,HDM00349,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM00374,P-C01-muffled_sound-6,Selamlar. Sesler kulağıma pamuk tıkanmış gibi boğuk duyuluyor. Bu şekilde ifade edebilirim.,['C01'],"['C01', 'C05']",['C05'],[],True
+Geleneksel Model,HDM00377,N-validation-035,Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],['C03'],['C03'],[],False
+Geleneksel Model,HDM00398,P-C07-distance_perception-6,Şöyle bir not bırakayım: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunu not olarak iletmek istedim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM00405,N-validation-009,Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+Geleneksel Model,HDM00418,P-C06-concentration_effort-6,şöyle bir not bırakayım: bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM00420,M-7ba349fa8fc9e048,Bunu da yazmak istedim: Etrafta ses yokken bile bazı konuşma hecelerini kaçırıyorum. Ayrıca şunu ekleyeyim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Şimdilik aktaracaklarım bunlar.,"['C02', 'C06']",['C02'],[],['C06'],True
+Geleneksel Model,HDM00481,P-C03-own_voice_muffled-5,Merhaba. Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM00496,P-C03-own_voice_vibration-6,Kısaca: Sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum. Kısaca böyle anlatabilirim.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM00499,P-C04-sudden_loud_sound-5,Cihazla ilgili şöyle yazayım: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Şu an iletmek istediğim bu.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM00508,P-C08-control_failure-5,Sunu eklemek isterim: Cihazin uzerindeki kumanda tusu calismiyor.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM00514,M-2d124107147df644,Şunu eklemek isterim: Kulağım içine iğne batırılmış gibi acıyor. Bunun yanında: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor.,"['C02', 'C05']",['C05'],[],['C02'],True
+Geleneksel Model,HDM00516,P-C05-loose_fit-6,Notum şöyle: Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.,['C05'],"['C05', 'C08']",['C08'],[],True
+Geleneksel Model,HDM00534,P-C02-speech_understanding_phone-6,Not olarak ekliyorum: Telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor.,['C02'],"['C02', 'C08']",['C08'],[],True
+Geleneksel Model,HDM00542,P-C06-concentration_effort-6,Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bunu yazılı olarak ileteyim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM00548,P-C02-speech_understanding_tv-6,Notum şöyle: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor. Bunu paylaşmak istedim.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM00566,N-validation-037,"Merhaba. Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bilginiz olsun.",[],['C05'],['C05'],[],False
+Geleneksel Model,HDM00571,P-C04-specific_sound_discomfort-6,Notum soyle: Anahtar sakirtisi kucuk civiler batiyormus gibi rahatsiz ediyor.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM00601,M-8f00d2ae73dd6715,Deneyimimi paylaşayım: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor. Telefon cihazı eşleştirme listesine ekleyemiyor. Diğer bir gözlemim şu: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal.,"['C02', 'C08']","['C01', 'C02', 'C08']",['C01'],[],True
+Geleneksel Model,HDM00607,P-C02-speech_understanding_distance-5,Özetle şunu söyleyebilirim: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM00611,P-C07-distance_perception-5,Merhaba. Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Teşekkür ederim.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM00615,M-806e2fe34430aa62,Şöyle bir not bırakayım: Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Bunun yanında: Sesin kaynağı haritada işaretlenmemiş bir nokta gibi belirsiz. Bunun yanında: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu yazılı olarak ileteyim.,"['C06', 'C07']",[],[],"['C06', 'C07']",True
+Geleneksel Model,HDM00694,M-30d435be72638be0,"aklima geleni yazayim: dizideki replikler eksik sayfali bir kitap gibi takip edilemiyor. bunun yaninda: dinlerken cihazdan gelen butun sesler kisa sureligine yok oluyor. bir de su var: once arkamdan gelen sesi onden geliyor saniyordum, artik karistirmiyorum.","['C02', 'C08']",[],[],"['C02', 'C08']",True
+Geleneksel Model,HDM00710,P-C06-listening_fatigue-5,Şunu eklemek isterim: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Şu an iletmek istediğim bu.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM00714,M-f8dc809cc5f9679d,Çocukların tiz çığlıklarını tolere edemiyorum. Bir de şu var: Cihaz Bluetooth üzerinden bağlıyken bağlantısını kaybediyor. Teşekkür ederim.,"['C04', 'C08']",['C08'],[],['C04'],False
+Geleneksel Model,HDM00761,M-a305412288cd373e,Bir süre dinleyince zihinsel yorgunluk hissediyorum. Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bunu da eklemek istedim.,"['C02', 'C06']",[],[],"['C02', 'C06']",False
+Geleneksel Model,HDM00763,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM00766,P-C08-battery_life-6,Pil eriyen buz gibi hızla tükeniyor.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM00794,M-205d6d0f667543f7,Bunu da yazmak istedim: Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. Bunun yanında: Kalıbın temas ettiği yerde basınç hissediyorum. Kısaca böyle anlatabilirim.,"['C02', 'C05']",['C05'],[],['C02'],True
+Geleneksel Model,HDM00832,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Teşekkür ederim.,['C03'],[],[],['C03'],False
+Geleneksel Model,HDM00922,P-C03-own_voice_artificial-5,Şunu belirtmek istiyorum: Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM00933,M-c6ee88fe983c7033,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Diğer bir gözlemim şu: Televizyon açıkken sesini duysam da cümleleri anlayamıyorum.,"['C02', 'C05']",['C02'],[],['C05'],True
+Geleneksel Model,HDM00939,P-C08-feedback_whistle-5,Şunu eklemek isterim: Cihazı takınca aralıklı tiz ıslık işitiyorum. Şu an iletmek istediğim bu.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM00946,P-C02-speech_understanding_phone-6,selamlar. telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. bilginiz olsun.,['C02'],"['C02', 'C08']",['C08'],[],True
+Geleneksel Model,HDM00960,N-validation-033,Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Şimdilik aktaracaklarım bunlar.,[],['C01'],['C01'],[],False
+Geleneksel Model,HDM01004,P-C02-speech_understanding_tv-6,Özetle şunu söyleyebilirim: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor. Kısaca böyle anlatabilirim.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM01048,N-validation-076,Cihazın faturasını e-posta ile gönderir misiniz?,[],['C08'],['C08'],[],False
+Geleneksel Model,HDM01061,P-C02-speech_understanding_phone-6,telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. bilginiz olsun.,['C02'],"['C02', 'C08']",['C08'],[],True
+Geleneksel Model,HDM01066,P-C07-distance_perception-6,Özetle şunu söyleyebilirim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM01075,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. İletmek istediğim konu bu.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM01080,M-f1c44fda97d969a2,Kendi sesim derin bir davul sesi gibi kalın duyuluyor. Kalıp yanlış numara bir ayakkabı gibi oturmuyor. Bunu yazılı olarak ileteyim.,"['C03', 'C05']",['C03'],[],['C05'],True
+Geleneksel Model,HDM01084,P-C06-concentration_effort-6,Şunu da ileteyim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bunu yazılı olarak ileteyim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM01086,P-C08-intermittent_output-5,Merhaba. Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM01091,P-C04-low_loudness-5,"Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bunu not olarak iletmek istedim.",['C04'],[],[],['C04'],False
+Geleneksel Model,HDM01114,M-78c9e2f17a22380c,Geri bildirimim şu: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Ayrıca şunu ekleyeyim: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,"['C06', 'C08']","['C01', 'C06']",['C01'],['C08'],False
+Geleneksel Model,HDM01116,P-C04-specific_sound_discomfort-5,Kısaca: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM01179,P-C03-own_voice_artificial-5,Soyle bir not birakayim: Kendi sesim cihazla farkli ve elektroniklesmis duyuluyor. Bunu not olarak iletmek istedim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM01209,P-C06-listening_fatigue-5,sunu belirtmek istiyorum: bir sure dinleyince zihinsel yorgunluk hissediyorum.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM01224,N-validation-033,Deneyimimi paylaşayım: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Bunu paylaşmak istedim.,[],['C01'],['C01'],[],False
+Geleneksel Model,HDM01233,P-C02-speech_understanding_phone-5,Not olarak ekliyorum: Telefon çalınca açıyorum fakat karşımdakinin ne dediğini anlamıyorum. Bunu paylaşmak istedim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01271,P-C02-speech_understanding_phone-5,Soyle bir not birakayim: Telefon calinca aciyorum fakat karsimdakinin ne dedigini anlamiyorum.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01280,M-2a938bd5b3747dbd,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Ayrıca şunu ekleyeyim: Kalıp yanlış numara bir ayakkabı gibi oturmuyor.,"['C05', 'C06']",['C05'],[],['C06'],True
+Geleneksel Model,HDM01292,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum. Bunu paylaşmak istedim.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM01297,P-C07-left_right_confusion-6,Kısaca: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Bilginiz olsun.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM01320,M-aecf4052ad39a9da,Not olarak ekliyorum: Sesin alt tonları eksik ve tınısı ince kalıyor. Bir de şu var: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,"['C01', 'C06']",['C01'],[],['C06'],True
+Geleneksel Model,HDM01337,P-C03-own_voice_vibration-6,Sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM01348,P-C01-fluctuating_quality-5,şunu belirtmek istiyorum: dinlerken ses kalitesi bazen net bazen bozuk oluyor. not düşmek istedim.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM01359,P-C02-speech_understanding_fast-6,Merhaba. Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. Bunu da eklemek istedim.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM01372,P-C03-own_voice_vibration-6,Geri bildirimim şu: Sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum. Bunu da eklemek istedim.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM01401,M-03b48690fff1264f,"Ben konuşunca alçak frekanslı tını baskın geliyor.
+Dinlerken ses kalitesi bazen net bazen bozuk oluyor.","['C01', 'C03']",[],[],"['C01', 'C03']",False
+Geleneksel Model,HDM01435,M-4b872f9d5e3fe872,"Not olarak ekliyorum: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. Bir de şu var: Ses kaynaklarının yönünü belirlemekte zorlanmıyorum.
+Cihazın ucu ayakkabının sert kenarı gibi sürtünerek rahatsız ediyor.","['C04', 'C05']",['C04'],[],['C05'],True
+Geleneksel Model,HDM01437,P-C03-own_voice_muffled-5,Aklıma geleni yazayım: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM01443,P-C01-artificial_sound-5,Şöyle bir not bırakayım: Dinlediğim sesler işlemeden geçirilmiş kadar yapay.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM01455,P-C04-specific_sound_discomfort-5,Notum şöyle: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM01457,M-1701337800539581,"Cihazla ilgili şöyle yazayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf.
+Cihazı takınca aralıklı tiz ıslık işitiyorum. Not düşmek istedim.","['C04', 'C08']",[],[],"['C04', 'C08']",True
+Geleneksel Model,HDM01482,P-C04-specific_sound_discomfort-5,Özetle şunu söyleyebilirim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM01491,P-C07-left_right_confusion-6,Sag ve sol sesler ayna goruntusu gibi yer degistiriyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM01526,P-C03-own_voice_muffled-5,Kısaca: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. Bunu yazılı olarak ileteyim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM01541,P-C07-distance_perception-5,Notum şöyle: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM01550,N-validation-038,Aklıma geleni yazayım: Daha önce dinlemek çok çaba istiyordu ama şimdi zorlanmıyorum. Bu şekilde ifade edebilirim.,[],['C06'],['C06'],[],False
+Geleneksel Model,HDM01562,P-C01-unclear_sound-6,Notum şöyle: Sesler odaklanmamış bir görüntü gibi bulanık. Bunu yazılı olarak ileteyim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM01608,N-validation-013,Şöyle bir not bırakayım: Cihaz takılıyken kaşıntı olmuyor.,[],['C05'],['C05'],[],False
+Geleneksel Model,HDM01677,P-C01-dull_sound-6,Geri bildirimim şu: Ses tozlanmış bir plak gibi cansız geliyor. Bunu da eklemek istedim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM01678,N-validation-013,Cihaz takılıyken kaşıntı olmuyor.,[],"['C05', 'C08']","['C05', 'C08']",[],False
+Geleneksel Model,HDM01695,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Not düşmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM01725,M-39b39c8a0c9ace26,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Kendi konuşmamın sesi tekrar tekrar duyuluyor.,"['C03', 'C06']",['C06'],[],['C03'],False
+Geleneksel Model,HDM01731,M-18f734da354eb671,Şöyle anlatabilirim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Bir de şu var: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Bilginiz olsun.,"['C06', 'C07']",['C07'],[],['C06'],False
+Geleneksel Model,HDM01746,M-17ee41370bdd9f8c,"ozetle sunu soyleyebilirim: kendi sesim cihazla farkli ve elektroniklesmis duyuluyor.
+cihazin ucu ayakkabinin sert kenari gibi surtunerek rahatsiz ediyor. kisaca boyle anlatabilirim.","['C03', 'C05']",['C01'],['C01'],"['C03', 'C05']",True
+Geleneksel Model,HDM01769,P-C02-speech_understanding_phone-6,Selamlar. Telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. Bunu da eklemek istedim.,['C02'],"['C02', 'C08']",['C08'],[],True
+Geleneksel Model,HDM01804,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Teşekkür ederim.,['C05'],"['C05', 'C08']",['C08'],[],True
+Geleneksel Model,HDM01812,P-C02-speech_understanding_group-6,Geri bildirimim şu: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM01866,P-C03-own_voice_echo-5,Not olarak ekliyorum: Kendi konuşmamın sesi tekrar tekrar duyuluyor. Bu şekilde ifade edebilirim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM01893,N-validation-014,Aklıma geleni yazayım: Konuşmaları anlamak için fazladan efor harcamıyorum.,[],['C06'],['C06'],[],False
+Geleneksel Model,HDM01908,P-C04-low_loudness-6,ozetle sunu soyleyebilirim: cevredeki sesler en dusuk ayardaki bir hoparlor gibi zayif.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM01910,P-C03-own_voice_muffled-5,kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. not düşmek istedim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM01912,P-C02-speech_understanding_fast-5,Özetle şunu söyleyebilirim: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bilginiz olsun.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01927,P-C02-speech_understanding_fast-5,Selamlar. Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01944,P-C02-speech_understanding_group-5,Not olarak ekliyorum: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum. Bu şekilde ifade edebilirim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01976,P-C02-speech_understanding_distance-5,Notum şöyle: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Kısaca böyle anlatabilirim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM01980,P-C04-low_loudness-5,"Cihazla ilgili şöyle yazayım: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bilginiz olsun.",['C04'],[],[],['C04'],False
+Geleneksel Model,HDM02004,N-validation-014,konuşmaları anlamak için fazladan efor harcamıyorum.,[],['C06'],['C06'],[],False
+Geleneksel Model,HDM02012,M-4d048773cf17d0a9,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Ses tozlanmış bir plak gibi cansız geliyor. Ayrıca şunu ekleyeyim: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Bilginiz olsun.","['C01', 'C08']","['C05', 'C08']",['C05'],['C01'],True
+Geleneksel Model,HDM02038,P-C08-streaming_issue-6,Ses aktarimi kesilmis bir iletim hatti gibi calismiyor. Bunu yazili olarak ileteyim.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM02049,M-00fdf6c0f2e16f6a,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Diğer bir gözlemim şu: Cihazı takınca aralıklı tiz ıslık işitiyorum.,"['C06', 'C08']",['C08'],[],['C06'],True
+Geleneksel Model,HDM02065,P-C08-streaming_issue-6,kısaca: ses aktarımı kesilmiş bir iletim hattı gibi çalışmıyor. bunu paylaşmak istedim.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM02066,P-C06-listening_fatigue-6,Soyle bir not birakayim: Sohbetten sonra uzun bir kosudan donmus gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM02077,P-C02-speech_understanding_tv-6,Deneyimimi paylaşayım: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM02085,P-C04-sudden_loud_sound-5,Kısaca: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM02086,P-C07-distance_perception-5,Bunu da yazmak istedim: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Teşekkür ederim.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM02156,M-5b73d16845debaae,Cihazla ilgili şöyle yazayım: Sesler odaklanmamış bir görüntü gibi bulanık. Televizyon açıkken sesini duysam da cümleleri anlayamıyorum. Şu an iletmek istediğim bu.,"['C01', 'C02']",['C02'],[],['C01'],True
+Geleneksel Model,HDM02162,P-C04-sudden_loud_sound-5,Aklıma geleni yazayım: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM02163,N-validation-010,Şunu belirtmek istiyorum: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+Geleneksel Model,HDM02195,M-03c1e6147469eaf1,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor. Diğer bir gözlemim şu: Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Bilginiz olsun.,"['C01', 'C03']",['C01'],[],['C03'],True
+Geleneksel Model,HDM02224,P-C07-left_right_confusion-6,Selamlar. Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Bilginiz olsun.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM02254,M-c4efd8b966b548e6,Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Diğer bir gözlemim şu: Kulak parçasını tekrar tekrar yerine oturtmam gerekiyor. Bunu yazılı olarak ileteyim.,"['C05', 'C07']",['C05'],[],['C07'],True
+Geleneksel Model,HDM02255,M-0e679929093235c5,Bunu da yazmak istedim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bir de şu var: Kutuda uzun süre kalmasına rağmen şarj almıyor. Bunun yanında: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,"['C03', 'C08']","['C02', 'C08']",['C02'],['C03'],False
+Geleneksel Model,HDM02333,P-C06-listening_fatigue-6,Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM02342,P-C07-distance_perception-6,Not olarak ekliyorum: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Kısaca böyle anlatabilirim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM02372,N-validation-011,Bunu da yazmak istedim: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Bu şekilde ifade edebilirim.,[],['C03'],['C03'],[],False
+Geleneksel Model,HDM02393,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Şimdilik aktaracaklarım bunlar.,['C03'],[],[],['C03'],False
+Geleneksel Model,HDM02406,P-C04-sudden_loud_sound-5,Şunu belirtmek istiyorum: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Bu şekilde ifade edebilirim.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM02411,M-11988c0404298511,"özetle şunu söyleyebilirim: sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.
+şarj ünitesi kapalı bir priz gibi cihazı doldurmuyor.","['C07', 'C08']",['C08'],[],['C07'],True
+Geleneksel Model,HDM02445,P-C07-distance_perception-6,şöyle anlatabilirim: ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM02476,P-C02-speech_understanding_fast-5,Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Kısaca böyle anlatabilirim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM02520,P-C07-left_right_confusion-6,Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Bilginiz olsun.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM02545,P-C01-fluctuating_quality-5,Dinlerken ses kalitesi bazen net bazen bozuk oluyor.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM02564,N-validation-035,Notum şöyle: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],['C03'],['C03'],[],False
+Geleneksel Model,HDM02587,P-C06-listening_effort-5,Not olarak ekliyorum: Konusulani yakalamak icin surekli kendimi zorlamam gerekiyor. Bu sekilde ifade edebilirim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM02611,P-C04-fluctuating_loudness-6,Aklıma geleni yazayım: Sesin şiddeti gelgit gibi sürekli değişiyor. Bunu not olarak iletmek istedim.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM02617,P-C02-speech_understanding_fast-6,Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. Şimdilik aktaracaklarım bunlar.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM02693,P-C01-unclear_sound-6,Şöyle bir not bırakayım: Sesler odaklanmamış bir görüntü gibi bulanık. Bu şekilde ifade edebilirim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM02731,P-C06-listening_effort-5,Deneyimimi paylaşayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM02737,P-C07-distance_perception-6,Şunu eklemek isterim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM02743,P-C02-speech_understanding_tv-6,Şunu eklemek isterim: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor. Şimdilik aktaracaklarım bunlar.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM02764,P-C06-listening_fatigue-5,Şunu belirtmek istiyorum: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Teşekkür ederim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM02772,P-C01-distorted_sound-6,Geri bildirimim şu: Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor. Şu an iletmek istediğim bu.,['C01'],['C04'],['C04'],['C01'],True
+Geleneksel Model,HDM02785,P-C04-sudden_loud_sound-5,Not olarak ekliyorum: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Bu şekilde ifade edebilirim.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM02815,M-28b64f6abf8e3d2e,Özetle şunu söyleyebilirim: Çocukların tiz çığlıklarını tolere edemiyorum. Bir de şu var: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor.,"['C02', 'C04']",['C02'],[],['C04'],True
+Geleneksel Model,HDM02845,P-C02-speech_understanding_group-6,Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Şimdilik aktaracaklarım bunlar.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM02865,P-C01-echoing_sound-5,Cihazla ilgili şöyle yazayım: Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı. Bunu not olarak iletmek istedim.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM02879,P-C07-distance_perception-5,Geri bildirimim şu: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Bu şekilde ifade edebilirim.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM02881,M-e9202d927b943372,Çocukların tiz çığlıklarını tolere edemiyorum. Uzaktaki cümleler ufukta kaybolan harfler gibi anlaşılmaz oluyor. Teşekkür ederim.,"['C02', 'C04']",['C02'],[],['C04'],True
+Geleneksel Model,HDM02886,M-a05cb56b38728059,Cihazın kulakla temas eden biçimi bana uygun değil. Bir de şu var: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu paylaşmak istedim.,"['C05', 'C06']",['C05'],[],['C06'],False
+Geleneksel Model,HDM02894,P-C06-listening_fatigue-5,Bir süre dinleyince zihinsel yorgunluk hissediyorum. Not düşmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM02941,P-C04-specific_sound_discomfort-6,cihazla ilgili soyle yazayim: anahtar sakirtisi kucuk civiler batiyormus gibi rahatsiz ediyor. bunu paylasmak istedim.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM02949,P-C03-own_voice_bassy-5,Şunu eklemek isterim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bunu paylaşmak istedim.,['C03'],[],[],['C03'],False
+Geleneksel Model,HDM02958,M-32991025e0332ffb,notum şöyle: cihaz çalıştırılamayan bir bilgisayar gibi açılışta kalıyor. bir süre dinleyince zihinsel yorgunluk hissediyorum. şimdilik aktaracaklarım bunlar.,"['C06', 'C08']",[],[],"['C06', 'C08']",True
+Geleneksel Model,HDM02960,M-2ffc08792471e3d5,"Merhaba. İnsanların sesleri bilgisayarda üretilmiş gibi doğal değil.
+Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Kısaca böyle anlatabilirim.","['C01', 'C07']",['C01'],[],['C07'],True
+Geleneksel Model,HDM02965,P-C01-dull_sound-6,Ses tozlanmış bir plak gibi cansız geliyor.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM02982,P-C02-speech_understanding_distance-5,Cihazla ilgili şöyle yazayım: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Bilginiz olsun.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM02995,P-C04-specific_sound_discomfort-5,çocukların tiz çığlıklarını tolere edemiyorum. şu an iletmek istediğim bu.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM03010,P-C06-listening_fatigue-6,Bunu da yazmak istedim: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03022,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Kısaca böyle anlatabilirim.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM03037,P-C06-listening_effort-5,Deneyimimi paylaşayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Not düşmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03047,P-C04-fluctuating_loudness-5,kisaca: konusmanin ses duzeyi aniden yukseliyor ve sonra kisiliyor. bunu paylasmak istedim.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM03066,P-C03-own_voice_echo-5,Notum şöyle: Kendi konuşmamın sesi tekrar tekrar duyuluyor. Bunu da eklemek istedim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM03068,P-C02-speech_understanding_fast-5,Şöyle bir not bırakayım: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bunu yazılı olarak ileteyim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM03075,P-C08-intermittent_output-5,dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM03111,P-C02-speech_understanding_group-6,Not olarak ekliyorum: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. İletmek istediğim konu bu.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM03128,P-C08-battery_life-6,Şunu da ileteyim: Pil eriyen buz gibi hızla tükeniyor.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM03155,P-C06-listening_fatigue-6,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03169,P-C06-listening_fatigue-5,Notum şöyle: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03170,M-633584651ebd5efe,Cihaz tam dolu olsa bile gün içinde pili tükeniyor. Ayrıca şunu ekleyeyim: Ansızın çarpan ses ani bir şimşek gibi beni sıçratıyor.,"['C04', 'C08']",['C08'],[],['C04'],True
+Geleneksel Model,HDM03177,P-C02-speech_understanding_phone-5,Telefon çalınca açıyorum fakat karşımdakinin ne dediğini anlamıyorum. Şimdilik aktaracaklarım bunlar.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM03204,P-C01-distorted_sound-6,Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor.,['C01'],['C04'],['C04'],['C01'],True
+Geleneksel Model,HDM03205,P-C06-listening_effort-5,Aklıma geleni yazayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bilginiz olsun.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03217,M-e56f226a6d4e5cae,Merhaba. Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. Bunun yanında: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,"['C03', 'C04']","['C01', 'C04']",['C01'],['C03'],True
+Geleneksel Model,HDM03243,P-C08-intermittent_output-5,Şunu belirtmek istiyorum: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM03253,P-C04-fluctuating_loudness-6,Sesin siddeti gelgit gibi surekli degisiyor. Bunu not olarak iletmek istedim.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM03288,P-C07-left_right_confusion-6,Özetle şunu söyleyebilirim: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Not düşmek istedim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM03294,P-C01-dull_sound-6,Ses tozlanmış bir plak gibi cansız geliyor. Bunu not olarak iletmek istedim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM03299,M-6b42932036410bcb,Şunu belirtmek istiyorum: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Ayrıca şunu ekleyeyim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu da eklemek istedim.,"['C06', 'C07']","['C03', 'C07']",['C03'],['C06'],True
+Geleneksel Model,HDM03312,P-C06-listening_fatigue-5,selamlar. bir süre dinleyince zihinsel yorgunluk hissediyorum. bunu da eklemek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03324,M-29982ae81b931b69,Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Diğer bir gözlemim şu: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,"['C04', 'C06']",['C04'],[],['C06'],True
+Geleneksel Model,HDM03345,M-8c7d327fc8288e88,Not olarak ekliyorum: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Diğer bir gözlemim şu: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Bir de şu var: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,"['C04', 'C06']","['C03', 'C05']","['C03', 'C05']","['C04', 'C06']",True
+Geleneksel Model,HDM03351,M-30d31714a9f12ce7,"Şöyle anlatabilirim: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bunun yanında: Dinlediğim sesler berrak değil, ayrıntıları kayboluyor.","['C01', 'C02']",['C01'],[],['C02'],False
+Geleneksel Model,HDM03382,P-C03-own_voice_muffled-5,Notum şöyle: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM03414,P-C02-speech_understanding_group-5,Şunu eklemek isterim: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum. Bilginiz olsun.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM03424,N-validation-009,Not olarak ekliyorum: Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+Geleneksel Model,HDM03441,M-ce38bfbbd4b9da5d,Aklıma geleni yazayım: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bir de şu var: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Bilginiz olsun.,"['C01', 'C02']",['C02'],[],['C01'],True
+Geleneksel Model,HDM03466,P-C01-fluctuating_quality-6,Şunu belirtmek istiyorum: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Bunu paylaşmak istedim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM03485,P-C02-speech_understanding_fast-6,Bunu da yazmak istedim: Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM03524,M-364a098ffa98698b,Cihaz takılıyken kaşıntı olmuyor. Bunun yanında: Kendi sesim duvarın öte yanından geliyormuş gibi boğuk. Bir de şu var: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum.,"['C02', 'C03']","['C01', 'C03', 'C05']","['C01', 'C05']",['C02'],True
+Geleneksel Model,HDM03589,P-C07-left_right_confusion-6,Aklıma geleni yazayım: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM03600,P-C07-distance_perception-5,Şöyle bir not bırakayım: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Şu an iletmek istediğim bu.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM03636,P-C02-speech_understanding_distance-5,Not olarak ekliyorum: Karsi kosedeki kisinin konusmasini duysam da cozemiyorum. Bilginiz olsun.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM03673,P-C06-listening_fatigue-6,geri bildirimim şu: sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03686,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03687,P-C01-fluctuating_quality-6,Kısaca: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Teşekkür ederim.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM03699,P-C06-listening_fatigue-5,Bir süre dinleyince zihinsel yorgunluk hissediyorum. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM03714,P-C06-concentration_effort-6,Bunu da yazmak istedim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03730,P-C08-feedback_whistle-6,Sunu belirtmek istiyorum: Cihaz calan bir duduk gibi ince ses cikariyor. Bunu da eklemek istedim.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM03808,P-C04-low_loudness-5,"Şunu eklemek isterim: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık.",['C04'],[],[],['C04'],False
+Geleneksel Model,HDM03817,N-validation-011,Konuştuğumda kendi sesimi fazla yüksek duymuyorum.,[],['C03'],['C03'],[],False
+Geleneksel Model,HDM03855,P-C03-own_voice_artificial-5,geri bildirimim şu: kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. bunu paylaşmak istedim.,['C03'],"['C01', 'C03']",['C01'],[],False
+Geleneksel Model,HDM03869,P-C06-concentration_effort-6,Şunu eklemek isterim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03881,P-C03-own_voice_vibration-6,sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum. bilginiz olsun.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM03882,P-C08-battery_life-6,selamlar. pil eriyen buz gibi hizla tukeniyor. kisaca boyle anlatabilirim.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM03883,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,['C04'],['C08'],['C08'],['C04'],False
+Geleneksel Model,HDM03885,P-C06-concentration_effort-6,Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bilginiz olsun.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM03905,P-C02-speech_understanding_phone-6,Şunu da ileteyim: Telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. Bunu da eklemek istedim.,['C02'],"['C02', 'C08']",['C08'],[],True
+Geleneksel Model,HDM03934,N-validation-034,Cihazla ilgili şöyle yazayım: Başlangıçta hızlı konuşanları anlayamıyordum; şimdi anlayabiliyorum. Bunu da eklemek istedim.,[],['C02'],['C02'],[],False
+Geleneksel Model,HDM03937,N-validation-037,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bunu da eklemek istedim.",[],['C05'],['C05'],[],False
+Geleneksel Model,HDM03956,M-9102c243e7d22e48,Özetle şunu söyleyebilirim: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Diğer bir gözlemim şu: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,"['C01', 'C04']","['C01', 'C08']",['C08'],['C04'],True
+Geleneksel Model,HDM03962,M-2544839bf24a20b7,"sunu da ileteyim: bir sure dinleyince zihinsel yorgunluk hissediyorum. bunun yaninda: sesimi cikarinca icimde kucuk bir motor calisiyor gibi hissediyorum. ayrica sunu ekleyeyim: cihaz ilk zamanlar cildimi tahris ediyordu, su an tahris olmuyor.","['C03', 'C06']",['C05'],['C05'],"['C03', 'C06']",True
+Geleneksel Model,HDM03983,M-6f5d7bcb6d0a382f,ozetle sunu soyleyebilirim: daha once dinlemek cok caba istiyordu ama simdi zorlanmiyorum. ayrica sunu ekleyeyim: cihazi takinca ortamdaki her sey asiri yuksek duyuluyor. ayrica sunu ekleyeyim: kendi sesim duvarin ote yanindan geliyormus gibi boguk.,"['C03', 'C04']",[],[],"['C03', 'C04']",True
+Geleneksel Model,HDM04008,M-d1d86c9c91e1cf6d,Bunu da yazmak istedim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunun yanında: Ben konuşunca alçak frekanslı tını baskın geliyor.,"['C03', 'C07']",[],[],"['C03', 'C07']",True
+Geleneksel Model,HDM04015,P-C03-own_voice_bassy-5,Geri bildirimim şu: Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],[],[],['C03'],False
+Geleneksel Model,HDM04022,P-C01-fluctuating_quality-6,notum şöyle: sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. şimdilik aktaracaklarım bunlar.,['C01'],[],[],['C01'],True
+Geleneksel Model,HDM04043,M-0cd7ff090c5e5c8b,Kapı kapanınca çıkan ani sesten rahatsız olmuyorum. Bunun yanında: Cihaz çalan bir düdük gibi ince ses çıkarıyor. Bir de şu var: Cihaz kulağımdayken sürekli kaşıma ihtiyacı duyuyorum. Kısaca böyle anlatabilirim.,"['C05', 'C08']","['C04', 'C05', 'C08']",['C04'],[],True
+Geleneksel Model,HDM04047,M-a95228e4bf8a5541,Not olarak ekliyorum: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Ayrıca şunu ekleyeyim: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.,"['C07', 'C08']",['C08'],[],['C07'],True
+Geleneksel Model,HDM04066,P-C06-concentration_effort-6,Şunu eklemek isterim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bunu paylaşmak istedim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04073,P-C04-sudden_loud_sound-6,Selamlar. Ansızın çarpan ses ani bir şimşek gibi beni sıçratıyor. Şimdilik aktaracaklarım bunlar.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM04088,P-C06-concentration_effort-6,Cihazla ilgili şöyle yazayım: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04094,M-d3a728421cae995e,Şunu eklemek isterim: Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor. Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bu şekilde ifade edebilirim.,"['C03', 'C06']",['C03'],[],['C06'],True
+Geleneksel Model,HDM04107,P-C07-distance_perception-5,Merhaba. Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Şu an iletmek istediğim bu.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM04110,P-C04-specific_sound_discomfort-5,Şunu eklemek isterim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Geleneksel Model,HDM04128,M-14f99de9c254bfd8,anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. bir de şu var: kendi konuşmamın sesi tekrar tekrar duyuluyor.,"['C03', 'C04']","['C01', 'C04']",['C01'],['C03'],True
+Geleneksel Model,HDM04144,P-C06-listening_fatigue-5,Selamlar. Bir süre dinleyince zihinsel yorgunluk hissediyorum. Şu an iletmek istediğim bu.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04149,P-C06-listening_effort-5,Özetle şunu söyleyebilirim: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bu şekilde ifade edebilirim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04165,M-d7aaae3d455bd934,Merhaba. Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bunun yanında: Cihazı takarken kulağımda ağrı hissediyorum. Şimdilik aktaracaklarım bunlar.,"['C01', 'C05']",['C05'],[],['C01'],True
+Geleneksel Model,HDM04176,P-C06-concentration_effort-6,Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04182,P-C06-listening_fatigue-5,Bir süre dinleyince zihinsel yorgunluk hissediyorum.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04239,P-C06-listening_fatigue-5,Notum şöyle: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Not düşmek istedim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04243,M-47253b3a118e6488,"Bunu da yazmak istedim: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Ayrıca şunu ekleyeyim: Solumda duran kişiyi sağ tarafımda sanıyorum.
+Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.","['C05', 'C07']","['C01', 'C07']",['C01'],['C05'],True
+Geleneksel Model,HDM04259,P-C06-listening_effort-5,ozetle sunu soyleyebilirim: konusulani yakalamak icin surekli kendimi zorlamam gerekiyor. kisaca boyle anlatabilirim.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04291,P-C07-left_right_confusion-6,soyle bir not birakayim: sag ve sol sesler ayna goruntusu gibi yer degistiriyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04306,P-C01-buzzy_sound-5,Seslere düşük düzeyde bir zırıltı eşlik ediyor. Bilginiz olsun.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04320,P-C02-speech_understanding_distance-5,Şunu belirtmek istiyorum: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Bu şekilde ifade edebilirim.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM04326,P-C02-speech_understanding_group-6,Aklıma geleni yazayım: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM04332,P-C03-own_voice_vibration-6,Sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum. Şimdilik aktaracaklarım bunlar.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM04352,P-C01-artificial_sound-5,Geri bildirimim şu: Dinlediğim sesler işlemeden geçirilmiş kadar yapay. İletmek istediğim konu bu.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04357,P-C06-concentration_effort-6,Merhaba. Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04364,M-9030527810a954ba,"Şunu belirtmek istiyorum: Dinlediğim seslerde özellikle bazı hecelerin tınısı bozulmuş. Bunun yanında: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.
+Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. İletmek istediğim konu bu.","['C01', 'C06']","['C01', 'C03']",['C03'],['C06'],True
+Geleneksel Model,HDM04372,P-C01-echoing_sound-5,Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04381,P-C07-direction_uncertain-5,Sunu da ileteyim: Sokakta duydugum sesin geldigi yonu bulamiyorum. Bu sekilde ifade edebilirim.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM04404,P-C03-own_voice_artificial-6,Bunu da yazmak istedim: Kendi konuşmam bir ses filtresinden geçirilmiş gibi yapay. Not düşmek istedim.,['C03'],[],[],['C03'],True
+Geleneksel Model,HDM04408,P-C01-distorted_sound-6,Özetle şunu söyleyebilirim: Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor. Bunu da eklemek istedim.,['C01'],['C04'],['C04'],['C01'],True
+Geleneksel Model,HDM04413,M-11a9a4337f508cbf,"Merhaba. Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor.
+Bir süre dinleyince zihinsel yorgunluk hissediyorum.","['C02', 'C06']",['C02'],[],['C06'],True
+Geleneksel Model,HDM04420,P-C04-low_loudness-5,"Bunu da yazmak istedim: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bunu yazılı olarak ileteyim.",['C04'],[],[],['C04'],False
+Geleneksel Model,HDM04423,P-C06-listening_effort-6,Bunu da yazmak istedim: Sohbeti anlamak yokus cikmak gibi efor istiyor. Iletmek istedigim konu bu.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04432,P-C07-left_right_confusion-6,Bunu da yazmak istedim: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04436,P-C03-own_voice_bassy-5,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],[],[],['C03'],False
+Geleneksel Model,HDM04465,P-C07-distance_perception-5,Selamlar. Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM04477,M-dade842aafa58eb5,"Selamlar. Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.
+Karşımdan gelen sesin parlaklığı kayboluyor, boğuklaşıyor.","['C01', 'C06']",['C01'],[],['C06'],True
+Geleneksel Model,HDM04491,P-C01-echoing_sound-6,aklıma geleni yazayım: sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. bunu paylaşmak istedim.,['C01'],['C05'],['C05'],['C01'],True
+Geleneksel Model,HDM04523,P-C01-echoing_sound-5,Selamlar. Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı. Bunu da eklemek istedim.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04528,P-C06-listening_effort-5,Not olarak ekliyorum: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bilginiz olsun.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04561,P-C01-fluctuating_quality-5,Selamlar. Dinlerken ses kalitesi bazen net bazen bozuk oluyor. Bilginiz olsun.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04567,P-C06-listening_fatigue-5,Aklıma geleni yazayım: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04579,P-C06-listening_fatigue-6,Aklıma geleni yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04582,P-C01-artificial_sound-5,Şunu eklemek isterim: Dinlediğim sesler işlemeden geçirilmiş kadar yapay. Şimdilik aktaracaklarım bunlar.,['C01'],[],[],['C01'],False
+Geleneksel Model,HDM04591,P-C07-distance_perception-6,Cihazla ilgili şöyle yazayım: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04594,P-C04-sudden_loud_sound-6,Kısaca: Ansızın çarpan ses ani bir şimşek gibi beni sıçratıyor. Şimdilik aktaracaklarım bunlar.,['C04'],[],[],['C04'],True
+Geleneksel Model,HDM04617,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.,['C05'],"['C05', 'C08']",['C08'],[],True
+Geleneksel Model,HDM04649,P-C07-left_right_confusion-6,Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Kısaca böyle anlatabilirim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04657,P-C08-bluetooth_disconnect-6,Cihazla ilgili soyle yazayim: Baglanti yerinden cikan fis gibi surekli kesiliyor.,['C08'],[],[],['C08'],True
+Geleneksel Model,HDM04683,P-C01-echoing_sound-6,cihazla ilgili soyle yazayim: sesler uzun bir koridordan geri doner gibi kulagima ulasiyor. iletmek istedigim konu bu.,['C01'],['C05'],['C05'],['C01'],True
+Geleneksel Model,HDM04702,P-C07-distance_perception-6,Merhaba. Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04710,M-f79d99a35cf83923,"Şunu da ileteyim: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.
+Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Şu an iletmek istediğim bu.","['C02', 'C07']",[],[],"['C02', 'C07']",False
+Geleneksel Model,HDM04725,M-1a2a4e21c91e82be,Deneyimimi paylaşayım: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bir de şu var: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Konuştuğumda kendi sesimi fazla yüksek duymuyorum. İletmek istediğim konu bu.,"['C04', 'C07']","['C03', 'C07']",['C03'],['C04'],True
+Geleneksel Model,HDM04730,M-604be50339e99b04,Selamlar. Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bunun yanında: Seslere düşük düzeyde bir zırıltı eşlik ediyor. Teşekkür ederim.,"['C01', 'C08']",['C01'],[],['C08'],False
+Geleneksel Model,HDM04738,P-C07-distance_perception-5,Kısaca: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM04753,P-C08-intermittent_output-5,Şunu da ileteyim: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor.,['C08'],[],[],['C08'],False
+Geleneksel Model,HDM04755,P-C02-speech_understanding_fast-6,Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor.,['C02'],[],[],['C02'],True
+Geleneksel Model,HDM04797,N-validation-012,Cihazla ilgili şöyle yazayım: Kapı kapanınca çıkan ani sesten rahatsız olmuyorum.,[],['C04'],['C04'],[],False
+Geleneksel Model,HDM04807,P-C01-echoing_sound-6,Şunu belirtmek istiyorum: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor.,['C01'],['C05'],['C05'],['C01'],True
+Geleneksel Model,HDM04819,P-C02-speech_understanding_fast-5,Cihazla ilgili şöyle yazayım: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum.,['C02'],[],[],['C02'],False
+Geleneksel Model,HDM04821,P-C06-concentration_effort-6,Not olarak ekliyorum: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,['C06'],[],[],['C06'],True
+Geleneksel Model,HDM04826,P-C06-listening_fatigue-5,Şöyle anlatabilirim: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,['C06'],[],[],['C06'],False
+Geleneksel Model,HDM04838,P-C07-distance_perception-5,Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Şu an iletmek istediğim bu.,['C07'],[],[],['C07'],False
+Geleneksel Model,HDM04909,P-C07-distance_perception-6,Şöyle anlatabilirim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunu paylaşmak istedim.,['C07'],[],[],['C07'],True
+Geleneksel Model,HDM04967,M-12f712952b6894ab,Kendi konuşmamın sesi tekrar tekrar duyuluyor. Bunun yanında: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bunu da eklemek istedim.,"['C02', 'C03']","['C01', 'C03']",['C01'],['C02'],True
+Geleneksel Model,HDM04982,P-C02-speech_understanding_group-6,Sunu da ileteyim: Bircok konusmaciyla sohbet ust uste acilmis kitaplar gibi karisiyor. Bunu da eklemek istedim.,['C02'],[],[],['C02'],True
+Sentence Transformers,HDM00004,P-C04-fluctuating_loudness-5,Şunu da ileteyim: Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM00009,P-C06-listening_effort-5,Bunu da yazmak istedim: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu not olarak iletmek istedim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM00012,P-C03-own_voice_vibration-5,Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum. Bunu da eklemek istedim.,['C03'],"['C03', 'C05']",['C05'],[],False
+Sentence Transformers,HDM00024,P-C08-bluetooth_disconnect-6,Kısaca: Bağlantı yerinden çıkan fiş gibi sürekli kesiliyor.,['C08'],"['C05', 'C08']",['C05'],[],True
+Sentence Transformers,HDM00031,P-C03-own_voice_resonance-5,Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor.,['C03'],"['C03', 'C04']",['C04'],[],False
+Sentence Transformers,HDM00034,P-C02-speech_understanding_fast-6,Cihazla ilgili şöyle yazayım: Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. İletmek istediğim konu bu.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00035,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Şu an iletmek istediğim bu.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM00051,P-C05-physical_fit-6,Not olarak ekliyorum: Kalıp yanlış numara bir ayakkabı gibi oturmuyor.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM00052,P-C01-distorted_sound-5,Dinlediğim seslerde özellikle bazı hecelerin tınısı bozulmuş. Teşekkür ederim.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM00056,M-83d99590e1ad185a,Bunu da yazmak istedim: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Kulağımda küçük bir karınca geziyormuş gibi kaşınma var.,"['C04', 'C05']",['C04'],[],['C05'],True
+Sentence Transformers,HDM00059,P-C08-battery_life-6,Aklıma geleni yazayım: Pil eriyen buz gibi hızla tükeniyor. Kısaca böyle anlatabilirim.,['C08'],[],[],['C08'],True
+Sentence Transformers,HDM00070,N-validation-056,Cihazla ilgili şöyle yazayım: Kullanım sırasında bir problem fark etmedim. Bunu not olarak iletmek istedim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00073,N-validation-076,Şöyle anlatabilirim: Cihazın faturasını e-posta ile gönderir misiniz?,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00084,P-C07-front_back_confusion-5,Notum soyle: Arkamdaki konusmayi onumden geliyormus saniyorum. Kisaca boyle anlatabilirim.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM00095,P-C04-low_loudness-5,"Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık.",['C04'],['C01'],['C01'],['C04'],False
+Sentence Transformers,HDM00106,P-C07-distance_perception-6,Geri bildirimim şu: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Teşekkür ederim.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM00107,P-C04-low_loudness-6,Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. Kısaca böyle anlatabilirim.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM00117,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Kısaca böyle anlatabilirim.,['C05'],"['C05', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00130,N-validation-076,Şunu eklemek isterim: Cihazın faturasını e-posta ile gönderir misiniz?,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00137,P-C06-listening_fatigue-6,Deneyimimi paylaşayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM00151,P-C06-listening_fatigue-6,Aklıma geleni yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM00179,M-fe6e4742942fc89f,Geri bildirimim şu: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bu şekilde ifade edebilirim.,"['C01', 'C07']","['C05', 'C07']",['C05'],['C01'],True
+Sentence Transformers,HDM00187,P-C06-concentration_effort-5,Cihazla ilgili şöyle yazayım: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM00225,P-C01-harsh_sound-6,Şunu eklemek isterim: Konuşmanın tınısı cam parçaları gibi keskin. Bunu da eklemek istedim.,['C01'],"['C01', 'C02']",['C02'],[],True
+Sentence Transformers,HDM00241,P-C06-listening_effort-6,Sohbeti anlamak yokuş çıkmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM00244,M-ed5a045f1f5c50e4,Şöyle anlatabilirim: Cihazın kulakla temas eden biçimi bana uygun değil. Bunun yanında: Sesin şiddeti gelgit gibi sürekli değişiyor. Bunu yazılı olarak ileteyim.,"['C04', 'C05']",['C05'],[],['C04'],True
+Sentence Transformers,HDM00248,P-C02-speech_understanding_group-6,Merhaba. Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],"['C01', 'C02', 'C06']","['C01', 'C06']",[],True
+Sentence Transformers,HDM00254,N-validation-010,Şunu da ileteyim: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+Sentence Transformers,HDM00271,P-C08-pairing_failure-5,Telefon cihazı eşleştirme listesine ekleyemiyor. Teşekkür ederim.,['C08'],"['C02', 'C08']",['C02'],[],False
+Sentence Transformers,HDM00291,M-11ac52e2920ddca1,sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. cihaz hareket ettikçe kulak arkasındaki temas bölgesini sürtüyor. bunu not olarak iletmek istedim.,"['C05', 'C06']","['C05', 'C06', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00304,M-37d42787ad2531d1,Deneyimimi paylaşayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. Bir de şu var: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bu şekilde ifade edebilirim.,"['C02', 'C04']","['C04', 'C07']",['C07'],['C02'],True
+Sentence Transformers,HDM00311,P-C01-unclear_sound-6,sunu eklemek isterim: sesler odaklanmamis bir goruntu gibi bulanik.,['C01'],['C04'],['C04'],['C01'],True
+Sentence Transformers,HDM00328,N-validation-038,Not olarak ekliyorum: Daha once dinlemek cok caba istiyordu ama simdi zorlanmiyorum. Not dusmek istedim.,[],['C06'],['C06'],[],False
+Sentence Transformers,HDM00333,P-C02-speech_understanding_quiet-6,Bunu da yazmak istedim: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor. Teşekkür ederim.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM00349,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor.,['C04'],"['C01', 'C04', 'C05', 'C08']","['C01', 'C05', 'C08']",[],False
+Sentence Transformers,HDM00358,P-C08-feedback_whistle-5,Deneyimimi paylaşayım: Cihazı takınca aralıklı tiz ıslık işitiyorum.,['C08'],['C04'],['C04'],['C08'],False
+Sentence Transformers,HDM00364,P-C07-left_right_confusion-5,Selamlar. Solumda duran kişiyi sağ tarafımda sanıyorum. Şimdilik aktaracaklarım bunlar.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM00374,P-C01-muffled_sound-6,Selamlar. Sesler kulağıma pamuk tıkanmış gibi boğuk duyuluyor. Bu şekilde ifade edebilirim.,['C01'],"['C01', 'C03']",['C03'],[],True
+Sentence Transformers,HDM00377,N-validation-035,Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],"['C03', 'C05']","['C03', 'C05']",[],False
+Sentence Transformers,HDM00388,P-C01-crackling_sound-5,Cihazdan gelen seste kısa çatırdamalar duyuluyor. Bu şekilde ifade edebilirim.,['C01'],"['C01', 'C02', 'C04']","['C02', 'C04']",[],False
+Sentence Transformers,HDM00398,P-C07-distance_perception-6,Şöyle bir not bırakayım: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunu not olarak iletmek istedim.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM00405,N-validation-009,Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+Sentence Transformers,HDM00407,P-C06-listening_effort-6,Kısaca: Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM00414,P-C05-physical_pressure-5,Aklıma geleni yazayım: Kalıbın temas ettiği yerde basınç hissediyorum. Bilginiz olsun.,['C05'],"['C05', 'C06']",['C06'],[],False
+Sentence Transformers,HDM00420,M-7ba349fa8fc9e048,Bunu da yazmak istedim: Etrafta ses yokken bile bazı konuşma hecelerini kaçırıyorum. Ayrıca şunu ekleyeyim: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Şimdilik aktaracaklarım bunlar.,"['C02', 'C06']","['C01', 'C02', 'C06', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM00429,N-validation-066,Şunu eklemek isterim: Cihazla ilgili bir değişiklik sezdim ama ayrıntısını bilmiyorum.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00481,P-C03-own_voice_muffled-5,Merhaba. Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C03', 'C06', 'C08']","['C06', 'C08']",[],False
+Sentence Transformers,HDM00499,P-C04-sudden_loud_sound-5,Cihazla ilgili şöyle yazayım: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Şu an iletmek istediğim bu.,['C04'],"['C01', 'C04', 'C08']","['C01', 'C08']",[],False
+Sentence Transformers,HDM00507,P-C06-concentration_effort-5,Şunu belirtmek istiyorum: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM00508,P-C08-control_failure-5,Sunu eklemek isterim: Cihazin uzerindeki kumanda tusu calismiyor.,['C08'],[],[],['C08'],False
+Sentence Transformers,HDM00514,M-2d124107147df644,Şunu eklemek isterim: Kulağım içine iğne batırılmış gibi acıyor. Bunun yanında: Dizideki replikler eksik sayfalı bir kitap gibi takip edilemiyor.,"['C02', 'C05']",['C05'],[],['C02'],True
+Sentence Transformers,HDM00516,P-C05-loose_fit-6,Notum şöyle: Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.,['C05'],"['C05', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00534,P-C02-speech_understanding_phone-6,Not olarak ekliyorum: Telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00566,N-validation-037,"Merhaba. Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bilginiz olsun.",[],['C05'],['C05'],[],False
+Sentence Transformers,HDM00571,P-C04-specific_sound_discomfort-6,Notum soyle: Anahtar sakirtisi kucuk civiler batiyormus gibi rahatsiz ediyor.,['C04'],['C05'],['C05'],['C04'],True
+Sentence Transformers,HDM00586,N-validation-040,Şunu eklemek isterim: Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Kısaca böyle anlatabilirim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00600,P-C02-speech_in_noise-5,Kısaca: Otobüs gürültüsünde yanımdaki kişinin dediklerini kaçırıyorum.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM00601,M-8f00d2ae73dd6715,Deneyimimi paylaşayım: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor. Telefon cihazı eşleştirme listesine ekleyemiyor. Diğer bir gözlemim şu: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal.,"['C02', 'C08']","['C01', 'C02', 'C08']",['C01'],[],True
+Sentence Transformers,HDM00604,P-C04-specific_sound_discomfort-6,Şöyle bir not bırakayım: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. İletmek istediğim konu bu.,['C04'],['C05'],['C05'],['C04'],True
+Sentence Transformers,HDM00607,P-C02-speech_understanding_distance-5,Özetle şunu söyleyebilirim: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM00611,P-C07-distance_perception-5,Merhaba. Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum. Teşekkür ederim.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM00615,M-806e2fe34430aa62,Şöyle bir not bırakayım: Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Bunun yanında: Sesin kaynağı haritada işaretlenmemiş bir nokta gibi belirsiz. Bunun yanında: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu yazılı olarak ileteyim.,"['C06', 'C07']",['C08'],['C08'],"['C06', 'C07']",True
+Sentence Transformers,HDM00653,P-C07-front_back_confusion-5,Selamlar. Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Şu an iletmek istediğim bu.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM00694,M-30d435be72638be0,"aklima geleni yazayim: dizideki replikler eksik sayfali bir kitap gibi takip edilemiyor. bunun yaninda: dinlerken cihazdan gelen butun sesler kisa sureligine yok oluyor. bir de su var: once arkamdan gelen sesi onden geliyor saniyordum, artik karistirmiyorum.","['C02', 'C08']","['C01', 'C07', 'C08']","['C01', 'C07']",['C02'],True
+Sentence Transformers,HDM00704,N-validation-054,deneyimimi paylasayim: cihazla gecirdigim gun sonunda herhangi bir rahatsizlik bildirmiyorum.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00714,M-f8dc809cc5f9679d,Çocukların tiz çığlıklarını tolere edemiyorum. Bir de şu var: Cihaz Bluetooth üzerinden bağlıyken bağlantısını kaybediyor. Teşekkür ederim.,"['C04', 'C08']",['C08'],[],['C04'],False
+Sentence Transformers,HDM00726,P-C06-listening_effort-6,Cihazla ilgili şöyle yazayım: Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu da eklemek istedim.,['C06'],['C05'],['C05'],['C06'],True
+Sentence Transformers,HDM00761,M-a305412288cd373e,Bir süre dinleyince zihinsel yorgunluk hissediyorum. Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bunu da eklemek istedim.,"['C02', 'C06']","['C03', 'C06']",['C03'],['C02'],False
+Sentence Transformers,HDM00763,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C02'],['C02'],['C04'],False
+Sentence Transformers,HDM00766,P-C08-battery_life-6,Pil eriyen buz gibi hızla tükeniyor.,['C08'],[],[],['C08'],True
+Sentence Transformers,HDM00767,P-C03-own_voice_bassy-6,Selamlar. Kendi sesim derin bir davul sesi gibi kalın duyuluyor.,['C03'],"['C01', 'C03']",['C01'],[],True
+Sentence Transformers,HDM00777,M-4a14310b4332c7f1,Not olarak ekliyorum: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Bunun yanında: Cihaz Bluetooth üzerinden bağlıyken bağlantısını kaybediyor.,"['C07', 'C08']","['C05', 'C08']",['C05'],['C07'],False
+Sentence Transformers,HDM00780,N-validation-056,Deneyimimi paylaşayım: Kullanım sırasında bir problem fark etmedim. Not düşmek istedim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00790,P-C06-listening_fatigue-6,Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM00794,M-205d6d0f667543f7,Bunu da yazmak istedim: Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor. Bunun yanında: Kalıbın temas ettiği yerde basınç hissediyorum. Kısaca böyle anlatabilirim.,"['C02', 'C05']",['C02'],[],['C05'],True
+Sentence Transformers,HDM00799,P-C01-buzzy_sound-6,Aklıma geleni yazayım: Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Kısaca böyle anlatabilirim.,['C01'],"['C01', 'C04', 'C08']","['C04', 'C08']",[],True
+Sentence Transformers,HDM00810,N-validation-040,Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Şimdilik aktaracaklarım bunlar.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM00823,P-C02-speech_in_noise-5,Otobüs gürültüsünde yanımdaki kişinin dediklerini kaçırıyorum.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM00832,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Teşekkür ederim.,['C03'],['C04'],['C04'],['C03'],False
+Sentence Transformers,HDM00846,P-C02-speech_understanding_group-5,Özetle şunu söyleyebilirim: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM00872,P-C03-own_voice_resonance-6,Cihazla ilgili şöyle yazayım: Kendi sesim sönmek bilmeyen bir nota gibi uzuyor. Not düşmek istedim.,['C03'],"['C03', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00873,P-C02-speech_understanding_quiet-5,Notum şöyle: Etrafta ses yokken bile bazı konuşma hecelerini kaçırıyorum. İletmek istediğim konu bu.,['C02'],"['C01', 'C02', 'C06', 'C07']","['C01', 'C06', 'C07']",[],False
+Sentence Transformers,HDM00884,P-C01-thin_sound-5,Şunu belirtmek istiyorum: Sesin alt tonları eksik ve tınısı ince kalıyor. Teşekkür ederim.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM00886,P-C08-control_failure-5,Kısaca: Cihazın üzerindeki kumanda tuşu çalışmıyor. Bunu yazılı olarak ileteyim.,['C08'],"['C05', 'C08']",['C05'],[],False
+Sentence Transformers,HDM00893,P-C01-unclear_sound-5,"Şöyle anlatabilirim: Dinlediğim sesler berrak değil, ayrıntıları kayboluyor. Bunu yazılı olarak ileteyim.",['C01'],"['C01', 'C07']",['C07'],[],False
+Sentence Transformers,HDM00907,P-C01-crackling_sound-6,Şunu da ileteyim: Ses buruşan ambalaj kâğıdı gibi çıtırdıyor. Şu an iletmek istediğim bu.,['C01'],[],[],['C01'],True
+Sentence Transformers,HDM00922,P-C03-own_voice_artificial-5,Şunu belirtmek istiyorum: Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor.,['C03'],['C08'],['C08'],['C03'],False
+Sentence Transformers,HDM00924,M-c8b23c2fa5acc1cf,Sesin kaynağı haritada işaretlenmemiş bir nokta gibi belirsiz. Bir de şu var: Konuşunca sesim hacimsiz ve boş duyuluyor.,"['C03', 'C07']","['C01', 'C07', 'C08']","['C01', 'C08']",['C03'],True
+Sentence Transformers,HDM00933,M-c6ee88fe983c7033,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Diğer bir gözlemim şu: Televizyon açıkken sesini duysam da cümleleri anlayamıyorum.,"['C02', 'C05']","['C01', 'C02']",['C01'],['C05'],True
+Sentence Transformers,HDM00939,P-C08-feedback_whistle-5,Şunu eklemek isterim: Cihazı takınca aralıklı tiz ıslık işitiyorum. Şu an iletmek istediğim bu.,['C08'],['C04'],['C04'],['C08'],False
+Sentence Transformers,HDM00946,P-C02-speech_understanding_phone-6,selamlar. telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. bilginiz olsun.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM00965,P-C01-muffled_sound-5,"Şöyle bir not bırakayım: Karşımdan gelen sesin parlaklığı kayboluyor, boğuklaşıyor.",['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM00997,P-C03-own_voice_hollow-6,Kendi sesim boş bir kavanozda konuşur gibi geliyor.,['C03'],"['C02', 'C03']",['C02'],[],True
+Sentence Transformers,HDM01009,P-C01-unclear_sound-5,"Dinlediğim sesler berrak değil, ayrıntıları kayboluyor. Bunu yazılı olarak ileteyim.",['C01'],"['C01', 'C07']",['C07'],[],False
+Sentence Transformers,HDM01048,N-validation-076,Cihazın faturasını e-posta ile gönderir misiniz?,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM01061,P-C02-speech_understanding_phone-6,telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. bilginiz olsun.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM01066,P-C07-distance_perception-6,Özetle şunu söyleyebilirim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM01075,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. İletmek istediğim konu bu.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM01080,M-f1c44fda97d969a2,Kendi sesim derin bir davul sesi gibi kalın duyuluyor. Kalıp yanlış numara bir ayakkabı gibi oturmuyor. Bunu yazılı olarak ileteyim.,"['C03', 'C05']",['C03'],[],['C05'],True
+Sentence Transformers,HDM01086,P-C08-intermittent_output-5,Merhaba. Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],"['C01', 'C08']",['C01'],[],False
+Sentence Transformers,HDM01091,P-C04-low_loudness-5,"Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bunu not olarak iletmek istedim.",['C04'],"['C01', 'C07']","['C01', 'C07']",['C04'],False
+Sentence Transformers,HDM01112,P-C01-distorted_sound-5,Şunu da ileteyim: Dinlediğim seslerde özellikle bazı hecelerin tınısı bozulmuş. Bunu not olarak iletmek istedim.,['C01'],"['C01', 'C07']",['C07'],[],False
+Sentence Transformers,HDM01114,M-78c9e2f17a22380c,Geri bildirimim şu: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Ayrıca şunu ekleyeyim: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,"['C06', 'C08']","['C01', 'C08']",['C01'],['C06'],False
+Sentence Transformers,HDM01116,P-C04-specific_sound_discomfort-5,Kısaca: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],"['C02', 'C04']",['C02'],[],False
+Sentence Transformers,HDM01130,P-C07-front_back_confusion-5,Geri bildirimim şu: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. İletmek istediğim konu bu.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM01154,P-C06-concentration_effort-5,Özetle şunu söyleyebilirim: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM01175,P-C01-thin_sound-5,Cihazla ilgili şöyle yazayım: Sesin alt tonları eksik ve tınısı ince kalıyor. Şu an iletmek istediğim bu.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM01179,P-C03-own_voice_artificial-5,Soyle bir not birakayim: Kendi sesim cihazla farkli ve elektroniklesmis duyuluyor. Bunu not olarak iletmek istedim.,['C03'],['C08'],['C08'],['C03'],False
+Sentence Transformers,HDM01187,P-C04-fluctuating_loudness-5,Şunu eklemek isterim: Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM01203,P-C08-intermittent_output-6,Notum şöyle: Cihazın sesi yanıp sönen ışık gibi kesilip geri geliyor. Bu şekilde ifade edebilirim.,['C08'],"['C01', 'C08']",['C01'],[],True
+Sentence Transformers,HDM01213,P-C07-direction_uncertain-6,Sunu belirtmek istiyorum: Sesin kaynagi haritada isaretlenmemis bir nokta gibi belirsiz. Bunu da eklemek istedim.,['C07'],"['C04', 'C07']",['C04'],[],True
+Sentence Transformers,HDM01224,N-validation-033,Deneyimimi paylaşayım: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Bunu paylaşmak istedim.,[],['C01'],['C01'],[],False
+Sentence Transformers,HDM01271,P-C02-speech_understanding_phone-5,Soyle bir not birakayim: Telefon calinca aciyorum fakat karsimdakinin ne dedigini anlamiyorum.,['C02'],"['C03', 'C05']","['C03', 'C05']",['C02'],False
+Sentence Transformers,HDM01280,M-2a938bd5b3747dbd,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Ayrıca şunu ekleyeyim: Kalıp yanlış numara bir ayakkabı gibi oturmuyor.,"['C05', 'C06']",[],[],"['C05', 'C06']",True
+Sentence Transformers,HDM01287,P-C05-physical_pressure-6,Deneyimimi paylaşayım: Cihaz mandal sıkıyormuş gibi kulağıma baskı yapıyor. Bunu da eklemek istedim.,['C05'],"['C04', 'C05']",['C04'],[],True
+Sentence Transformers,HDM01288,M-18c5f3578a5a393d,Not olarak ekliyorum: İnsanların sesleri bilgisayarda üretilmiş gibi doğal değil. Ayrıca şunu ekleyeyim: Fısıldamadan konuştuğumda bile kendi sesim fazla yüksek. Şu an iletmek istediğim bu.,"['C01', 'C03']",['C03'],[],['C01'],True
+Sentence Transformers,HDM01292,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum. Bunu paylaşmak istedim.,['C04'],"['C02', 'C04']",['C02'],[],False
+Sentence Transformers,HDM01293,P-C05-skin_discomfort-6,Deneyimimi paylaşayım: Kulağımın dışı uzun süre bant yapışmış gibi huzursuz oluyor.,['C05'],"['C05', 'C06']",['C06'],[],True
+Sentence Transformers,HDM01305,P-C04-specific_sound_discomfort-6,Aklıma geleni yazayım: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,['C04'],['C05'],['C05'],['C04'],True
+Sentence Transformers,HDM01320,M-aecf4052ad39a9da,Not olarak ekliyorum: Sesin alt tonları eksik ve tınısı ince kalıyor. Bir de şu var: Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.,"['C01', 'C06']","['C01', 'C06', 'C07']",['C07'],[],True
+Sentence Transformers,HDM01322,P-C01-buzzy_sound-5,aklıma geleni yazayım: seslere düşük düzeyde bir zırıltı eşlik ediyor.,['C01'],"['C01', 'C04', 'C07']","['C04', 'C07']",[],False
+Sentence Transformers,HDM01338,P-C08-pairing_failure-5,Şöyle anlatabilirim: Telefon cihazı eşleştirme listesine ekleyemiyor.,['C08'],"['C02', 'C08']",['C02'],[],False
+Sentence Transformers,HDM01348,P-C01-fluctuating_quality-5,şunu belirtmek istiyorum: dinlerken ses kalitesi bazen net bazen bozuk oluyor. not düşmek istedim.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM01375,P-C04-low_loudness-6,Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM01401,M-03b48690fff1264f,"Ben konuşunca alçak frekanslı tını baskın geliyor.
+Dinlerken ses kalitesi bazen net bazen bozuk oluyor.","['C01', 'C03']","['C01', 'C04']",['C04'],['C03'],False
+Sentence Transformers,HDM01402,P-C08-pairing_failure-5,Telefon cihazı eşleştirme listesine ekleyemiyor.,['C08'],"['C02', 'C08']",['C02'],[],False
+Sentence Transformers,HDM01424,P-C01-distorted_sound-5,aklima geleni yazayim: dinledigim seslerde ozellikle bazi hecelerin tinisi bozulmus. kisaca boyle anlatabilirim.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM01428,P-C07-front_back_confusion-5,Kısaca: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Şu an iletmek istediğim bu.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM01435,M-4b872f9d5e3fe872,"Not olarak ekliyorum: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. Bir de şu var: Ses kaynaklarının yönünü belirlemekte zorlanmıyorum.
+Cihazın ucu ayakkabının sert kenarı gibi sürtünerek rahatsız ediyor.","['C04', 'C05']","['C01', 'C05', 'C07', 'C08']","['C01', 'C07', 'C08']",['C04'],True
+Sentence Transformers,HDM01437,P-C03-own_voice_muffled-5,Aklıma geleni yazayım: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C03', 'C06']",['C06'],[],False
+Sentence Transformers,HDM01438,P-C03-own_voice_muffled-6,Kendi sesim duvarın öte yanından geliyormuş gibi boğuk.,['C03'],['C05'],['C05'],['C03'],True
+Sentence Transformers,HDM01450,P-C04-low_loudness-6,Bunu da yazmak istedim: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. Bunu not olarak iletmek istedim.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM01455,P-C04-specific_sound_discomfort-5,Notum şöyle: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],"['C02', 'C04']",['C02'],[],False
+Sentence Transformers,HDM01457,M-1701337800539581,"Cihazla ilgili şöyle yazayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf.
+Cihazı takınca aralıklı tiz ıslık işitiyorum. Not düşmek istedim.","['C04', 'C08']","['C01', 'C04', 'C07']","['C01', 'C07']",['C08'],True
+Sentence Transformers,HDM01458,N-validation-066,Şöyle bir not bırakayım: Cihazla ilgili bir değişiklik sezdim ama ayrıntısını bilmiyorum.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM01459,P-C08-battery_life-5,Sunu eklemek isterim: Cihaz tam dolu olsa bile gun icinde pili tukeniyor.,['C08'],"['C05', 'C08']",['C05'],[],False
+Sentence Transformers,HDM01470,P-C08-pairing_failure-5,Deneyimimi paylaşayım: Telefon cihazı eşleştirme listesine ekleyemiyor. Bu şekilde ifade edebilirim.,['C08'],"['C02', 'C08']",['C02'],[],False
+Sentence Transformers,HDM01477,P-C07-front_back_confusion-6,Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM01482,P-C04-specific_sound_discomfort-5,Özetle şunu söyleyebilirim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],[],[],['C04'],False
+Sentence Transformers,HDM01491,P-C07-left_right_confusion-6,Sag ve sol sesler ayna goruntusu gibi yer degistiriyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM01526,P-C03-own_voice_muffled-5,Kısaca: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. Bunu yazılı olarak ileteyim.,['C03'],"['C03', 'C08']",['C08'],[],False
+Sentence Transformers,HDM01529,P-C04-fluctuating_loudness-5,Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor. Şimdilik aktaracaklarım bunlar.,['C04'],[],[],['C04'],False
+Sentence Transformers,HDM01541,P-C07-distance_perception-5,Notum şöyle: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.,['C07'],"['C02', 'C07']",['C02'],[],False
+Sentence Transformers,HDM01550,N-validation-038,Aklıma geleni yazayım: Daha önce dinlemek çok çaba istiyordu ama şimdi zorlanmıyorum. Bu şekilde ifade edebilirim.,[],['C06'],['C06'],[],False
+Sentence Transformers,HDM01569,P-C03-own_voice_artificial-5,Şunu belirtmek istiyorum: Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. Teşekkür ederim.,['C03'],['C08'],['C08'],['C03'],False
+Sentence Transformers,HDM01585,P-C04-low_loudness-6,Deneyimimi paylaşayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. Şu an iletmek istediğim bu.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM01608,N-validation-013,Şöyle bir not bırakayım: Cihaz takılıyken kaşıntı olmuyor.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM01625,N-validation-039,"Şunu da ileteyim: Önce arkamdan gelen sesi önden geliyor sanıyordum, artık karıştırmıyorum. Not düşmek istedim.",[],['C07'],['C07'],[],False
+Sentence Transformers,HDM01677,P-C01-dull_sound-6,Geri bildirimim şu: Ses tozlanmış bir plak gibi cansız geliyor. Bunu da eklemek istedim.,['C01'],"['C03', 'C04']","['C03', 'C04']",['C01'],True
+Sentence Transformers,HDM01678,N-validation-013,Cihaz takılıyken kaşıntı olmuyor.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM01692,P-C04-low_loudness-6,Not olarak ekliyorum: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf.,['C04'],"['C01', 'C04']",['C01'],[],True
+Sentence Transformers,HDM01695,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Not düşmek istedim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM01698,M-e38b0dc8b5afa202,Özetle şunu söyleyebilirim: Kendi sesim boş bir kavanozda konuşur gibi geliyor. Bir de şu var: Telefon bağlı ancak video sesi cihaz üzerinden gelmiyor.,"['C03', 'C08']","['C02', 'C08']",['C02'],['C03'],True
+Sentence Transformers,HDM01725,M-39b39c8a0c9ace26,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Kendi konuşmamın sesi tekrar tekrar duyuluyor.,"['C03', 'C06']","['C02', 'C03', 'C06']",['C02'],[],False
+Sentence Transformers,HDM01731,M-18f734da354eb671,Şöyle anlatabilirim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Bir de şu var: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Bilginiz olsun.,"['C06', 'C07']",[],[],"['C06', 'C07']",False
+Sentence Transformers,HDM01739,P-C03-own_voice_echo-6,Şunu belirtmek istiyorum: Konuştuğumda sesim mağarada yankılanır gibi geliyor.,['C03'],['C05'],['C05'],['C03'],True
+Sentence Transformers,HDM01746,M-17ee41370bdd9f8c,"ozetle sunu soyleyebilirim: kendi sesim cihazla farkli ve elektroniklesmis duyuluyor.
+cihazin ucu ayakkabinin sert kenari gibi surtunerek rahatsiz ediyor. kisaca boyle anlatabilirim.","['C03', 'C05']","['C05', 'C08']",['C08'],['C03'],True
+Sentence Transformers,HDM01750,P-C06-concentration_effort-5,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Bunu yazılı olarak ileteyim.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM01763,P-C07-front_back_confusion-5,Şöyle anlatabilirim: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Bu şekilde ifade edebilirim.,['C07'],['C03'],['C03'],['C07'],False
+Sentence Transformers,HDM01804,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Teşekkür ederim.,['C05'],"['C05', 'C08']",['C08'],[],True
+Sentence Transformers,HDM01812,P-C02-speech_understanding_group-6,Geri bildirimim şu: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM01841,P-C02-speech_in_noise-6,Not olarak ekliyorum: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Kısaca böyle anlatabilirim.,['C02'],"['C02', 'C04']",['C04'],[],True
+Sentence Transformers,HDM01842,P-C05-heavy_feeling-5,Selamlar. Cihazın ağırlığını gün boyunca kulağımda hissediyorum. İletmek istediğim konu bu.,['C05'],"['C05', 'C06']",['C06'],[],False
+Sentence Transformers,HDM01845,P-C01-buzzy_sound-6,Not olarak ekliyorum: Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Bunu yazılı olarak ileteyim.,['C01'],"['C01', 'C04', 'C08']","['C04', 'C08']",[],True
+Sentence Transformers,HDM01850,P-C03-own_voice_resonance-5,Notum şöyle: Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor. Teşekkür ederim.,['C03'],"['C01', 'C03', 'C04']","['C01', 'C04']",[],False
+Sentence Transformers,HDM01853,P-C06-concentration_effort-5,Şöyle anlatabilirim: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Şimdilik aktaracaklarım bunlar.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM01893,N-validation-014,Aklıma geleni yazayım: Konuşmaları anlamak için fazladan efor harcamıyorum.,[],"['C02', 'C06']","['C02', 'C06']",[],False
+Sentence Transformers,HDM01901,P-C03-own_voice_vibration-5,Not olarak ekliyorum: Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum.,['C03'],"['C01', 'C03', 'C05']","['C01', 'C05']",[],False
+Sentence Transformers,HDM01908,P-C04-low_loudness-6,ozetle sunu soyleyebilirim: cevredeki sesler en dusuk ayardaki bir hoparlor gibi zayif.,['C04'],"['C01', 'C04']",['C01'],[],True
+Sentence Transformers,HDM01910,P-C03-own_voice_muffled-5,kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. not düşmek istedim.,['C03'],"['C03', 'C06', 'C08']","['C06', 'C08']",[],False
+Sentence Transformers,HDM01914,P-C06-listening_effort-6,Bunu da yazmak istedim: Sohbeti anlamak yokuş çıkmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM01944,P-C02-speech_understanding_group-5,Not olarak ekliyorum: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum. Bu şekilde ifade edebilirim.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM01960,P-C01-dull_sound-5,"Şunu belirtmek istiyorum: Konuşmanın tınısı tekdüze, canlı değil.",['C01'],[],[],['C01'],False
+Sentence Transformers,HDM01976,P-C02-speech_understanding_distance-5,Notum şöyle: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Kısaca böyle anlatabilirim.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM01980,P-C04-low_loudness-5,"Cihazla ilgili şöyle yazayım: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bilginiz olsun.",['C04'],"['C01', 'C07']","['C01', 'C07']",['C04'],False
+Sentence Transformers,HDM01998,P-C06-listening_effort-6,Sohbeti anlamak yokus cikmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM02004,N-validation-014,konuşmaları anlamak için fazladan efor harcamıyorum.,[],"['C02', 'C06']","['C02', 'C06']",[],False
+Sentence Transformers,HDM02012,M-4d048773cf17d0a9,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Ses tozlanmış bir plak gibi cansız geliyor. Ayrıca şunu ekleyeyim: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Bilginiz olsun.","['C01', 'C08']","['C03', 'C05', 'C08']","['C03', 'C05']",['C01'],True
+Sentence Transformers,HDM02049,M-00fdf6c0f2e16f6a,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Diğer bir gözlemim şu: Cihazı takınca aralıklı tiz ıslık işitiyorum.,"['C06', 'C08']",[],[],"['C06', 'C08']",True
+Sentence Transformers,HDM02066,P-C06-listening_fatigue-6,Soyle bir not birakayim: Sohbetten sonra uzun bir kosudan donmus gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM02069,P-C03-own_voice_muffled-6,Şunu da ileteyim: Kendi sesim duvarın öte yanından geliyormuş gibi boğuk.,['C03'],[],[],['C03'],True
+Sentence Transformers,HDM02085,P-C04-sudden_loud_sound-5,Kısaca: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor.,['C04'],"['C01', 'C04', 'C08']","['C01', 'C08']",[],False
+Sentence Transformers,HDM02118,M-253642616dedd34f,Etrafta ses yokken bile bazı konuşma hecelerini kaçırıyorum. Ayrıca şunu ekleyeyim: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Şu an iletmek istediğim bu.,"['C02', 'C07']","['C01', 'C07']",['C01'],['C02'],True
+Sentence Transformers,HDM02144,P-C04-low_loudness-5,"Şunu da ileteyim: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık.",['C04'],[],[],['C04'],False
+Sentence Transformers,HDM02145,M-78a2e163ce74aa5b,Melodi ince bir çizgiye dönüşmüş gibi duyuluyor. Bir de şu var: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Bunu yazılı olarak ileteyim.,"['C01', 'C08']","['C01', 'C07', 'C08']",['C07'],[],True
+Sentence Transformers,HDM02160,P-C06-listening_effort-6,Not olarak ekliyorum: Sohbeti anlamak yokuş çıkmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM02162,P-C04-sudden_loud_sound-5,Aklıma geleni yazayım: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,['C04'],"['C01', 'C04', 'C08']","['C01', 'C08']",[],False
+Sentence Transformers,HDM02163,N-validation-010,Şunu belirtmek istiyorum: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+Sentence Transformers,HDM02168,P-C07-left_right_confusion-5,Şöyle bir not bırakayım: Solumda duran kişiyi sağ tarafımda sanıyorum.,['C07'],"['C05', 'C07']",['C05'],[],False
+Sentence Transformers,HDM02170,P-C07-front_back_confusion-5,Not olarak ekliyorum: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Bunu da eklemek istedim.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM02172,P-C06-listening_effort-6,Şunu belirtmek istiyorum: Sohbeti anlamak yokuş çıkmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM02184,N-validation-066,Selamlar. Cihazla ilgili bir değişiklik sezdim ama ayrıntısını bilmiyorum. Bu şekilde ifade edebilirim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM02195,M-03c1e6147469eaf1,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor. Diğer bir gözlemim şu: Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Bilginiz olsun.,"['C01', 'C03']","['C01', 'C04', 'C08']","['C04', 'C08']",['C03'],True
+Sentence Transformers,HDM02223,P-C06-concentration_effort-5,Şöyle bir not bırakayım: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Not düşmek istedim.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM02225,P-C04-fluctuating_loudness-5,Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor. Bunu not olarak iletmek istedim.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM02232,P-C02-speech_in_noise-6,Şöyle bir not bırakayım: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Şimdilik aktaracaklarım bunlar.,['C02'],"['C02', 'C04']",['C04'],[],True
+Sentence Transformers,HDM02254,M-c4efd8b966b548e6,Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Diğer bir gözlemim şu: Kulak parçasını tekrar tekrar yerine oturtmam gerekiyor. Bunu yazılı olarak ileteyim.,"['C05', 'C07']","['C01', 'C07']",['C01'],['C05'],True
+Sentence Transformers,HDM02255,M-0e679929093235c5,Bunu da yazmak istedim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bir de şu var: Kutuda uzun süre kalmasına rağmen şarj almıyor. Bunun yanında: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,"['C03', 'C08']","['C02', 'C08']",['C02'],['C03'],False
+Sentence Transformers,HDM02258,P-C08-feedback_whistle-6,Şunu da ileteyim: Cihaz çalan bir düdük gibi ince ses çıkarıyor.,['C08'],"['C04', 'C08']",['C04'],[],True
+Sentence Transformers,HDM02297,P-C01-muffled_sound-5,"Aklıma geleni yazayım: Karşımdan gelen sesin parlaklığı kayboluyor, boğuklaşıyor. Bunu paylaşmak istedim.",['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM02333,P-C06-listening_fatigue-6,Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM02342,P-C07-distance_perception-6,Not olarak ekliyorum: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Kısaca böyle anlatabilirim.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM02344,P-C07-front_back_confusion-5,Şunu eklemek isterim: Arkamdaki konuşmayı önümden geliyormuş sanıyorum.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM02345,P-C07-direction_uncertain-5,Şunu belirtmek istiyorum: Sokakta duyduğum sesin geldiği yönü bulamıyorum.,['C07'],"['C02', 'C07']",['C02'],[],False
+Sentence Transformers,HDM02353,P-C02-speech_understanding_group-5,Notum şöyle: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM02372,N-validation-011,Bunu da yazmak istedim: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Bu şekilde ifade edebilirim.,[],['C03'],['C03'],[],False
+Sentence Transformers,HDM02373,P-C08-feedback_whistle-5,Şunu da ileteyim: Cihazı takınca aralıklı tiz ıslık işitiyorum. Teşekkür ederim.,['C08'],[],[],['C08'],False
+Sentence Transformers,HDM02393,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Şimdilik aktaracaklarım bunlar.,['C03'],['C04'],['C04'],['C03'],False
+Sentence Transformers,HDM02398,P-C08-intermittent_output-6,selamlar. cihazın sesi yanıp sönen ışık gibi kesilip geri geliyor. şu an iletmek istediğim bu.,['C08'],"['C01', 'C08']",['C01'],[],True
+Sentence Transformers,HDM02406,P-C04-sudden_loud_sound-5,Şunu belirtmek istiyorum: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Bu şekilde ifade edebilirim.,['C04'],"['C01', 'C04', 'C08']","['C01', 'C08']",[],False
+Sentence Transformers,HDM02411,M-11988c0404298511,"özetle şunu söyleyebilirim: sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.
+şarj ünitesi kapalı bir priz gibi cihazı doldurmuyor.","['C07', 'C08']","['C05', 'C08']",['C05'],['C07'],True
+Sentence Transformers,HDM02430,P-C04-sudden_loud_sound-6,Cihazla ilgili şöyle yazayım: Ansızın çarpan ses ani bir şimşek gibi beni sıçratıyor. Not düşmek istedim.,['C04'],"['C01', 'C04']",['C01'],[],True
+Sentence Transformers,HDM02433,P-C04-specific_sound_discomfort-6,anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,['C04'],"['C05', 'C08']","['C05', 'C08']",['C04'],True
+Sentence Transformers,HDM02445,P-C07-distance_perception-6,şöyle anlatabilirim: ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM02447,P-C05-physical_fit-6,not olarak ekliyorum: kalıp yanlış numara bir ayakkabı gibi oturmuyor. teşekkür ederim.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM02498,P-C08-feedback_whistle-6,Cihaz çalan bir düdük gibi ince ses çıkarıyor.,['C08'],"['C01', 'C04', 'C05', 'C08']","['C01', 'C04', 'C05']",[],True
+Sentence Transformers,HDM02508,P-C03-own_voice_echo-6,Deneyimimi paylaşayım: Konuştuğumda sesim mağarada yankılanır gibi geliyor.,['C03'],['C05'],['C05'],['C03'],True
+Sentence Transformers,HDM02509,P-C08-intermittent_output-6,Kısaca: Cihazın sesi yanıp sönen ışık gibi kesilip geri geliyor. Bunu da eklemek istedim.,['C08'],"['C01', 'C04', 'C08']","['C01', 'C04']",[],True
+Sentence Transformers,HDM02518,N-validation-056,Kullanım sırasında bir problem fark etmedim. Bu şekilde ifade edebilirim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM02520,P-C07-left_right_confusion-6,Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor. Bilginiz olsun.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM02545,P-C01-fluctuating_quality-5,Dinlerken ses kalitesi bazen net bazen bozuk oluyor.,['C01'],"['C01', 'C04', 'C07']","['C04', 'C07']",[],False
+Sentence Transformers,HDM02558,P-C05-itching-6,selamlar. kulağımda küçük bir karınca geziyormuş gibi kaşınma var. iletmek istediğim konu bu.,['C05'],"['C04', 'C05']",['C04'],[],True
+Sentence Transformers,HDM02564,N-validation-035,Notum şöyle: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],"['C03', 'C05']","['C03', 'C05']",[],False
+Sentence Transformers,HDM02568,P-C01-distorted_sound-5,Sunu da ileteyim: Dinledigim seslerde ozellikle bazi hecelerin tinisi bozulmus. Bunu paylasmak istedim.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM02585,P-C08-control_failure-5,Cihazın üzerindeki kumanda tuşu çalışmıyor. Kısaca böyle anlatabilirim.,['C08'],"['C05', 'C08']",['C05'],[],False
+Sentence Transformers,HDM02587,P-C06-listening_effort-5,Not olarak ekliyorum: Konusulani yakalamak icin surekli kendimi zorlamam gerekiyor. Bu sekilde ifade edebilirim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM02610,P-C08-control_failure-5,Cihazın üzerindeki kumanda tuşu çalışmıyor.,['C08'],"['C05', 'C08']",['C05'],[],False
+Sentence Transformers,HDM02641,P-C03-own_voice_artificial-5,Merhaba. Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. İletmek istediğim konu bu.,['C03'],['C08'],['C08'],['C03'],False
+Sentence Transformers,HDM02679,N-validation-039,"Notum şöyle: Önce arkamdan gelen sesi önden geliyor sanıyordum, artık karıştırmıyorum. Not düşmek istedim.",[],['C07'],['C07'],[],False
+Sentence Transformers,HDM02724,P-C01-muffled_sound-6,Notum şöyle: Sesler kulağıma pamuk tıkanmış gibi boğuk duyuluyor. Bunu paylaşmak istedim.,['C01'],"['C01', 'C04']",['C04'],[],True
+Sentence Transformers,HDM02731,P-C06-listening_effort-5,Deneyimimi paylaşayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu not olarak iletmek istedim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM02737,P-C07-distance_perception-6,Şunu eklemek isterim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM02772,P-C01-distorted_sound-6,Geri bildirimim şu: Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor. Şu an iletmek istediğim bu.,['C01'],['C03'],['C03'],['C01'],True
+Sentence Transformers,HDM02777,P-C02-speech_in_noise-5,Aklıma geleni yazayım: Otobüs gürültüsünde yanımdaki kişinin dediklerini kaçırıyorum.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM02785,P-C04-sudden_loud_sound-5,Not olarak ekliyorum: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Bu şekilde ifade edebilirim.,['C04'],"['C01', 'C04', 'C08']","['C01', 'C08']",[],False
+Sentence Transformers,HDM02804,P-C04-specific_sound_discomfort-6,Şunu belirtmek istiyorum: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,['C04'],['C05'],['C05'],['C04'],True
+Sentence Transformers,HDM02822,P-C01-buzzy_sound-5,Geri bildirimim şu: Seslere düşük düzeyde bir zırıltı eşlik ediyor.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM02823,P-C05-physical_fit-5,Şunu da ileteyim: Cihazın kulakla temas eden biçimi bana uygun değil. Kısaca böyle anlatabilirim.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM02843,N-validation-036,sunu belirtmek istiyorum: cevredeki sesleri onceden cok kisik duyuyordum; bugun o sorun yok. tesekkur ederim.,[],['C01'],['C01'],[],False
+Sentence Transformers,HDM02845,P-C02-speech_understanding_group-6,Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Şimdilik aktaracaklarım bunlar.,['C02'],['C01'],['C01'],['C02'],True
+Sentence Transformers,HDM02848,P-C08-feedback_whistle-6,Selamlar. Cihaz calan bir duduk gibi ince ses cikariyor. Kisaca boyle anlatabilirim.,['C08'],['C01'],['C01'],['C08'],True
+Sentence Transformers,HDM02859,P-C05-physical_fit-6,Notum şöyle: Kalıp yanlış numara bir ayakkabı gibi oturmuyor. Şu an iletmek istediğim bu.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM02865,P-C01-echoing_sound-5,Cihazla ilgili şöyle yazayım: Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı. Bunu not olarak iletmek istedim.,['C01'],"['C01', 'C02']",['C02'],[],False
+Sentence Transformers,HDM02867,P-C01-dull_sound-5,"Konuşmanın tınısı tekdüze, canlı değil. Bunu yazılı olarak ileteyim.",['C01'],[],[],['C01'],False
+Sentence Transformers,HDM02881,M-e9202d927b943372,Çocukların tiz çığlıklarını tolere edemiyorum. Uzaktaki cümleler ufukta kaybolan harfler gibi anlaşılmaz oluyor. Teşekkür ederim.,"['C02', 'C04']",['C02'],[],['C04'],True
+Sentence Transformers,HDM02886,M-a05cb56b38728059,Cihazın kulakla temas eden biçimi bana uygun değil. Bir de şu var: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu paylaşmak istedim.,"['C05', 'C06']","['C05', 'C06', 'C08']",['C08'],[],False
+Sentence Transformers,HDM02925,P-C01-muffled_sound-5,"Not olarak ekliyorum: Karşımdan gelen sesin parlaklığı kayboluyor, boğuklaşıyor.",['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM02930,P-C05-physical_fit-6,Notum şöyle: Kalıp yanlış numara bir ayakkabı gibi oturmuyor. Not düşmek istedim.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM02934,P-C03-own_voice_muffled-6,Şöyle bir not bırakayım: Kendi sesim duvarın öte yanından geliyormuş gibi boğuk. Bunu da eklemek istedim.,['C03'],['C05'],['C05'],['C03'],True
+Sentence Transformers,HDM02941,P-C04-specific_sound_discomfort-6,cihazla ilgili soyle yazayim: anahtar sakirtisi kucuk civiler batiyormus gibi rahatsiz ediyor. bunu paylasmak istedim.,['C04'],"['C05', 'C08']","['C05', 'C08']",['C04'],True
+Sentence Transformers,HDM02949,P-C03-own_voice_bassy-5,Şunu eklemek isterim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bunu paylaşmak istedim.,['C03'],['C04'],['C04'],['C03'],False
+Sentence Transformers,HDM02958,M-32991025e0332ffb,notum şöyle: cihaz çalıştırılamayan bir bilgisayar gibi açılışta kalıyor. bir süre dinleyince zihinsel yorgunluk hissediyorum. şimdilik aktaracaklarım bunlar.,"['C06', 'C08']","['C05', 'C06', 'C08']",['C05'],[],True
+Sentence Transformers,HDM02971,P-C01-unclear_sound-5,"Özetle şunu söyleyebilirim: Dinlediğim sesler berrak değil, ayrıntıları kayboluyor.",['C01'],"['C01', 'C02', 'C07']","['C02', 'C07']",[],False
+Sentence Transformers,HDM02982,P-C02-speech_understanding_distance-5,Cihazla ilgili şöyle yazayım: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Bilginiz olsun.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM02995,P-C04-specific_sound_discomfort-5,çocukların tiz çığlıklarını tolere edemiyorum. şu an iletmek istediğim bu.,['C04'],[],[],['C04'],False
+Sentence Transformers,HDM02996,P-C03-own_voice_loud-5,Geri bildirimim şu: Fısıldamadan konuştuğumda bile kendi sesim fazla yüksek.,['C03'],"['C03', 'C04']",['C04'],[],False
+Sentence Transformers,HDM02997,P-C06-concentration_effort-5,Selamlar. Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. İletmek istediğim konu bu.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM03010,P-C06-listening_fatigue-6,Bunu da yazmak istedim: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03022,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Kısaca böyle anlatabilirim.,['C04'],"['C01', 'C04', 'C05', 'C08']","['C01', 'C05', 'C08']",[],False
+Sentence Transformers,HDM03035,P-C07-direction_uncertain-6,geri bildirimim su: sesin kaynagi haritada isaretlenmemis bir nokta gibi belirsiz. iletmek istedigim konu bu.,['C07'],['C04'],['C04'],['C07'],True
+Sentence Transformers,HDM03037,P-C06-listening_effort-5,Deneyimimi paylaşayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Not düşmek istedim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM03047,P-C04-fluctuating_loudness-5,kisaca: konusmanin ses duzeyi aniden yukseliyor ve sonra kisiliyor. bunu paylasmak istedim.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM03054,P-C05-skin_discomfort-6,Notum şöyle: Kulağımın dışı uzun süre bant yapışmış gibi huzursuz oluyor. Teşekkür ederim.,['C05'],"['C05', 'C06']",['C06'],[],True
+Sentence Transformers,HDM03069,P-C03-own_voice_muffled-6,Kendi sesim duvarın öte yanından geliyormuş gibi boğuk. Şu an iletmek istediğim bu.,['C03'],[],[],['C03'],True
+Sentence Transformers,HDM03075,P-C08-intermittent_output-5,dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor.,['C08'],"['C01', 'C08']",['C01'],[],False
+Sentence Transformers,HDM03093,P-C05-physical_fit-5,Cihazla ilgili şöyle yazayım: Cihazın kulakla temas eden biçimi bana uygun değil.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM03111,P-C02-speech_understanding_group-6,Not olarak ekliyorum: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. İletmek istediğim konu bu.,['C02'],"['C02', 'C06']",['C06'],[],True
+Sentence Transformers,HDM03120,P-C04-fluctuating_loudness-5,şöyle anlatabilirim: konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor. bunu not olarak iletmek istedim.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM03128,P-C08-battery_life-6,Şunu da ileteyim: Pil eriyen buz gibi hızla tükeniyor.,['C08'],[],[],['C08'],True
+Sentence Transformers,HDM03138,N-validation-066,Cihazla ilgili bir değişiklik sezdim ama ayrıntısını bilmiyorum. Bilginiz olsun.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM03140,P-C05-physical_fit-6,Merhaba. Kalıp yanlış numara bir ayakkabı gibi oturmuyor. Bunu yazılı olarak ileteyim.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM03150,P-C03-own_voice_hollow-5,Şunu da ileteyim: Konuşunca sesim hacimsiz ve boş duyuluyor.,['C03'],"['C02', 'C03']",['C02'],[],False
+Sentence Transformers,HDM03155,P-C06-listening_fatigue-6,Cihazla ilgili şöyle yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03157,P-C06-listening_fatigue-6,Şunu belirtmek istiyorum: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu paylaşmak istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03160,P-C05-skin_discomfort-6,Özetle şunu söyleyebilirim: Kulağımın dışı uzun süre bant yapışmış gibi huzursuz oluyor. Bunu da eklemek istedim.,['C05'],"['C05', 'C06']",['C06'],[],True
+Sentence Transformers,HDM03170,M-633584651ebd5efe,Cihaz tam dolu olsa bile gün içinde pili tükeniyor. Ayrıca şunu ekleyeyim: Ansızın çarpan ses ani bir şimşek gibi beni sıçratıyor.,"['C04', 'C08']","['C04', 'C05', 'C08']",['C05'],[],True
+Sentence Transformers,HDM03177,P-C02-speech_understanding_phone-5,Telefon çalınca açıyorum fakat karşımdakinin ne dediğini anlamıyorum. Şimdilik aktaracaklarım bunlar.,['C02'],['C03'],['C03'],['C02'],False
+Sentence Transformers,HDM03205,P-C06-listening_effort-5,Aklıma geleni yazayım: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bilginiz olsun.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM03217,M-e56f226a6d4e5cae,Merhaba. Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. Bunun yanında: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,"['C03', 'C04']","['C03', 'C05', 'C08']","['C05', 'C08']",['C04'],True
+Sentence Transformers,HDM03220,P-C07-left_right_confusion-5,Solumda duran kişiyi sağ tarafımda sanıyorum. Şu an iletmek istediğim bu.,['C07'],"['C05', 'C07']",['C05'],[],False
+Sentence Transformers,HDM03243,P-C08-intermittent_output-5,Şunu belirtmek istiyorum: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],"['C01', 'C08']",['C01'],[],False
+Sentence Transformers,HDM03253,P-C04-fluctuating_loudness-6,Sesin siddeti gelgit gibi surekli degisiyor. Bunu not olarak iletmek istedim.,['C04'],"['C01', 'C04']",['C01'],[],True
+Sentence Transformers,HDM03269,P-C08-bluetooth_disconnect-6,Bağlantı yerinden çıkan fiş gibi sürekli kesiliyor.,['C08'],"['C05', 'C08']",['C05'],[],True
+Sentence Transformers,HDM03275,P-C04-fluctuating_loudness-5,Notum şöyle: Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor. Şu an iletmek istediğim bu.,['C04'],"['C01', 'C04']",['C01'],[],False
+Sentence Transformers,HDM03286,P-C03-own_voice_vibration-5,Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum. Bu şekilde ifade edebilirim.,['C03'],"['C03', 'C05']",['C05'],[],False
+Sentence Transformers,HDM03294,P-C01-dull_sound-6,Ses tozlanmış bir plak gibi cansız geliyor. Bunu not olarak iletmek istedim.,['C01'],['C03'],['C03'],['C01'],True
+Sentence Transformers,HDM03299,M-6b42932036410bcb,Şunu belirtmek istiyorum: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Ayrıca şunu ekleyeyim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu da eklemek istedim.,"['C06', 'C07']","['C04', 'C07']",['C04'],['C06'],True
+Sentence Transformers,HDM03324,M-29982ae81b931b69,Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Diğer bir gözlemim şu: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,"['C04', 'C06']","['C02', 'C06']",['C02'],['C04'],True
+Sentence Transformers,HDM03345,M-8c7d327fc8288e88,Not olarak ekliyorum: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Diğer bir gözlemim şu: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Bir de şu var: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,"['C04', 'C06']","['C04', 'C05']",['C05'],['C06'],True
+Sentence Transformers,HDM03346,P-C04-fluctuating_loudness-5,Aklıma geleni yazayım: Konuşmanın ses düzeyi aniden yükseliyor ve sonra kısılıyor. Bilginiz olsun.,['C04'],"['C04', 'C06']",['C06'],[],False
+Sentence Transformers,HDM03351,M-30d31714a9f12ce7,"Şöyle anlatabilirim: Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Bunun yanında: Dinlediğim sesler berrak değil, ayrıntıları kayboluyor.","['C01', 'C02']",['C02'],[],['C01'],False
+Sentence Transformers,HDM03360,P-C03-own_voice_echo-6,Şöyle anlatabilirim: Konuştuğumda sesim mağarada yankılanır gibi geliyor. Bunu paylaşmak istedim.,['C03'],['C05'],['C05'],['C03'],True
+Sentence Transformers,HDM03382,P-C03-own_voice_muffled-5,Notum şöyle: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C03', 'C06', 'C08']","['C06', 'C08']",[],False
+Sentence Transformers,HDM03391,P-C02-speech_understanding_group-5,Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum. Teşekkür ederim.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM03397,N-validation-076,Cihazın faturasını e-posta ile gönderir misiniz? İletmek istediğim konu bu.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM03414,P-C02-speech_understanding_group-5,Şunu eklemek isterim: Arkadaşlar sırayla değil birlikte konuşunca konuyu takip edemiyorum. Bilginiz olsun.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM03419,P-C01-thin_sound-5,Şöyle anlatabilirim: Sesin alt tonları eksik ve tınısı ince kalıyor.,['C01'],"['C01', 'C04', 'C07']","['C04', 'C07']",[],False
+Sentence Transformers,HDM03424,N-validation-009,Not olarak ekliyorum: Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+Sentence Transformers,HDM03429,P-C07-left_right_confusion-5,Solumda duran kişiyi sağ tarafımda sanıyorum. Not düşmek istedim.,['C07'],['C05'],['C05'],['C07'],False
+Sentence Transformers,HDM03434,P-C05-loose_fit-6,Bunu da yazmak istedim: Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Kısaca böyle anlatabilirim.,['C05'],[],[],['C05'],True
+Sentence Transformers,HDM03439,P-C03-own_voice_hollow-5,Şunu belirtmek istiyorum: Konuşunca sesim hacimsiz ve boş duyuluyor.,['C03'],"['C02', 'C03']",['C02'],[],False
+Sentence Transformers,HDM03441,M-ce38bfbbd4b9da5d,Aklıma geleni yazayım: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bir de şu var: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Bilginiz olsun.,"['C01', 'C02']","['C02', 'C04', 'C07']","['C04', 'C07']",['C01'],True
+Sentence Transformers,HDM03466,P-C01-fluctuating_quality-6,Şunu belirtmek istiyorum: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Bunu paylaşmak istedim.,['C01'],"['C01', 'C04']",['C04'],[],True
+Sentence Transformers,HDM03493,P-C01-crackling_sound-5,Özetle şunu söyleyebilirim: Cihazdan gelen seste kısa çatırdamalar duyuluyor. Teşekkür ederim.,['C01'],"['C01', 'C02', 'C04']","['C02', 'C04']",[],False
+Sentence Transformers,HDM03524,M-364a098ffa98698b,Cihaz takılıyken kaşıntı olmuyor. Bunun yanında: Kendi sesim duvarın öte yanından geliyormuş gibi boğuk. Bir de şu var: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum.,"['C02', 'C03']","['C02', 'C05', 'C08']","['C05', 'C08']",['C03'],True
+Sentence Transformers,HDM03532,P-C07-front_back_confusion-5,Notum şöyle: Arkamdaki konuşmayı önümden geliyormuş sanıyorum. Teşekkür ederim.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM03534,P-C07-front_back_confusion-6,Soyle anlatabilirim: On ve arka sesler tersine cevrilmis bir goruntu gibi karisiyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM03537,P-C01-buzzy_sound-6,Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Not düşmek istedim.,['C01'],"['C01', 'C04', 'C08']","['C04', 'C08']",[],True
+Sentence Transformers,HDM03538,P-C07-front_back_confusion-6,Notum şöyle: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor.,['C07'],"['C01', 'C05', 'C07']","['C01', 'C05']",[],True
+Sentence Transformers,HDM03545,P-C06-listening_effort-6,Kısaca: Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu yazılı olarak ileteyim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03554,P-C06-listening_fatigue-6,Notum şöyle: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03609,P-C06-concentration_effort-5,Şunu eklemek isterim: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM03613,P-C04-low_loudness-6,Şöyle bir not bırakayım: Çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM03632,P-C06-listening_effort-6,Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Kısaca böyle anlatabilirim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM03662,P-C02-speech_understanding_quiet-5,Cihazla ilgili soyle yazayim: Etrafta ses yokken bile bazi konusma hecelerini kaciriyorum. Bunu yazili olarak ileteyim.,['C02'],['C03'],['C03'],['C02'],False
+Sentence Transformers,HDM03686,P-C06-listening_effort-5,Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM03687,P-C01-fluctuating_quality-6,Kısaca: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Teşekkür ederim.,['C01'],['C04'],['C04'],['C01'],True
+Sentence Transformers,HDM03730,P-C08-feedback_whistle-6,Sunu belirtmek istiyorum: Cihaz calan bir duduk gibi ince ses cikariyor. Bunu da eklemek istedim.,['C08'],"['C01', 'C08']",['C01'],[],True
+Sentence Transformers,HDM03753,P-C06-concentration_effort-5,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM03768,P-C03-own_voice_resonance-5,Deneyimimi paylaşayım: Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor.,['C03'],"['C03', 'C04']",['C04'],[],False
+Sentence Transformers,HDM03808,P-C04-low_loudness-5,"Şunu eklemek isterim: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık.",['C04'],['C01'],['C01'],['C04'],False
+Sentence Transformers,HDM03817,N-validation-011,Konuştuğumda kendi sesimi fazla yüksek duymuyorum.,[],['C03'],['C03'],[],False
+Sentence Transformers,HDM03826,P-C07-direction_uncertain-5,Şöyle anlatabilirim: Sokakta duyduğum sesin geldiği yönü bulamıyorum.,['C07'],"['C02', 'C07']",['C02'],[],False
+Sentence Transformers,HDM03829,P-C02-speech_understanding_quiet-6,Not olarak ekliyorum: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM03855,P-C03-own_voice_artificial-5,geri bildirimim şu: kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. bunu paylaşmak istedim.,['C03'],"['C03', 'C08']",['C08'],[],False
+Sentence Transformers,HDM03880,P-C03-own_voice_hollow-5,Özetle şunu söyleyebilirim: Konuşunca sesim hacimsiz ve boş duyuluyor.,['C03'],"['C02', 'C03']",['C02'],[],False
+Sentence Transformers,HDM03883,P-C04-sudden_loud_sound-5,Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,['C04'],"['C04', 'C05', 'C08']","['C05', 'C08']",[],False
+Sentence Transformers,HDM03905,P-C02-speech_understanding_phone-6,Şunu da ileteyim: Telefon görüşmesi sayfaları kopmuş bir hikâye gibi eksik kalıyor. Bunu da eklemek istedim.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM03906,N-validation-015,Notum şöyle: Ses kaynaklarının yönünü belirlemekte zorlanmıyorum.,[],['C07'],['C07'],[],False
+Sentence Transformers,HDM03934,N-validation-034,Cihazla ilgili şöyle yazayım: Başlangıçta hızlı konuşanları anlayamıyordum; şimdi anlayabiliyorum. Bunu da eklemek istedim.,[],['C02'],['C02'],[],False
+Sentence Transformers,HDM03937,N-validation-037,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bunu da eklemek istedim.",[],['C05'],['C05'],[],False
+Sentence Transformers,HDM03945,P-C05-physical_rubbing-5,Özetle şunu söyleyebilirim: Cihaz hareket ettikçe kulak arkasındaki temas bölgesini sürtüyor. Bunu paylaşmak istedim.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM03947,P-C07-front_back_confusion-6,Cihazla ilgili şöyle yazayım: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor.,['C07'],"['C05', 'C07']",['C05'],[],True
+Sentence Transformers,HDM03955,M-4c3ebe7625d3248e,"Konuşmanın tınısı tekdüze, canlı değil. Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor.","['C01', 'C07']",['C07'],[],['C01'],True
+Sentence Transformers,HDM03956,M-9102c243e7d22e48,Özetle şunu söyleyebilirim: Sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. Diğer bir gözlemim şu: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Not düşmek istedim.,"['C01', 'C04']","['C01', 'C04', 'C08']",['C08'],[],True
+Sentence Transformers,HDM03962,M-2544839bf24a20b7,"sunu da ileteyim: bir sure dinleyince zihinsel yorgunluk hissediyorum. bunun yaninda: sesimi cikarinca icimde kucuk bir motor calisiyor gibi hissediyorum. ayrica sunu ekleyeyim: cihaz ilk zamanlar cildimi tahris ediyordu, su an tahris olmuyor.","['C03', 'C06']","['C03', 'C05']",['C05'],['C06'],True
+Sentence Transformers,HDM03983,M-6f5d7bcb6d0a382f,ozetle sunu soyleyebilirim: daha once dinlemek cok caba istiyordu ama simdi zorlanmiyorum. ayrica sunu ekleyeyim: cihazi takinca ortamdaki her sey asiri yuksek duyuluyor. ayrica sunu ekleyeyim: kendi sesim duvarin ote yanindan geliyormus gibi boguk.,"['C03', 'C04']","['C04', 'C05', 'C08']","['C05', 'C08']",['C03'],True
+Sentence Transformers,HDM03994,P-C02-speech_in_noise-5,Bunu da yazmak istedim: Otobüs gürültüsünde yanımdaki kişinin dediklerini kaçırıyorum. Kısaca böyle anlatabilirim.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM04008,M-d1d86c9c91e1cf6d,Bunu da yazmak istedim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunun yanında: Ben konuşunca alçak frekanslı tını baskın geliyor.,"['C03', 'C07']","['C01', 'C04', 'C07']","['C01', 'C04']",['C03'],True
+Sentence Transformers,HDM04009,P-C05-physical_fit-5,Cihazın kulakla temas eden biçimi bana uygun değil. Bunu da eklemek istedim.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM04015,P-C03-own_voice_bassy-5,Geri bildirimim şu: Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],['C04'],['C04'],['C03'],False
+Sentence Transformers,HDM04022,P-C01-fluctuating_quality-6,notum şöyle: sesin biçimi değişken bir radyo frekansı gibi sürekli değişiyor. şimdilik aktaracaklarım bunlar.,['C01'],['C04'],['C04'],['C01'],True
+Sentence Transformers,HDM04035,P-C07-front_back_confusion-6,Not olarak ekliyorum: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor.,['C07'],"['C01', 'C05', 'C07']","['C01', 'C05']",[],True
+Sentence Transformers,HDM04047,M-a95228e4bf8a5541,Not olarak ekliyorum: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Ayrıca şunu ekleyeyim: Sağ ve sol sesler ayna görüntüsü gibi yer değiştiriyor.,"['C07', 'C08']","['C05', 'C07', 'C08']",['C05'],[],True
+Sentence Transformers,HDM04051,P-C04-low_loudness-6,çevredeki sesler en düşük ayardaki bir hoparlör gibi zayıf. bu şekilde ifade edebilirim.,['C04'],"['C01', 'C04', 'C07']","['C01', 'C07']",[],True
+Sentence Transformers,HDM04070,P-C02-speech_understanding_quiet-6,Sessiz odada soylenenler silinmis satirlar gibi eksik kaliyor. Kisaca boyle anlatabilirim.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM04075,P-C03-own_voice_bassy-6,aklıma geleni yazayım: kendi sesim derin bir davul sesi gibi kalın duyuluyor.,['C03'],"['C01', 'C03']",['C01'],[],True
+Sentence Transformers,HDM04090,P-C03-own_voice_echo-6,Şunu da ileteyim: Konuştuğumda sesim mağarada yankılanır gibi geliyor. Bunu not olarak iletmek istedim.,['C03'],"['C03', 'C05']",['C05'],[],True
+Sentence Transformers,HDM04094,M-d3a728421cae995e,Şunu eklemek isterim: Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor. Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. Bu şekilde ifade edebilirim.,"['C03', 'C06']",['C06'],[],['C03'],True
+Sentence Transformers,HDM04110,P-C04-specific_sound_discomfort-5,Şunu eklemek isterim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],"['C02', 'C04']",['C02'],[],False
+Sentence Transformers,HDM04128,M-14f99de9c254bfd8,anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. bir de şu var: kendi konuşmamın sesi tekrar tekrar duyuluyor.,"['C03', 'C04']","['C01', 'C03']",['C01'],['C04'],True
+Sentence Transformers,HDM04136,P-C07-left_right_confusion-5,Cihazla ilgili şöyle yazayım: Solumda duran kişiyi sağ tarafımda sanıyorum. Bunu not olarak iletmek istedim.,['C07'],['C05'],['C05'],['C07'],False
+Sentence Transformers,HDM04149,P-C06-listening_effort-5,Özetle şunu söyleyebilirim: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bu şekilde ifade edebilirim.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM04162,P-C04-specific_sound_discomfort-6,Geri bildirimim şu: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. Şimdilik aktaracaklarım bunlar.,['C04'],[],[],['C04'],True
+Sentence Transformers,HDM04165,M-d7aaae3d455bd934,Merhaba. Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bunun yanında: Cihazı takarken kulağımda ağrı hissediyorum. Şimdilik aktaracaklarım bunlar.,"['C01', 'C05']","['C05', 'C07']",['C07'],['C01'],True
+Sentence Transformers,HDM04234,P-C04-fluctuating_loudness-6,Cihazla ilgili şöyle yazayım: Sesin şiddeti gelgit gibi sürekli değişiyor.,['C04'],"['C01', 'C04']",['C01'],[],True
+Sentence Transformers,HDM04243,M-47253b3a118e6488,"Bunu da yazmak istedim: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Ayrıca şunu ekleyeyim: Solumda duran kişiyi sağ tarafımda sanıyorum.
+Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.","['C05', 'C07']","['C01', 'C05']",['C01'],['C07'],True
+Sentence Transformers,HDM04272,P-C06-listening_effort-6,Özetle şunu söyleyebilirim: Sohbeti anlamak yokuş çıkmak gibi efor istiyor.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM04291,P-C07-left_right_confusion-6,soyle bir not birakayim: sag ve sol sesler ayna goruntusu gibi yer degistiriyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM04306,P-C01-buzzy_sound-5,Seslere düşük düzeyde bir zırıltı eşlik ediyor. Bilginiz olsun.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM04320,P-C02-speech_understanding_distance-5,Şunu belirtmek istiyorum: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum. Bu şekilde ifade edebilirim.,['C02'],"['C02', 'C07']",['C07'],[],False
+Sentence Transformers,HDM04326,P-C02-speech_understanding_group-6,Aklıma geleni yazayım: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bilginiz olsun.,['C02'],['C06'],['C06'],['C02'],True
+Sentence Transformers,HDM04328,P-C07-front_back_confusion-5,Arkamdaki konuşmayı önümden geliyormuş sanıyorum.,['C07'],[],[],['C07'],False
+Sentence Transformers,HDM04335,P-C07-front_back_confusion-5,Not olarak ekliyorum: Arkamdaki konuşmayı önümden geliyormuş sanıyorum.,['C07'],['C03'],['C03'],['C07'],False
+Sentence Transformers,HDM04352,P-C01-artificial_sound-5,Geri bildirimim şu: Dinlediğim sesler işlemeden geçirilmiş kadar yapay. İletmek istediğim konu bu.,['C01'],[],[],['C01'],False
+Sentence Transformers,HDM04364,M-9030527810a954ba,"Şunu belirtmek istiyorum: Dinlediğim seslerde özellikle bazı hecelerin tınısı bozulmuş. Bunun yanında: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.
+Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. İletmek istediğim konu bu.","['C01', 'C06']","['C01', 'C04', 'C07']","['C04', 'C07']",['C06'],True
+Sentence Transformers,HDM04372,P-C01-echoing_sound-5,Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı.,['C01'],"['C01', 'C03']",['C03'],[],False
+Sentence Transformers,HDM04381,P-C07-direction_uncertain-5,Sunu da ileteyim: Sokakta duydugum sesin geldigi yonu bulamiyorum. Bu sekilde ifade edebilirim.,['C07'],"['C02', 'C07']",['C02'],[],False
+Sentence Transformers,HDM04410,P-C01-muffled_sound-6,Selamlar. Sesler kulağıma pamuk tıkanmış gibi boğuk duyuluyor. Bilginiz olsun.,['C01'],"['C01', 'C03']",['C03'],[],True
+Sentence Transformers,HDM04411,P-C04-low_loudness-5,"Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bunu da eklemek istedim.",['C04'],[],[],['C04'],False
+Sentence Transformers,HDM04412,P-C03-own_voice_hollow-6,Kendi sesim boş bir kavanozda konuşur gibi geliyor. Bilginiz olsun.,['C03'],"['C02', 'C03']",['C02'],[],True
+Sentence Transformers,HDM04413,M-11a9a4337f508cbf,"Merhaba. Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor.
+Bir süre dinleyince zihinsel yorgunluk hissediyorum.","['C02', 'C06']",['C06'],[],['C02'],True
+Sentence Transformers,HDM04420,P-C04-low_loudness-5,"Bunu da yazmak istedim: Sesleri yeterli yükseklikte duyamıyorum, hepsi kısık. Bunu yazılı olarak ileteyim.",['C04'],['C01'],['C01'],['C04'],False
+Sentence Transformers,HDM04423,P-C06-listening_effort-6,Bunu da yazmak istedim: Sohbeti anlamak yokus cikmak gibi efor istiyor. Iletmek istedigim konu bu.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM04436,P-C03-own_voice_bassy-5,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],['C04'],['C04'],['C03'],False
+Sentence Transformers,HDM04459,P-C02-speech_in_noise-6,Özetle şunu söyleyebilirim: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Bilginiz olsun.,['C02'],"['C02', 'C04']",['C04'],[],True
+Sentence Transformers,HDM04472,P-C08-feedback_whistle-5,Cihazı takınca aralıklı tiz ıslık işitiyorum. Bunu not olarak iletmek istedim.,['C08'],[],[],['C08'],False
+Sentence Transformers,HDM04491,P-C01-echoing_sound-6,aklıma geleni yazayım: sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. bunu paylaşmak istedim.,['C01'],['C07'],['C07'],['C01'],True
+Sentence Transformers,HDM04523,P-C01-echoing_sound-5,Selamlar. Başkalarının konuşması birkaç kez tekrar ediyormuş gibi yankılı. Bunu da eklemek istedim.,['C01'],[],[],['C01'],False
+Sentence Transformers,HDM04528,P-C06-listening_effort-5,Not olarak ekliyorum: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bilginiz olsun.,['C06'],"['C03', 'C06']",['C03'],[],False
+Sentence Transformers,HDM04533,P-C07-left_right_confusion-5,Solumda duran kişiyi sağ tarafımda sanıyorum.,['C07'],"['C05', 'C07']",['C05'],[],False
+Sentence Transformers,HDM04534,P-C04-specific_sound_discomfort-6,aklıma geleni yazayım: anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. şu an iletmek istediğim bu.,['C04'],[],[],['C04'],True
+Sentence Transformers,HDM04539,P-C05-physical_rubbing-5,şunu eklemek isterim: cihaz hareket ettikçe kulak arkasındaki temas bölgesini sürtüyor.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM04561,P-C01-fluctuating_quality-5,Selamlar. Dinlerken ses kalitesi bazen net bazen bozuk oluyor. Bilginiz olsun.,['C01'],"['C01', 'C04']",['C04'],[],False
+Sentence Transformers,HDM04575,N-validation-056,Kullanım sırasında bir problem fark etmedim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM04579,P-C06-listening_fatigue-6,Aklıma geleni yazayım: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu not olarak iletmek istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM04582,P-C01-artificial_sound-5,Şunu eklemek isterim: Dinlediğim sesler işlemeden geçirilmiş kadar yapay. Şimdilik aktaracaklarım bunlar.,['C01'],"['C01', 'C07']",['C07'],[],False
+Sentence Transformers,HDM04588,P-C01-dull_sound-5,"Bunu da yazmak istedim: Konuşmanın tınısı tekdüze, canlı değil.",['C01'],[],[],['C01'],False
+Sentence Transformers,HDM04591,P-C07-distance_perception-6,Cihazla ilgili şöyle yazayım: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM04617,P-C05-loose_fit-6,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.,['C05'],"['C05', 'C08']",['C08'],[],True
+Sentence Transformers,HDM04635,P-C06-concentration_effort-5,Şöyle anlatabilirim: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Teşekkür ederim.,['C06'],"['C02', 'C06']",['C02'],[],False
+Sentence Transformers,HDM04640,P-C02-speech_understanding_fast-5,Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Not düşmek istedim.,['C02'],"['C02', 'C06']",['C06'],[],False
+Sentence Transformers,HDM04653,P-C02-speech_in_noise-6,şunu eklemek isterim: kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor.,['C02'],"['C02', 'C04']",['C04'],[],True
+Sentence Transformers,HDM04656,P-C02-speech_understanding_quiet-6,Notum şöyle: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor. Teşekkür ederim.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM04657,P-C08-bluetooth_disconnect-6,Cihazla ilgili soyle yazayim: Baglanti yerinden cikan fis gibi surekli kesiliyor.,['C08'],['C05'],['C05'],['C08'],True
+Sentence Transformers,HDM04660,N-validation-015,Ses kaynaklarının yönünü belirlemekte zorlanmıyorum. Bu şekilde ifade edebilirim.,[],['C07'],['C07'],[],False
+Sentence Transformers,HDM04670,P-C05-itching-5,Not olarak ekliyorum: Cihaz kulağımdayken sürekli kaşıma ihtiyacı duyuyorum.,['C05'],"['C05', 'C06']",['C06'],[],False
+Sentence Transformers,HDM04677,M-48bf88ccb95f5ec4,"Şunu da ileteyim: Cihazın sesi yanıp sönen ışık gibi kesilip geri geliyor.
+Kendi sesim derin bir davul sesi gibi kalın duyuluyor.","['C03', 'C08']","['C01', 'C04', 'C08']","['C01', 'C04']",['C03'],True
+Sentence Transformers,HDM04683,P-C01-echoing_sound-6,cihazla ilgili soyle yazayim: sesler uzun bir koridordan geri doner gibi kulagima ulasiyor. iletmek istedigim konu bu.,['C01'],"['C05', 'C07', 'C08']","['C05', 'C07', 'C08']",['C01'],True
+Sentence Transformers,HDM04688,P-C02-speech_understanding_quiet-6,Şöyle anlatabilirim: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor.,['C02'],"['C01', 'C02']",['C01'],[],True
+Sentence Transformers,HDM04702,P-C07-distance_perception-6,Merhaba. Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM04710,M-f79d99a35cf83923,"Şunu da ileteyim: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.
+Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Şu an iletmek istediğim bu.","['C02', 'C07']",['C07'],[],['C02'],False
+Sentence Transformers,HDM04725,M-1a2a4e21c91e82be,Deneyimimi paylaşayım: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bir de şu var: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Konuştuğumda kendi sesimi fazla yüksek duymuyorum. İletmek istediğim konu bu.,"['C04', 'C07']","['C01', 'C07']",['C01'],['C04'],True
+Sentence Transformers,HDM04730,M-604be50339e99b04,Selamlar. Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bunun yanında: Seslere düşük düzeyde bir zırıltı eşlik ediyor. Teşekkür ederim.,"['C01', 'C08']","['C01', 'C07', 'C08']",['C07'],[],False
+Sentence Transformers,HDM04731,P-C03-own_voice_resonance-5,Notum şöyle: Ben sustuktan sonra da kendi sesimin uğultulu tınısı devam ediyor.,['C03'],"['C01', 'C03', 'C04']","['C01', 'C04']",[],False
+Sentence Transformers,HDM04734,P-C05-itching-5,Notum şöyle: Cihaz kulağımdayken sürekli kaşıma ihtiyacı duyuyorum.,['C05'],"['C05', 'C06']",['C06'],[],False
+Sentence Transformers,HDM04738,P-C07-distance_perception-5,Kısaca: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.,['C07'],"['C02', 'C07']",['C02'],[],False
+Sentence Transformers,HDM04745,P-C06-concentration_effort-5,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Bu şekilde ifade edebilirim.,['C06'],['C02'],['C02'],['C06'],False
+Sentence Transformers,HDM04753,P-C08-intermittent_output-5,Şunu da ileteyim: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor.,['C08'],"['C01', 'C08']",['C01'],[],False
+Sentence Transformers,HDM04755,P-C02-speech_understanding_fast-6,Hızlı anlatım hızla çevrilen kitap sayfaları gibi takip edilemiyor.,['C02'],"['C02', 'C08']",['C08'],[],True
+Sentence Transformers,HDM04794,N-validation-066,Cihazla ilgili bir değişiklik sezdim ama ayrıntısını bilmiyorum. Teşekkür ederim.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM04797,N-validation-012,Cihazla ilgili şöyle yazayım: Kapı kapanınca çıkan ani sesten rahatsız olmuyorum.,[],['C08'],['C08'],[],False
+Sentence Transformers,HDM04802,P-C06-listening_fatigue-6,Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu paylaşmak istedim.,['C06'],[],[],['C06'],True
+Sentence Transformers,HDM04807,P-C01-echoing_sound-6,Şunu belirtmek istiyorum: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor.,['C01'],['C07'],['C07'],['C01'],True
+Sentence Transformers,HDM04855,P-C07-direction_uncertain-5,Sokakta duyduğum sesin geldiği yönü bulamıyorum. İletmek istediğim konu bu.,['C07'],"['C04', 'C07']",['C04'],[],False
+Sentence Transformers,HDM04894,P-C01-crackling_sound-5,geri bildirimim şu: cihazdan gelen seste kısa çatırdamalar duyuluyor. not düşmek istedim.,['C01'],"['C05', 'C08']","['C05', 'C08']",['C01'],False
+Sentence Transformers,HDM04905,P-C05-physical_pressure-6,Şöyle anlatabilirim: Cihaz mandal sıkıyormuş gibi kulağıma baskı yapıyor.,['C05'],"['C04', 'C05']",['C04'],[],True
+Sentence Transformers,HDM04909,P-C07-distance_perception-6,Şöyle anlatabilirim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunu paylaşmak istedim.,['C07'],"['C01', 'C07']",['C01'],[],True
+Sentence Transformers,HDM04930,P-C05-physical_rubbing-5,Not olarak ekliyorum: Cihaz hareket ettikçe kulak arkasındaki temas bölgesini sürtüyor.,['C05'],"['C05', 'C08']",['C08'],[],False
+Sentence Transformers,HDM04942,N-validation-067,Cihazla ilgili soyle yazayim: Su anda bir sikâyetim olup olmadigini netlestiremedim. Bu sekilde ifade edebilirim.,[],['C05'],['C05'],[],False
+Sentence Transformers,HDM04956,P-C08-intermittent_output-6,cihazla ilgili şöyle yazayım: cihazın sesi yanıp sönen ışık gibi kesilip geri geliyor. bu şekilde ifade edebilirim.,['C08'],"['C01', 'C08']",['C01'],[],True
+Sentence Transformers,HDM04967,M-12f712952b6894ab,Kendi konuşmamın sesi tekrar tekrar duyuluyor. Bunun yanında: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bunu da eklemek istedim.,"['C02', 'C03']","['C01', 'C03']",['C01'],['C02'],True
+Sentence Transformers,HDM04982,P-C02-speech_understanding_group-6,Sunu da ileteyim: Bircok konusmaciyla sohbet ust uste acilmis kitaplar gibi karisiyor. Bunu da eklemek istedim.,['C02'],"['C02', 'C06']",['C06'],[],True
+Sentence Transformers,HDM04988,P-C07-left_right_confusion-5,Aklıma geleni yazayım: Solumda duran kişiyi sağ tarafımda sanıyorum. Not düşmek istedim.,['C07'],['C05'],['C05'],['C07'],False
+BERTurk,HDM00012,P-C03-own_voice_vibration-5,Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum. Bunu da eklemek istedim.,['C03'],['C05'],['C05'],['C03'],False
+BERTurk,HDM00042,P-C04-loud_environment-5,Bunu da yazmak istedim: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Şu an iletmek istediğim bu.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM00056,M-83d99590e1ad185a,Bunu da yazmak istedim: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Kulağımda küçük bir karınca geziyormuş gibi kaşınma var.,"['C04', 'C05']","['C01', 'C04', 'C05']",['C01'],[],True
+BERTurk,HDM00179,M-fe6e4742942fc89f,Geri bildirimim şu: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bu şekilde ifade edebilirim.,"['C01', 'C07']",['C07'],[],['C01'],True
+BERTurk,HDM00187,P-C06-concentration_effort-5,Cihazla ilgili şöyle yazayım: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+BERTurk,HDM00254,N-validation-010,Şunu da ileteyim: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+BERTurk,HDM00377,N-validation-035,Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],['C03'],['C03'],[],False
+BERTurk,HDM00405,N-validation-009,Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+BERTurk,HDM00481,P-C03-own_voice_muffled-5,Merhaba. Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+BERTurk,HDM00566,N-validation-037,"Merhaba. Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bilginiz olsun.",[],['C05'],['C05'],[],False
+BERTurk,HDM00586,N-validation-040,Şunu eklemek isterim: Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Kısaca böyle anlatabilirim.,[],['C08'],['C08'],[],False
+BERTurk,HDM00601,M-8f00d2ae73dd6715,Deneyimimi paylaşayım: Sessiz odada söylenenler silinmiş satırlar gibi eksik kalıyor. Telefon cihazı eşleştirme listesine ekleyemiyor. Diğer bir gözlemim şu: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal.,"['C02', 'C08']","['C01', 'C02', 'C08']",['C01'],[],True
+BERTurk,HDM00615,M-806e2fe34430aa62,Şöyle bir not bırakayım: Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Bunun yanında: Sesin kaynağı haritada işaretlenmemiş bir nokta gibi belirsiz. Bunun yanında: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Bunu yazılı olarak ileteyim.,"['C06', 'C07']","['C04', 'C05', 'C06', 'C07', 'C08']","['C04', 'C05', 'C08']",[],True
+BERTurk,HDM00694,M-30d435be72638be0,"aklima geleni yazayim: dizideki replikler eksik sayfali bir kitap gibi takip edilemiyor. bunun yaninda: dinlerken cihazdan gelen butun sesler kisa sureligine yok oluyor. bir de su var: once arkamdan gelen sesi onden geliyor saniyordum, artik karistirmiyorum.","['C02', 'C08']","['C01', 'C02', 'C07', 'C08']","['C01', 'C07']",[],True
+BERTurk,HDM00714,M-f8dc809cc5f9679d,Çocukların tiz çığlıklarını tolere edemiyorum. Bir de şu var: Cihaz Bluetooth üzerinden bağlıyken bağlantısını kaybediyor. Teşekkür ederim.,"['C04', 'C08']","['C01', 'C02', 'C08']","['C01', 'C02']",['C04'],False
+BERTurk,HDM00763,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM00810,N-validation-040,Geçen hafta cihaz açılmıyordu; bu hafta sorunsuz açılıyor. Şimdilik aktaracaklarım bunlar.,[],['C08'],['C08'],[],False
+BERTurk,HDM00832,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Teşekkür ederim.,['C03'],['C01'],['C01'],['C03'],False
+BERTurk,HDM00933,M-c6ee88fe983c7033,Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor. Diğer bir gözlemim şu: Televizyon açıkken sesini duysam da cümleleri anlayamıyorum.,"['C02', 'C05']","['C02', 'C05', 'C08']",['C08'],[],True
+BERTurk,HDM00960,N-validation-033,Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Şimdilik aktaracaklarım bunlar.,[],['C01'],['C01'],[],False
+BERTurk,HDM01086,P-C08-intermittent_output-5,Merhaba. Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],"['C01', 'C08']",['C01'],[],False
+BERTurk,HDM01114,M-78c9e2f17a22380c,Geri bildirimim şu: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Ayrıca şunu ekleyeyim: Bir süre dinleyince zihinsel yorgunluk hissediyorum.,"['C06', 'C08']","['C01', 'C06', 'C08']",['C01'],[],False
+BERTurk,HDM01116,P-C04-specific_sound_discomfort-5,Kısaca: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM01154,P-C06-concentration_effort-5,Özetle şunu söyleyebilirim: Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+BERTurk,HDM01224,N-validation-033,Deneyimimi paylaşayım: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Bunu paylaşmak istedim.,[],['C01'],['C01'],[],False
+BERTurk,HDM01233,P-C02-speech_understanding_phone-5,Not olarak ekliyorum: Telefon çalınca açıyorum fakat karşımdakinin ne dediğini anlamıyorum. Bunu paylaşmak istedim.,['C02'],"['C02', 'C08']",['C08'],[],False
+BERTurk,HDM01271,P-C02-speech_understanding_phone-5,Soyle bir not birakayim: Telefon calinca aciyorum fakat karsimdakinin ne dedigini anlamiyorum.,['C02'],"['C02', 'C08']",['C08'],[],False
+BERTurk,HDM01292,P-C04-specific_sound_discomfort-5,Çocukların tiz çığlıklarını tolere edemiyorum. Bunu paylaşmak istedim.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM01401,M-03b48690fff1264f,"Ben konuşunca alçak frekanslı tını baskın geliyor.
+Dinlerken ses kalitesi bazen net bazen bozuk oluyor.","['C01', 'C03']",['C01'],[],['C03'],False
+BERTurk,HDM01435,M-4b872f9d5e3fe872,"Not olarak ekliyorum: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. Bir de şu var: Ses kaynaklarının yönünü belirlemekte zorlanmıyorum.
+Cihazın ucu ayakkabının sert kenarı gibi sürtünerek rahatsız ediyor.","['C04', 'C05']","['C04', 'C05', 'C07']",['C07'],[],True
+BERTurk,HDM01436,P-C04-loud_environment-5,Şunu da ileteyim: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM01437,P-C03-own_voice_muffled-5,Aklıma geleni yazayım: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+BERTurk,HDM01455,P-C04-specific_sound_discomfort-5,Notum şöyle: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM01482,P-C04-specific_sound_discomfort-5,Özetle şunu söyleyebilirim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM01526,P-C03-own_voice_muffled-5,Kısaca: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. Bunu yazılı olarak ileteyim.,['C03'],"['C01', 'C03']",['C01'],[],False
+BERTurk,HDM01608,N-validation-013,Şöyle bir not bırakayım: Cihaz takılıyken kaşıntı olmuyor.,[],['C05'],['C05'],[],False
+BERTurk,HDM01625,N-validation-039,"Şunu da ileteyim: Önce arkamdan gelen sesi önden geliyor sanıyordum, artık karıştırmıyorum. Not düşmek istedim.",[],['C07'],['C07'],[],False
+BERTurk,HDM01678,N-validation-013,Cihaz takılıyken kaşıntı olmuyor.,[],['C05'],['C05'],[],False
+BERTurk,HDM01731,M-18f734da354eb671,Şöyle anlatabilirim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Bir de şu var: Bir süre dinleyince zihinsel yorgunluk hissediyorum. Bilginiz olsun.,"['C06', 'C07']","['C04', 'C06', 'C07']",['C04'],[],False
+BERTurk,HDM01750,P-C06-concentration_effort-5,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum. Bunu yazılı olarak ileteyim.,['C06'],"['C02', 'C06']",['C02'],[],False
+BERTurk,HDM01893,N-validation-014,Aklıma geleni yazayım: Konuşmaları anlamak için fazladan efor harcamıyorum.,[],['C06'],['C06'],[],False
+BERTurk,HDM01901,P-C03-own_voice_vibration-5,Not olarak ekliyorum: Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum.,['C03'],['C05'],['C05'],['C03'],False
+BERTurk,HDM01908,P-C04-low_loudness-6,ozetle sunu soyleyebilirim: cevredeki sesler en dusuk ayardaki bir hoparlor gibi zayif.,['C04'],"['C01', 'C04']",['C01'],[],True
+BERTurk,HDM01910,P-C03-own_voice_muffled-5,kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor. not düşmek istedim.,['C03'],"['C01', 'C03']",['C01'],[],False
+BERTurk,HDM02004,N-validation-014,konuşmaları anlamak için fazladan efor harcamıyorum.,[],['C06'],['C06'],[],False
+BERTurk,HDM02012,M-4d048773cf17d0a9,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Ses tozlanmış bir plak gibi cansız geliyor. Ayrıca şunu ekleyeyim: Düğme teması olmayan bir anahtar gibi tepki vermiyor. Bilginiz olsun.","['C01', 'C08']","['C01', 'C05', 'C08']",['C05'],[],True
+BERTurk,HDM02163,N-validation-010,Şunu belirtmek istiyorum: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,[],['C02'],['C02'],[],False
+BERTurk,HDM02195,M-03c1e6147469eaf1,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor. Diğer bir gözlemim şu: Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Bilginiz olsun.,"['C01', 'C03']",['C01'],[],['C03'],True
+BERTurk,HDM02255,M-0e679929093235c5,Bunu da yazmak istedim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bir de şu var: Kutuda uzun süre kalmasına rağmen şarj almıyor. Bunun yanında: Telefon görüşmesindeki cümleleri anlamakta güçlük yaşamıyorum.,"['C03', 'C08']","['C01', 'C02', 'C08']","['C01', 'C02']",['C03'],False
+BERTurk,HDM02372,N-validation-011,Bunu da yazmak istedim: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Bu şekilde ifade edebilirim.,[],['C03'],['C03'],[],False
+BERTurk,HDM02393,P-C03-own_voice_bassy-5,Ben konuşunca alçak frekanslı tını baskın geliyor. Şimdilik aktaracaklarım bunlar.,['C03'],['C01'],['C01'],['C03'],False
+BERTurk,HDM02564,N-validation-035,Notum şöyle: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,[],['C03'],['C03'],[],False
+BERTurk,HDM02679,N-validation-039,"Notum şöyle: Önce arkamdan gelen sesi önden geliyor sanıyordum, artık karıştırmıyorum. Not düşmek istedim.",[],['C07'],['C07'],[],False
+BERTurk,HDM02772,P-C01-distorted_sound-6,Geri bildirimim şu: Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor. Şu an iletmek istediğim bu.,['C01'],"['C01', 'C04', 'C05']","['C04', 'C05']",[],True
+BERTurk,HDM02815,M-28b64f6abf8e3d2e,Özetle şunu söyleyebilirim: Çocukların tiz çığlıklarını tolere edemiyorum. Bir de şu var: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor.,"['C02', 'C04']","['C01', 'C02']",['C01'],['C04'],True
+BERTurk,HDM02881,M-e9202d927b943372,Çocukların tiz çığlıklarını tolere edemiyorum. Uzaktaki cümleler ufukta kaybolan harfler gibi anlaşılmaz oluyor. Teşekkür ederim.,"['C02', 'C04']",['C02'],[],['C04'],True
+BERTurk,HDM02886,M-a05cb56b38728059,Cihazın kulakla temas eden biçimi bana uygun değil. Bir de şu var: Konuşulanı yakalamak için sürekli kendimi zorlamam gerekiyor. Bunu paylaşmak istedim.,"['C05', 'C06']","['C02', 'C05', 'C06']",['C02'],[],False
+BERTurk,HDM02941,P-C04-specific_sound_discomfort-6,cihazla ilgili soyle yazayim: anahtar sakirtisi kucuk civiler batiyormus gibi rahatsiz ediyor. bunu paylasmak istedim.,['C04'],"['C01', 'C05']","['C01', 'C05']",['C04'],True
+BERTurk,HDM02949,P-C03-own_voice_bassy-5,Şunu eklemek isterim: Ben konuşunca alçak frekanslı tını baskın geliyor. Bunu paylaşmak istedim.,['C03'],['C01'],['C01'],['C03'],False
+BERTurk,HDM02995,P-C04-specific_sound_discomfort-5,çocukların tiz çığlıklarını tolere edemiyorum. şu an iletmek istediğim bu.,['C04'],"['C01', 'C02']","['C01', 'C02']",['C04'],False
+BERTurk,HDM03047,P-C04-fluctuating_loudness-5,kisaca: konusmanin ses duzeyi aniden yukseliyor ve sonra kisiliyor. bunu paylasmak istedim.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM03204,P-C01-distorted_sound-6,Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor.,['C01'],"['C04', 'C05']","['C04', 'C05']",['C01'],True
+BERTurk,HDM03217,M-e56f226a6d4e5cae,Merhaba. Kendi sesim cihazla farklı ve elektronikleşmiş duyuluyor. Bunun yanında: Anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor.,"['C03', 'C04']","['C03', 'C04', 'C05']",['C05'],[],True
+BERTurk,HDM03243,P-C08-intermittent_output-5,Şunu belirtmek istiyorum: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor. Bu şekilde ifade edebilirim.,['C08'],['C01'],['C01'],['C08'],False
+BERTurk,HDM03286,P-C03-own_voice_vibration-5,Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum. Bu şekilde ifade edebilirim.,['C03'],['C05'],['C05'],['C03'],False
+BERTurk,HDM03299,M-6b42932036410bcb,Şunu belirtmek istiyorum: Konuştuğumda kendi sesimi fazla yüksek duymuyorum. Ayrıca şunu ekleyeyim: Sokakta duyduğum sesin geldiği yönü bulamıyorum. Sohbeti anlamak yokuş çıkmak gibi efor istiyor. Bunu da eklemek istedim.,"['C06', 'C07']","['C02', 'C03', 'C04', 'C06', 'C07']","['C02', 'C03', 'C04']",[],True
+BERTurk,HDM03345,M-8c7d327fc8288e88,Not olarak ekliyorum: Sohbetten sonra uzun bir koşudan dönmüş gibi bitkinim. Diğer bir gözlemim şu: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor. Bir de şu var: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.,"['C04', 'C06']","['C01', 'C03', 'C04', 'C05', 'C06']","['C01', 'C03', 'C05']",[],True
+BERTurk,HDM03361,P-C03-own_voice_vibration-5,Kendi konuşmam sırasında kulak çevremde titreşim hissediyorum.,['C03'],['C05'],['C05'],['C03'],False
+BERTurk,HDM03382,P-C03-own_voice_muffled-5,Notum şöyle: Kendi konuşmamı cihazla dinlerken tınısı kapalı geliyor.,['C03'],"['C01', 'C03']",['C01'],[],False
+BERTurk,HDM03424,N-validation-009,Not olarak ekliyorum: Sesler bir duvarın arkasından geliyor gibi boğuk değil.,[],['C01'],['C01'],[],False
+BERTurk,HDM03441,M-ce38bfbbd4b9da5d,Aklıma geleni yazayım: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bir de şu var: Kalabalıkta konuşma dalgaların altında kalan işaretler gibi ayırt edilemiyor. Bilginiz olsun.,"['C01', 'C02']","['C02', 'C07']",['C07'],['C01'],True
+BERTurk,HDM03524,M-364a098ffa98698b,Cihaz takılıyken kaşıntı olmuyor. Bunun yanında: Kendi sesim duvarın öte yanından geliyormuş gibi boğuk. Bir de şu var: Karşı köşedeki kişinin konuşmasını duysam da çözemiyorum.,"['C02', 'C03']","['C02', 'C03', 'C05']",['C05'],[],True
+BERTurk,HDM03537,P-C01-buzzy_sound-6,Sesle birlikte elektrik trafosu gibi bir uğultu geliyor. Not düşmek istedim.,['C01'],"['C01', 'C04']",['C04'],[],True
+BERTurk,HDM03594,N-validation-016,Pil beklenenden erken tükenmiyor. Kısaca böyle anlatabilirim.,[],['C08'],['C08'],[],False
+BERTurk,HDM03720,P-C04-loud_environment-5,Şunu belirtmek istiyorum: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM03753,P-C06-concentration_effort-5,Dinlerken dikkatim çok az dağılsa cümleyi kaçırıyorum.,['C06'],"['C02', 'C06']",['C02'],[],False
+BERTurk,HDM03817,N-validation-011,Konuştuğumda kendi sesimi fazla yüksek duymuyorum.,[],['C03'],['C03'],[],False
+BERTurk,HDM03881,P-C03-own_voice_vibration-6,sesimi çıkarınca içimde küçük bir motor çalışıyor gibi hissediyorum. bilginiz olsun.,['C03'],"['C03', 'C05']",['C05'],[],True
+BERTurk,HDM03906,N-validation-015,Notum şöyle: Ses kaynaklarının yönünü belirlemekte zorlanmıyorum.,[],['C07'],['C07'],[],False
+BERTurk,HDM03937,N-validation-037,"Cihaz ilk zamanlar cildimi tahriş ediyordu, şu an tahriş olmuyor. Bunu da eklemek istedim.",[],['C05'],['C05'],[],False
+BERTurk,HDM03962,M-2544839bf24a20b7,"sunu da ileteyim: bir sure dinleyince zihinsel yorgunluk hissediyorum. bunun yaninda: sesimi cikarinca icimde kucuk bir motor calisiyor gibi hissediyorum. ayrica sunu ekleyeyim: cihaz ilk zamanlar cildimi tahris ediyordu, su an tahris olmuyor.","['C03', 'C06']","['C03', 'C05', 'C06']",['C05'],[],True
+BERTurk,HDM03983,M-6f5d7bcb6d0a382f,ozetle sunu soyleyebilirim: daha once dinlemek cok caba istiyordu ama simdi zorlanmiyorum. ayrica sunu ekleyeyim: cihazi takinca ortamdaki her sey asiri yuksek duyuluyor. ayrica sunu ekleyeyim: kendi sesim duvarin ote yanindan geliyormus gibi boguk.,"['C03', 'C04']","['C01', 'C03', 'C04']",['C01'],[],True
+BERTurk,HDM04008,M-d1d86c9c91e1cf6d,Bunu da yazmak istedim: Ses kaynakları yanlış ayarlanmış bir dürbündeymiş gibi yakın ve uzak karışıyor. Bunun yanında: Ben konuşunca alçak frekanslı tını baskın geliyor.,"['C03', 'C07']","['C01', 'C07']",['C01'],['C03'],True
+BERTurk,HDM04015,P-C03-own_voice_bassy-5,Geri bildirimim şu: Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],['C01'],['C01'],['C03'],False
+BERTurk,HDM04043,M-0cd7ff090c5e5c8b,Kapı kapanınca çıkan ani sesten rahatsız olmuyorum. Bunun yanında: Cihaz çalan bir düdük gibi ince ses çıkarıyor. Bir de şu var: Cihaz kulağımdayken sürekli kaşıma ihtiyacı duyuyorum. Kısaca böyle anlatabilirim.,"['C05', 'C08']","['C04', 'C05', 'C08']",['C04'],[],True
+BERTurk,HDM04110,P-C04-specific_sound_discomfort-5,Şunu eklemek isterim: Çocukların tiz çığlıklarını tolere edemiyorum.,['C04'],['C01'],['C01'],['C04'],False
+BERTurk,HDM04128,M-14f99de9c254bfd8,anahtar şakırtısı küçük çiviler batıyormuş gibi rahatsız ediyor. bir de şu var: kendi konuşmamın sesi tekrar tekrar duyuluyor.,"['C03', 'C04']","['C01', 'C03', 'C04']",['C01'],[],True
+BERTurk,HDM04142,N-validation-016,Kısaca: Pil beklenenden erken tükenmiyor. Not düşmek istedim.,[],['C08'],['C08'],[],False
+BERTurk,HDM04165,M-d7aaae3d455bd934,Merhaba. Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. Bunun yanında: Cihazı takarken kulağımda ağrı hissediyorum. Şimdilik aktaracaklarım bunlar.,"['C01', 'C05']","['C05', 'C07']",['C07'],['C01'],True
+BERTurk,HDM04243,M-47253b3a118e6488,"Bunu da yazmak istedim: Önce müzik eğilip bükülmüş bir tel gibi bozuk geliyordu; artık normal. Ayrıca şunu ekleyeyim: Solumda duran kişiyi sağ tarafımda sanıyorum.
+Cihaz bol gelen bir ayakkabı gibi yerinde durmuyor.","['C05', 'C07']","['C01', 'C05', 'C07']",['C01'],[],True
+BERTurk,HDM04246,P-C04-loud_environment-5,cihazla ilgili şöyle yazayım: cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM04364,M-9030527810a954ba,"Şunu belirtmek istiyorum: Dinlediğim seslerde özellikle bazı hecelerin tınısı bozulmuş. Bunun yanında: Kendi sesim önce kulağımda titreşirdi ancak artık titreşmiyor.
+Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor. İletmek istediğim konu bu.","['C01', 'C06']","['C01', 'C02', 'C03', 'C06']","['C02', 'C03']",[],True
+BERTurk,HDM04408,P-C01-distorted_sound-6,Özetle şunu söyleyebilirim: Ses yırtılmış bir hoparlörden çıkar gibi çarpılıyor. Bunu da eklemek istedim.,['C01'],"['C01', 'C04', 'C05']","['C04', 'C05']",[],True
+BERTurk,HDM04436,P-C03-own_voice_bassy-5,Merhaba. Ben konuşunca alçak frekanslı tını baskın geliyor.,['C03'],['C01'],['C01'],['C03'],False
+BERTurk,HDM04477,M-dade842aafa58eb5,"Selamlar. Bir konuşmayı izlemek ince bir çizgide yürümek gibi dikkat gerektiriyor.
+Karşımdan gelen sesin parlaklığı kayboluyor, boğuklaşıyor.","['C01', 'C06']","['C01', 'C06', 'C07']",['C07'],[],True
+BERTurk,HDM04491,P-C01-echoing_sound-6,aklıma geleni yazayım: sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor. bunu paylaşmak istedim.,['C01'],['C07'],['C07'],['C01'],True
+BERTurk,HDM04515,P-C04-loud_environment-5,Bunu da yazmak istedim: Cihazı takınca ortamdaki her şey aşırı yüksek duyuluyor.,['C04'],"['C01', 'C04']",['C01'],[],False
+BERTurk,HDM04660,N-validation-015,Ses kaynaklarının yönünü belirlemekte zorlanmıyorum. Bu şekilde ifade edebilirim.,[],['C07'],['C07'],[],False
+BERTurk,HDM04683,P-C01-echoing_sound-6,cihazla ilgili soyle yazayim: sesler uzun bir koridordan geri doner gibi kulagima ulasiyor. iletmek istedigim konu bu.,['C01'],"['C05', 'C07']","['C05', 'C07']",['C01'],True
+BERTurk,HDM04710,M-f79d99a35cf83923,"Şunu da ileteyim: Sesini duyduğum şeyin bana ne kadar yakın olduğunu çıkaramıyorum.
+Konuşma hızı yükseldiğinde ne dendiğini anlamakta zorlanıyorum. Şu an iletmek istediğim bu.","['C02', 'C07']","['C02', 'C04', 'C07']",['C04'],[],False
+BERTurk,HDM04725,M-1a2a4e21c91e82be,Deneyimimi paylaşayım: Ön ve arka sesler tersine çevrilmiş bir görüntü gibi karışıyor. Bir de şu var: Birden düşen bir eşyanın sesi cihazla dayanılmaz geliyor. Konuştuğumda kendi sesimi fazla yüksek duymuyorum. İletmek istediğim konu bu.,"['C04', 'C07']","['C03', 'C04', 'C07']",['C03'],[],True
+BERTurk,HDM04753,P-C08-intermittent_output-5,Şunu da ileteyim: Dinlerken cihazdan gelen bütün sesler kısa süreliğine yok oluyor.,['C08'],"['C01', 'C08']",['C01'],[],False
+BERTurk,HDM04797,N-validation-012,Cihazla ilgili şöyle yazayım: Kapı kapanınca çıkan ani sesten rahatsız olmuyorum.,[],['C04'],['C04'],[],False
+BERTurk,HDM04807,P-C01-echoing_sound-6,Şunu belirtmek istiyorum: Sesler uzun bir koridordan geri döner gibi kulağıma ulaşıyor.,['C01'],['C07'],['C07'],['C01'],True
+BERTurk,HDM04967,M-12f712952b6894ab,Kendi konuşmamın sesi tekrar tekrar duyuluyor. Bunun yanında: Birçok konuşmacıyla sohbet üst üste açılmış kitaplar gibi karışıyor. Bunu da eklemek istedim.,"['C02', 'C03']","['C01', 'C02', 'C03', 'C06']","['C01', 'C06']",[],True

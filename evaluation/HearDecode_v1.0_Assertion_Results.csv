@@ -1,0 +1,7 @@
+﻿Model,Assertion,Ornek Sayisi,Yanlis Aktivasyon,Yanlis Aktivasyon Orani
+Geleneksel Model,negated,21,16,0.7619047619047619
+Geleneksel Model,past,24,15,0.625
+Sentence Transformers,negated,21,13,0.6190476190476191
+Sentence Transformers,past,24,18,0.75
+BERTurk,negated,21,21,1.0
+BERTurk,past,24,18,0.75

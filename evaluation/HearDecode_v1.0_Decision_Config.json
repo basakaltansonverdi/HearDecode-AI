@@ -1,0 +1,22 @@
+{
+    "dataset_version": "1.0",
+    "selected_model": "BERTurk",
+    "selected_threshold": 0.9,
+    "model_thresholds": {
+        "BERTurk": 0.9,
+        "Geleneksel Model": 0.45,
+        "Sentence Transformers": 0.6
+    },
+    "selection_metric": "Validation Micro F1",
+    "selection_split": "validation",
+    "categories": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05",
+        "C06",
+        "C07",
+        "C08"
+    ]
+}

@@ -1,0 +1,8 @@
+﻿Metin,Kayit Durumu,Aktif Kategoriler,Kanittan Gelen Kategoriler,Odyolojik Kavramlar,Moduller Uyumlu
+Kendi sesim çok yüksek geliyor.,active_complaint,['C03'],['C03'],['Kendi sesini fazla yüksek algılama'],True
+Restoranda kelimeler gürültünün içinde kayboluyor.,active_complaint,['C02'],['C02'],['Gürültüde konuşmayı anlama güçlüğü'],True
+Cihaz kulağımı mandal gibi sıkıyor.,active_complaint,['C05'],['C05'],['Fiziksel baskı'],True
+Cihazımdan artık ötme sesi gelmiyor.,no_complaint,[],[],[],True
+"Cihazdan memnunum, bir sorunum yok.",no_complaint,[],[],[],True
+Garanti belgesini nereden alabilirim?,out_of_scope,[],[],[],True
+Sesler farklı geliyor ama tam açıklayamıyorum.,active_complaint,[],[],[],True
