@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# HearDecode AI - Additional exclusions
+.DS_Store
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+service_account.json
+secrets.json
+.idea/
+.vscode/
